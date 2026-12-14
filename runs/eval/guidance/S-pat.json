@@ -1,0 +1,334 @@
+{
+ "family": "S-pat",
+ "plan": "tests of the guidance analysis, fixed before the runs",
+ "holm_m": 4,
+ "late_seed_rule": null,
+ "decides": "both views must pass (the approved regime rule)",
+ "views": {
+  "net": [
+   {
+    "id": "S-pat1",
+    "completed": true,
+    "two_sided": false,
+    "arms": [
+     [
+      "G_s1",
+      "G_s2",
+      "G_s3",
+      "G_s4",
+      "G_s5",
+      "GN_s1",
+      "GN_s2",
+      "GN_s3",
+      "GN_s4",
+      "GN_s5"
+     ],
+     [
+      "P_s1",
+      "P_s2",
+      "P_s3",
+      "P_s4",
+      "P_s5",
+      "PN_s1",
+      "PN_s2",
+      "PN_s3",
+      "PN_s4",
+      "PN_s5"
+     ]
+    ],
+    "n": 180,
+    "statistic": -0.7183011583011584,
+    "p": 9.999000099990002e-05,
+    "sign": 1,
+    "p_holm": 0.00029997000299970003,
+    "p_bonferroni": 0.00039996000399960006,
+    "confirmed": true,
+    "confirmed_both_views": true
+   },
+   {
+    "id": "S-pat2",
+    "completed": true,
+    "two_sided": false,
+    "arms": [
+     [
+      "G_s1",
+      "G_s2",
+      "G_s3",
+      "G_s4",
+      "G_s5",
+      "GN_s1",
+      "GN_s2",
+      "GN_s3",
+      "GN_s4",
+      "GN_s5"
+     ],
+     [
+      "P_s1",
+      "P_s2",
+      "P_s3",
+      "P_s4",
+      "P_s5",
+      "PN_s1",
+      "PN_s2",
+      "PN_s3",
+      "PN_s4",
+      "PN_s5"
+     ]
+    ],
+    "n": 18,
+    "statistic": -0.07487946792619259,
+    "rank_biserial": -0.7894736842105263,
+    "p": 0.00193023681640625,
+    "sign": 1,
+    "p_holm": 0.0038604736328125,
+    "p_bonferroni": 0.007720947265625,
+    "confirmed": true,
+    "confirmed_both_views": false
+   },
+   {
+    "id": "S-pat3",
+    "completed": true,
+    "two_sided": false,
+    "arms": [
+     [
+      "G_s1",
+      "G_s2",
+      "G_s3",
+      "G_s4",
+      "G_s5",
+      "GN_s1",
+      "GN_s2",
+      "GN_s3",
+      "GN_s4",
+      "GN_s5"
+     ],
+     [
+      "P_s1",
+      "P_s2",
+      "P_s3",
+      "P_s4",
+      "P_s5",
+      "PN_s1",
+      "PN_s2",
+      "PN_s3",
+      "PN_s4",
+      "PN_s5"
+     ]
+    ],
+    "n": [
+     30,
+     30
+    ],
+    "statistic": -0.31159337477830706,
+    "p": 7.467072580155654e-09,
+    "sign": 1,
+    "p_holm": 2.9868290320622617e-08,
+    "p_bonferroni": 2.9868290320622617e-08,
+    "confirmed": true,
+    "confirmed_both_views": true
+   },
+   {
+    "id": "S-pat4",
+    "completed": true,
+    "two_sided": false,
+    "arms": [
+     [
+      "G_s1",
+      "G_s2",
+      "G_s3",
+      "G_s4",
+      "G_s5",
+      "GN_s1",
+      "GN_s2",
+      "GN_s3",
+      "GN_s4",
+      "GN_s5"
+     ],
+     [
+      "P_s1",
+      "P_s2",
+      "P_s3",
+      "P_s4",
+      "P_s5",
+      "PN_s1",
+      "PN_s2",
+      "PN_s3",
+      "PN_s4",
+      "PN_s5"
+     ]
+    ],
+    "n": 90,
+    "statistic": 0.27130213606237397,
+    "p": 0.0112988701129887,
+    "sign": 1,
+    "dropped_zero_infections": 0,
+    "p_holm": 0.0112988701129887,
+    "p_bonferroni": 0.0451954804519548,
+    "confirmed": true,
+    "confirmed_both_views": true
+   }
+  ],
+  "prov": [
+   {
+    "id": "S-pat1",
+    "completed": true,
+    "two_sided": false,
+    "arms": [
+     [
+      "G_s1",
+      "G_s2",
+      "G_s3",
+      "G_s4",
+      "G_s5",
+      "GN_s1",
+      "GN_s2",
+      "GN_s3",
+      "GN_s4",
+      "GN_s5"
+     ],
+     [
+      "P_s1",
+      "P_s2",
+      "P_s3",
+      "P_s4",
+      "P_s5",
+      "PN_s1",
+      "PN_s2",
+      "PN_s3",
+      "PN_s4",
+      "PN_s5"
+     ]
+    ],
+    "n": 180,
+    "statistic": -0.6580180180180181,
+    "p": 9.999000099990002e-05,
+    "sign": 1,
+    "p_holm": 0.00029997000299970003,
+    "p_bonferroni": 0.00039996000399960006,
+    "confirmed": true
+   },
+   {
+    "id": "S-pat2",
+    "completed": true,
+    "two_sided": false,
+    "arms": [
+     [
+      "G_s1",
+      "G_s2",
+      "G_s3",
+      "G_s4",
+      "G_s5",
+      "GN_s1",
+      "GN_s2",
+      "GN_s3",
+      "GN_s4",
+      "GN_s5"
+     ],
+     [
+      "P_s1",
+      "P_s2",
+      "P_s3",
+      "P_s4",
+      "P_s5",
+      "PN_s1",
+      "PN_s2",
+      "PN_s3",
+      "PN_s4",
+      "PN_s5"
+     ]
+    ],
+    "n": 18,
+    "statistic": -0.002642625593452217,
+    "rank_biserial": -0.12280701754385964,
+    "p": 0.6705245971679688,
+    "sign": 1,
+    "p_holm": 0.6705245971679688,
+    "p_bonferroni": 1.0,
+    "confirmed": false
+   },
+   {
+    "id": "S-pat3",
+    "completed": true,
+    "two_sided": false,
+    "arms": [
+     [
+      "G_s1",
+      "G_s2",
+      "G_s3",
+      "G_s4",
+      "G_s5",
+      "GN_s1",
+      "GN_s2",
+      "GN_s3",
+      "GN_s4",
+      "GN_s5"
+     ],
+     [
+      "P_s1",
+      "P_s2",
+      "P_s3",
+      "P_s4",
+      "P_s5",
+      "PN_s1",
+      "PN_s2",
+      "PN_s3",
+      "PN_s4",
+      "PN_s5"
+     ]
+    ],
+    "n": [
+     30,
+     30
+    ],
+    "statistic": -0.22511015744199359,
+    "p": 9.327828489006443e-10,
+    "sign": 1,
+    "p_holm": 3.731131395602577e-09,
+    "p_bonferroni": 3.731131395602577e-09,
+    "confirmed": true
+   },
+   {
+    "id": "S-pat4",
+    "completed": true,
+    "two_sided": false,
+    "arms": [
+     [
+      "G_s1",
+      "G_s2",
+      "G_s3",
+      "G_s4",
+      "G_s5",
+      "GN_s1",
+      "GN_s2",
+      "GN_s3",
+      "GN_s4",
+      "GN_s5"
+     ],
+     [
+      "P_s1",
+      "P_s2",
+      "P_s3",
+      "P_s4",
+      "P_s5",
+      "PN_s1",
+      "PN_s2",
+      "PN_s3",
+      "PN_s4",
+      "PN_s5"
+     ]
+    ],
+    "n": 90,
+    "statistic": 0.33178912858330445,
+    "p": 0.0016998300169983002,
+    "sign": 1,
+    "dropped_zero_infections": 0,
+    "p_holm": 0.0033996600339966003,
+    "p_bonferroni": 0.006799320067993201,
+    "confirmed": true
+   }
+  ]
+ },
+ "created": "2026-12-07T10:18:48",
+ "set_aside": [],
+ "files_set_aside": []
+}

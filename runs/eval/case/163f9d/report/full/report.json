@@ -1,0 +1,70 @@
+{
+  "calib_hash": "163f9d",
+  "mode": "full",
+  "test_episodes": 1000,
+  "episodes_rule": "complete by the fallback date",
+  "bonferroni": 38,
+  "family": [
+    "all_free",
+    "all_paid",
+    "random",
+    "half_free",
+    "high_risk_free",
+    "price_sensitive_free",
+    "largest_groups_free",
+    "most_infected_free",
+    "composite_score",
+    "network_heuristic",
+    "network_heuristic_H1_sub10",
+    "network_heuristic_H2",
+    "network_heuristic_H5",
+    "deployable_const",
+    "G",
+    "P"
+  ],
+  "labels": [
+    "G",
+    "G_published",
+    "P",
+    "TGI30",
+    "age_tiered",
+    "all_free",
+    "all_paid",
+    "composite_score",
+    "deployable_const",
+    "half_free",
+    "high_risk_free",
+    "largest_groups_free",
+    "most_infected_free",
+    "network_heuristic",
+    "network_heuristic_H1_sub10",
+    "network_heuristic_H2",
+    "network_heuristic_H30",
+    "network_heuristic_H5",
+    "oracle_age",
+    "oracle_pop",
+    "price_sensitive_free",
+    "random"
+  ],
+  "missing": [
+    "GH_s1",
+    "GH_s2",
+    "GH_s3",
+    "GH_s4",
+    "GH_s5"
+  ],
+  "notes": [
+    "GH_s1: rows incomplete for episodes 0-999; left out",
+    "GH_s2: rows incomplete for episodes 0-999; left out",
+    "GH_s3: rows incomplete for episodes 0-999; left out",
+    "GH_s4: rows incomplete for episodes 0-999; left out",
+    "GH_s5: rows incomplete for episodes 0-999; left out",
+    "threshold rules equal all-paid and all-free on every b0 episode (no price threshold exists)"
+  ],
+  "code_versions": [
+    "b8e5d4a8"
+  ],
+  "instance_hash": "4c1411d81a01",
+  "fade_out_share_reference": 0.388,
+  "written": "2026-12-10T18:19:50"
+}

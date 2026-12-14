@@ -1,0 +1,10 @@
+{
+  "arm": "G",
+  "selected_step": 120832,
+  "selected_cost": 10031.905189191302,
+  "selected_path": "weights/ppo_G_s1/checkpoint_120832.pt",
+  "final_step": 151552,
+  "final_cost": 10486.821594956516,
+  "final_path": null,
+  "n_checkpoints": 15
+}

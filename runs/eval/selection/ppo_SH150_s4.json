@@ -1,0 +1,10 @@
+{
+  "arm": "SH150",
+  "selected_step": 61440,
+  "selected_cost": 9866.279251419504,
+  "selected_path": "weights/ppo_SH150_s4/checkpoint_61440.pt",
+  "final_step": 151552,
+  "final_cost": 9957.52385862867,
+  "final_path": null,
+  "n_checkpoints": 15
+}

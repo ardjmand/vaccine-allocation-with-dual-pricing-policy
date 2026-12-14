@@ -1,0 +1,10 @@
+{
+  "arm": "PRIOR",
+  "selected_step": 90112,
+  "selected_cost": 10005.832116015752,
+  "selected_path": "weights/ppo_PRIOR_s1/checkpoint_90112.pt",
+  "final_step": 100352,
+  "final_cost": 10278.616996127366,
+  "final_path": null,
+  "n_checkpoints": 10
+}

@@ -1,0 +1,11 @@
+{
+  "arm": "T21a",
+  "selected_step": 110592,
+  "selected_cost": 10083.207181745358,
+  "selected_path": "weights/ppo_T21a_s1/checkpoint_110592.pt",
+  "final_step": 151552,
+  "final_cost": 10126.692055560843,
+  "final_path": null,
+  "n_checkpoints": 15,
+  "view": "provision"
+}

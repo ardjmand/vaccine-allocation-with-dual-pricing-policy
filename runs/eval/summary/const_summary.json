@@ -1,0 +1,60 @@
+{
+  "set": "set_A_main",
+  "block": "test",
+  "seen_before_plan": true,
+  "row_checks": {
+    "rows": 27000,
+    "max_event_rounding": 0.002085450289087021,
+    "min_breakthroughs": 1,
+    "max_outlay_rel_dev": 8.844998191705788e-07
+  },
+  "deployable": {
+    "label": "const_11111",
+    "bits": "11111",
+    "val_cost": 10175.459072302778,
+    "n_vectors": 32,
+    "equals_all_free_cost": true,
+    "equals_all_free_actions": true
+  },
+  "oracle": {
+    "n_instances": 100,
+    "n_distinct_vectors": 26,
+    "share_all_free": 0.28,
+    "share_all_paid": 0.15,
+    "choices": {
+      "11111": 28,
+      "00000": 15,
+      "00100": 5,
+      "11011": 5,
+      "11000": 5,
+      "01111": 4,
+      "11101": 4,
+      "10100": 3,
+      "10000": 3,
+      "01110": 3,
+      "01011": 2,
+      "11100": 2,
+      "10110": 2,
+      "00101": 2,
+      "10010": 2,
+      "00011": 2,
+      "01001": 2,
+      "10111": 2,
+      "11110": 2,
+      "11010": 1,
+      "00010": 1,
+      "00001": 1,
+      "01100": 1,
+      "01101": 1,
+      "01010": 1,
+      "10101": 1
+    },
+    "selection_mean_net": 8644.97468683505,
+    "test_mean_net": 8642.71425532484,
+    "selection": "the cheapest of the 32 constant vectors on episodes 100-104 of each instance"
+  },
+  "notes": [
+    "Descriptive: the oracle needs the true instance and 160 selection episodes; Wilcoxon p is unadjusted.",
+    "Set A test rows are data seen before the analysis plan."
+  ]
+}

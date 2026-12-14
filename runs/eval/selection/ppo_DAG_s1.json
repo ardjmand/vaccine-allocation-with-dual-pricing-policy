@@ -1,0 +1,10 @@
+{
+  "arm": "DAG",
+  "selected_step": 20480,
+  "selected_cost": 10278.118677506842,
+  "selected_path": "weights/ppo_DAG_s1/checkpoint_20480.pt",
+  "final_step": 61440,
+  "final_cost": 10611.661337132255,
+  "final_path": null,
+  "n_checkpoints": 6
+}

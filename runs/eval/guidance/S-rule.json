@@ -1,0 +1,96 @@
+{
+ "family": "S-rule",
+ "plan": "tests of the guidance analysis, fixed before the runs",
+ "holm_m": 4,
+ "late_seed_rule": null,
+ "decides": "net cost; provision-view numbers are descriptive",
+ "views": {
+  "net": [
+   {
+    "id": "S-rule4",
+    "completed": true,
+    "two_sided": false,
+    "arms": [
+     [
+      "G_s1",
+      "G_s2",
+      "G_s3",
+      "G_s4",
+      "G_s5",
+      "GN_s1",
+      "GN_s2",
+      "GN_s3",
+      "GN_s4",
+      "GN_s5"
+     ],
+     [
+      "network_heuristic"
+     ]
+    ],
+    "n": 390,
+    "wins": 59,
+    "losses": 329,
+    "ties": 2,
+    "s": 0.15128205128205127,
+    "s_d": 0.15206185567010308,
+    "wilson_s_d": [
+     0.11975592289839201,
+     0.1911898845906734
+    ],
+    "mean_x": 0.13553087841191025,
+    "median_x": 0.06945137907180307,
+    "statistic": 0.15206185567010308,
+    "p": 1.4662009651566956e-46,
+    "sign": -1,
+    "p_holm": 5.8648038606267824e-46,
+    "p_bonferroni": 5.8648038606267824e-46,
+    "confirmed": false
+   }
+  ],
+  "prov": [
+   {
+    "id": "S-rule4",
+    "completed": true,
+    "two_sided": false,
+    "arms": [
+     [
+      "G_s1",
+      "G_s2",
+      "G_s3",
+      "G_s4",
+      "G_s5",
+      "GN_s1",
+      "GN_s2",
+      "GN_s3",
+      "GN_s4",
+      "GN_s5"
+     ],
+     [
+      "network_heuristic"
+     ]
+    ],
+    "n": 274,
+    "wins": 52,
+    "losses": 220,
+    "ties": 2,
+    "s": 0.1897810218978102,
+    "s_d": 0.19117647058823528,
+    "wilson_s_d": [
+     0.14887362822544264,
+     0.242080868903992
+    ],
+    "mean_x": 0.08170068351810587,
+    "median_x": 0.03746788894155609,
+    "statistic": 0.19117647058823528,
+    "p": 9.167651399622345e-26,
+    "sign": -1,
+    "p_holm": 3.667060559848938e-25,
+    "p_bonferroni": 3.667060559848938e-25,
+    "confirmed": false
+   }
+  ]
+ },
+ "created": "2026-12-07T10:19:00",
+ "set_aside": [],
+ "files_set_aside": []
+}

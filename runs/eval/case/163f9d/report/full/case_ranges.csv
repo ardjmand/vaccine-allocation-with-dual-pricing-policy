@@ -1,0 +1,12 @@
+input,case,train_low,train_high,outside,note
+C_illness,153.1622880285425,5.0,20.0,True,
+C_free_vax,1.75,0.5,3.0,False,
+p_paid,2.25,1.0,4.0,False,
+e,0.0105,0.2,1.0,True,
+beta_mean,0.02312151486601163,0.02,0.08,False,
+delta_mean,0.23495454545454547,0.05,0.2,True,
+gamma_beta_ratio,0.55038,0.1,0.5,True,
+d_mean,0.42706622909254494,0.2,2.0,False,
+avg_deg,11.446,4.0,10.0,True,
+C_illness / C_free_vax,87.52130744488143,1.6666666666666667,40.0,True,
+"initial state (I, V fractions)",,,,,"I 0.005, V 0.109; training draws the initial fractions from a Dirichlet(1,1,1) distribution"

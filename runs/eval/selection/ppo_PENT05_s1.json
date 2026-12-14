@@ -1,0 +1,10 @@
+{
+  "arm": "PENT05",
+  "selected_step": 131072,
+  "selected_cost": 9712.435083681345,
+  "selected_path": "weights/ppo_PENT05_s1/checkpoint_131072.pt",
+  "final_step": 151552,
+  "final_cost": 9744.629591299097,
+  "final_path": null,
+  "n_checkpoints": 15
+}

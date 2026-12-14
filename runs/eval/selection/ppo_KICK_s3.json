@@ -1,0 +1,10 @@
+{
+  "arm": "KICK",
+  "selected_step": 30720,
+  "selected_cost": 10057.8439019233,
+  "selected_path": "weights/ppo_KICK_s3/checkpoint_30720.pt",
+  "final_step": 100352,
+  "final_cost": 11370.46564218998,
+  "final_path": null,
+  "n_checkpoints": 10
+}

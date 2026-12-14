@@ -1,0 +1,10 @@
+{
+  "arm": "PMLP",
+  "selected_step": 90112,
+  "selected_cost": 9841.492404529452,
+  "selected_path": "weights/ppo_PMLP_s3/checkpoint_90112.pt",
+  "final_step": 100352,
+  "final_cost": 9952.978915688396,
+  "final_path": null,
+  "n_checkpoints": 10
+}

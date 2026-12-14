@@ -1,0 +1,5 @@
+# Keep every file byte for byte: the case-study instance hash covers the bytes of six code files, the folder name
+# eval/case/163f9d is the hash of its calibration.json, and train.py checks the checksum of the label episodes.
+* -text
+*.pt binary
+*.pkl binary

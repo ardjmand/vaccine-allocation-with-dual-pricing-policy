@@ -1,0 +1,236 @@
+{
+ "family": "S-teach",
+ "plan": "tests of the guidance analysis, fixed before the runs",
+ "holm_m": 3,
+ "late_seed_rule": null,
+ "decides": "net cost; provision-view numbers are descriptive",
+ "views": {
+  "net": [
+   {
+    "id": "S-teach1",
+    "completed": true,
+    "two_sided": false,
+    "arms": [
+     [
+      "GH_s1",
+      "GH_s2",
+      "GH_s3",
+      "GH_s4",
+      "GH_s5"
+     ],
+     [
+      "network_heuristic_H30"
+     ]
+    ],
+    "n": 704,
+    "wins": 139,
+    "losses": 536,
+    "ties": 29,
+    "s": 0.19744318181818182,
+    "s_d": 0.20592592592592593,
+    "wilson_s_d": [
+     0.17712521070038906,
+     0.23805488055437674
+    ],
+    "mean_x": 0.09732779292401883,
+    "median_x": 0.054154724772775914,
+    "statistic": 0.20592592592592593,
+    "p": 7.642935488207909e-56,
+    "sign": -1,
+    "p_holm": 2.2928806464623724e-55,
+    "p_bonferroni": 2.2928806464623724e-55,
+    "confirmed": false
+   },
+   {
+    "id": "S-teach2",
+    "completed": true,
+    "two_sided": true,
+    "arms": [
+     [
+      "GH_s1",
+      "GH_s2",
+      "GH_s3",
+      "GH_s4",
+      "GH_s5"
+     ],
+     [
+      "G_s1",
+      "G_s2",
+      "G_s3",
+      "G_s4",
+      "G_s5",
+      "GN_s1",
+      "GN_s2",
+      "GN_s3",
+      "GN_s4",
+      "GN_s5"
+     ]
+    ],
+    "n": 704,
+    "wins": 250,
+    "losses": 438,
+    "ties": 16,
+    "s": 0.35511363636363635,
+    "s_d": 0.3633720930232558,
+    "wilson_s_d": [
+     0.32828307111800703,
+     0.399978371437831
+    ],
+    "mean_x": 0.03177934420416522,
+    "median_x": 0.008367252358180075,
+    "statistic": 0.3633720930232558,
+    "p": 7.309029264342581e-13,
+    "sign": -1,
+    "p_holm": 7.309029264342581e-13,
+    "p_bonferroni": 2.192708779302774e-12,
+    "confirmed": true
+   },
+   {
+    "id": "S-teach3",
+    "completed": true,
+    "two_sided": true,
+    "arms": [
+     [
+      "network_heuristic_H30"
+     ],
+     [
+      "all_free"
+     ]
+    ],
+    "n": 704,
+    "wins": 472,
+    "losses": 202,
+    "ties": 30,
+    "s": 0.6704545454545454,
+    "s_d": 0.7002967359050445,
+    "wilson_s_d": [
+     0.6646547175813614,
+     0.733668513443405
+    ],
+    "mean_x": -0.28887819623534844,
+    "median_x": -0.1069415529449565,
+    "statistic": 0.7002967359050445,
+    "p": 8.083573663543732e-26,
+    "sign": 1,
+    "p_holm": 1.6167147327087464e-25,
+    "p_bonferroni": 2.4250720990631195e-25,
+    "confirmed": true
+   }
+  ],
+  "prov": [
+   {
+    "id": "S-teach1",
+    "completed": true,
+    "two_sided": false,
+    "arms": [
+     [
+      "GH_s1",
+      "GH_s2",
+      "GH_s3",
+      "GH_s4",
+      "GH_s5"
+     ],
+     [
+      "network_heuristic_H30"
+     ]
+    ],
+    "n": 704,
+    "wins": 236,
+    "losses": 439,
+    "ties": 29,
+    "s": 0.3352272727272727,
+    "s_d": 0.3496296296296296,
+    "wilson_s_d": [
+     0.31459905503741364,
+     0.38636204955885195
+    ],
+    "mean_x": 0.030802650604401457,
+    "median_x": 0.016878269154478015,
+    "statistic": 0.3496296296296296,
+    "p": 4.726706586289747e-15,
+    "sign": -1,
+    "p_holm": 9.453413172579494e-15,
+    "p_bonferroni": 1.418011975886924e-14,
+    "confirmed": false
+   },
+   {
+    "id": "S-teach2",
+    "completed": true,
+    "two_sided": true,
+    "arms": [
+     [
+      "GH_s1",
+      "GH_s2",
+      "GH_s3",
+      "GH_s4",
+      "GH_s5"
+     ],
+     [
+      "G_s1",
+      "G_s2",
+      "G_s3",
+      "G_s4",
+      "G_s5",
+      "GN_s1",
+      "GN_s2",
+      "GN_s3",
+      "GN_s4",
+      "GN_s5"
+     ]
+    ],
+    "n": 704,
+    "wins": 224,
+    "losses": 464,
+    "ties": 16,
+    "s": 0.3181818181818182,
+    "s_d": 0.32558139534883723,
+    "wilson_s_d": [
+     0.29161923295933867,
+     0.36148048094173124
+    ],
+    "mean_x": 0.03678593168118282,
+    "median_x": 0.00768132566748664,
+    "statistic": 0.32558139534883723,
+    "p": 3.369029008981804e-20,
+    "sign": -1,
+    "p_holm": 1.0107087026945412e-19,
+    "p_bonferroni": 1.0107087026945412e-19,
+    "confirmed": true
+   },
+   {
+    "id": "S-teach3",
+    "completed": true,
+    "two_sided": true,
+    "arms": [
+     [
+      "network_heuristic_H30"
+     ],
+     [
+      "all_free"
+     ]
+    ],
+    "n": 704,
+    "wins": 368,
+    "losses": 306,
+    "ties": 30,
+    "s": 0.5227272727272727,
+    "s_d": 0.5459940652818991,
+    "wilson_s_d": [
+     0.5082517101994588,
+     0.5832151058136357
+    ],
+    "mean_x": -0.08706800511315743,
+    "median_x": -0.005120409451151669,
+    "statistic": 0.5459940652818991,
+    "p": 0.01872559615734936,
+    "sign": 1,
+    "p_holm": 0.01872559615734936,
+    "p_bonferroni": 0.05617678847204808,
+    "confirmed": true
+   }
+  ]
+ },
+ "created": "2026-12-07T10:18:09",
+ "set_aside": [],
+ "files_set_aside": []
+}

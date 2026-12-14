@@ -1,0 +1,735 @@
+{
+ "source": "training data: one row per PPO update in trust_log.csv (revision1.trust_train); agreement is measured on the eval-mode greedy policy before each update",
+ "definitions": {
+  "draws": "training episodes started; each draws its instance seed from the 30,000-seed pool",
+  "trusted_share_of_draws": "share of the draws whose pool label is 1 (trusted)",
+  "agreement": "share of the group designations on trusted transitions that equal the teacher's (whole run, and the rows with step > the run's last step - 10,240)",
+  "untrusted_free_share": "share of the group designations on untrusted transitions that are free",
+  "wall_clock_hours_shared_machine": "time_elapsed of the jsonl log; shared machine, not for timing tables"
+ },
+ "arms": {
+  "TGI30": {
+   "status": "trust-gated agents, H = 30 teacher (Trust-gated PPO)",
+   "pooled": {
+    "runs": 10,
+    "draws": 50736,
+    "trusted_draws": 20849,
+    "trusted_share_of_draws": 0.41093109429202146,
+    "trusted_share_of_transitions": 0.41112225506756755,
+    "agreement_whole_run": 0.8277008461410064,
+    "agreement_last_10240_steps": 0.8116038823755526,
+    "untrusted_free_share": 0.7796767571734629,
+    "range_over_runs": {
+     "draws": [
+      5072,
+      5088
+     ],
+     "trusted_share_of_draws": [
+      0.4037854889589905,
+      0.4231072555205047
+     ],
+     "agreement_whole_run": [
+      0.8131390576782362,
+      0.8428233168208867
+     ],
+     "agreement_last_10240_steps": [
+      0.7719767960731816,
+      0.8264521894548704
+     ],
+     "untrusted_free_share": [
+      0.76601341605806,
+      0.7939588029190564
+     ],
+     "last_step": [
+      151552,
+      151552
+     ]
+    }
+   },
+   "runs": {
+    "TGI30_s1": {
+     "teacher": "H30",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5072,
+     "trusted_draws": 2065,
+     "trusted_share_of_draws": 0.40713722397476343,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.40692303631756754,
+     "agreement_whole_run": 0.8173893303064699,
+     "agreement_last_10240_steps": 0.821906779661017,
+     "untrusted_free_share": 0.7860817516299148,
+     "sums": {
+      "episodes_started": 5072,
+      "trusted_started": 2065,
+      "trusted_transitions": 61670,
+      "trusted_groups": 308350,
+      "trusted_agree": 252042,
+      "untrusted_transitions": 89882,
+      "untrusted_groups": 449410,
+      "untrusted_free": 353273
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 23600,
+      "trusted_agree": 19397
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 5.516513414449162
+    },
+    "TGI30_s2": {
+     "teacher": "H30",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5072,
+     "trusted_draws": 2058,
+     "trusted_share_of_draws": 0.4057570977917981,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.4060256545608108,
+     "agreement_whole_run": 0.8310039977898398,
+     "agreement_last_10240_steps": 0.8233684210526315,
+     "untrusted_free_share": 0.7715679086404941,
+     "sums": {
+      "episodes_started": 5072,
+      "trusted_started": 2058,
+      "trusted_transitions": 61534,
+      "trusted_groups": 307670,
+      "trusted_agree": 255675,
+      "untrusted_transitions": 90018,
+      "untrusted_groups": 450090,
+      "untrusted_free": 347275
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 19000,
+      "trusted_agree": 15644
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 5.511073594821824
+    },
+    "TGI30_s3": {
+     "teacher": "H30",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5072,
+     "trusted_draws": 2112,
+     "trusted_share_of_draws": 0.416403785488959,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.41684702280405406,
+     "agreement_whole_run": 0.831455978725425,
+     "agreement_last_10240_steps": 0.8264521894548704,
+     "untrusted_free_share": 0.772454683292222,
+     "sums": {
+      "episodes_started": 5072,
+      "trusted_started": 2112,
+      "trusted_transitions": 63174,
+      "trusted_groups": 315870,
+      "trusted_agree": 262632,
+      "untrusted_transitions": 88378,
+      "untrusted_groups": 441890,
+      "untrusted_free": 341340
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 22380,
+      "trusted_agree": 18496
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 7.931069201562139
+    },
+    "TGI30_s4": {
+     "teacher": "H30",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5072,
+     "trusted_draws": 2048,
+     "trusted_share_of_draws": 0.4037854889589905,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.4040593327702703,
+     "agreement_whole_run": 0.8290058135737148,
+     "agreement_last_10240_steps": 0.8078664402942841,
+     "untrusted_free_share": 0.7729837459586342,
+     "sums": {
+      "episodes_started": 5072,
+      "trusted_started": 2048,
+      "trusted_transitions": 61236,
+      "trusted_groups": 306180,
+      "trusted_agree": 253825,
+      "untrusted_transitions": 90316,
+      "untrusted_groups": 451580,
+      "untrusted_free": 349064
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 17670,
+      "trusted_agree": 14275
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 7.971220839420955
+    },
+    "TGI30_s5": {
+     "teacher": "H30",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5072,
+     "trusted_draws": 2059,
+     "trusted_share_of_draws": 0.40595425867507884,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.40589368665540543,
+     "agreement_whole_run": 0.8199141658809377,
+     "agreement_last_10240_steps": 0.8051995798319328,
+     "untrusted_free_share": 0.7928696772473844,
+     "sums": {
+      "episodes_started": 5072,
+      "trusted_started": 2059,
+      "trusted_transitions": 61514,
+      "trusted_groups": 307570,
+      "trusted_agree": 252181,
+      "untrusted_transitions": 90038,
+      "untrusted_groups": 450190,
+      "untrusted_free": 356942
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 19040,
+      "trusted_agree": 15331
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 7.871875422000885
+    },
+    "TGI30_s6": {
+     "teacher": "H30",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5072,
+     "trusted_draws": 2146,
+     "trusted_share_of_draws": 0.4231072555205047,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.4235773859797297,
+     "agreement_whole_run": 0.8428233168208867,
+     "agreement_last_10240_steps": 0.8100445324096982,
+     "untrusted_free_share": 0.76601341605806,
+     "sums": {
+      "episodes_started": 5072,
+      "trusted_started": 2146,
+      "trusted_transitions": 64194,
+      "trusted_groups": 320970,
+      "trusted_agree": 270521,
+      "untrusted_transitions": 87358,
+      "untrusted_groups": 436790,
+      "untrusted_free": 334587
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 20210,
+      "trusted_agree": 16371
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 7.9064011414183515
+    },
+    "TGI30_s7": {
+     "teacher": "H30",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5072,
+     "trusted_draws": 2067,
+     "trusted_share_of_draws": 0.40753154574132494,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.40731894003378377,
+     "agreement_whole_run": 0.8263793941357525,
+     "agreement_last_10240_steps": 0.8218467396477868,
+     "untrusted_free_share": 0.7803923315000779,
+     "sums": {
+      "episodes_started": 5072,
+      "trusted_started": 2067,
+      "trusted_transitions": 61730,
+      "trusted_groups": 308650,
+      "trusted_agree": 255062,
+      "untrusted_transitions": 89822,
+      "untrusted_groups": 449110,
+      "untrusted_free": 350482
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 21010,
+      "trusted_agree": 17267
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 8.004930964112281
+    },
+    "TGI30_s8": {
+     "teacher": "H30",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5072,
+     "trusted_draws": 2106,
+     "trusted_share_of_draws": 0.4152208201892745,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.4148147170608108,
+     "agreement_whole_run": 0.8131390576782362,
+     "agreement_last_10240_steps": 0.7719767960731816,
+     "untrusted_free_share": 0.7834810454863226,
+     "sums": {
+      "episodes_started": 5072,
+      "trusted_started": 2106,
+      "trusted_transitions": 62866,
+      "trusted_groups": 314330,
+      "trusted_agree": 255594,
+      "untrusted_transitions": 88686,
+      "untrusted_groups": 443430,
+      "untrusted_free": 347419
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 22410,
+      "trusted_agree": 17300
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 8.295697425670093
+    },
+    "TGI30_s9": {
+     "teacher": "H30",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5088,
+     "trusted_draws": 2076,
+     "trusted_share_of_draws": 0.4080188679245283,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.4086650126689189,
+     "agreement_whole_run": 0.8290922595020506,
+     "agreement_last_10240_steps": 0.809448035803083,
+     "untrusted_free_share": 0.7939588029190564,
+     "sums": {
+      "episodes_started": 5088,
+      "trusted_started": 2076,
+      "trusted_transitions": 61934,
+      "trusted_groups": 309670,
+      "trusted_agree": 256745,
+      "untrusted_transitions": 89618,
+      "untrusted_groups": 448090,
+      "untrusted_free": 355765
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 20110,
+      "trusted_agree": 16278
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 8.03374229616589
+    },
+    "TGI30_s10": {
+     "teacher": "H30",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5072,
+     "trusted_draws": 2112,
+     "trusted_share_of_draws": 0.416403785488959,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.41709776182432434,
+     "agreement_whole_run": 0.8361576915775486,
+     "agreement_last_10240_steps": 0.8176289114147202,
+     "untrusted_free_share": 0.7765202626216889,
+     "sums": {
+      "episodes_started": 5072,
+      "trusted_started": 2112,
+      "trusted_transitions": 63212,
+      "trusted_groups": 316060,
+      "trusted_agree": 264276,
+      "untrusted_transitions": 88340,
+      "untrusted_groups": 441700,
+      "untrusted_free": 342989
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 22690,
+      "trusted_agree": 18552
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 7.993389011952612
+    }
+   }
+  },
+  "TGI10x": {
+   "status": "exploratory: trust-gated agents, H = 10 teacher",
+   "pooled": {
+    "runs": 10,
+    "draws": 50592,
+    "trusted_draws": 16038,
+    "trusted_share_of_draws": 0.3170066413662239,
+    "trusted_share_of_transitions": 0.31705421241554055,
+    "agreement_whole_run": 0.8117393892221052,
+    "agreement_last_10240_steps": 0.8107751575998132,
+    "untrusted_free_share": 0.8008753470954129,
+    "range_over_runs": {
+     "draws": [
+      5056,
+      5072
+     ],
+     "trusted_share_of_draws": [
+      0.30537974683544306,
+      0.3374208860759494
+     ],
+     "agreement_whole_run": [
+      0.791839470487202,
+      0.8279633831468586
+     ],
+     "agreement_last_10240_steps": [
+      0.7149651972157772,
+      0.8456901748040988
+     ],
+     "untrusted_free_share": [
+      0.7826243677062173,
+      0.8182044119063674
+     ],
+     "last_step": [
+      151552,
+      151552
+     ]
+    }
+   },
+   "runs": {
+    "TGI10x_s1": {
+     "teacher": "H10",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5072,
+     "trusted_draws": 1583,
+     "trusted_share_of_draws": 0.3121056782334385,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.3124340160472973,
+     "agreement_whole_run": 0.8084772967265047,
+     "agreement_last_10240_steps": 0.7911801242236025,
+     "untrusted_free_share": 0.7834686474347902,
+     "sums": {
+      "episodes_started": 5072,
+      "trusted_started": 1583,
+      "trusted_transitions": 47350,
+      "trusted_groups": 236750,
+      "trusted_agree": 191407,
+      "untrusted_transitions": 104202,
+      "untrusted_groups": 521010,
+      "untrusted_free": 408195
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 16100,
+      "trusted_agree": 12738
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 5.876531208753586
+    },
+    "TGI10x_s2": {
+     "teacher": "H10",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5072,
+     "trusted_draws": 1626,
+     "trusted_share_of_draws": 0.32058359621451105,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.3205368454391892,
+     "agreement_whole_run": 0.8149285684877928,
+     "agreement_last_10240_steps": 0.8087437742114001,
+     "untrusted_free_share": 0.8112028278983044,
+     "sums": {
+      "episodes_started": 5072,
+      "trusted_started": 1626,
+      "trusted_transitions": 48578,
+      "trusted_groups": 242890,
+      "trusted_agree": 197938,
+      "untrusted_transitions": 102974,
+      "untrusted_groups": 514870,
+      "untrusted_free": 417664
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 18070,
+      "trusted_agree": 14614
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 5.877076166007254
+    },
+    "TGI10x_s3": {
+     "teacher": "H10",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5056,
+     "trusted_draws": 1706,
+     "trusted_share_of_draws": 0.3374208860759494,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.3373363597972973,
+     "agreement_whole_run": 0.8279633831468586,
+     "agreement_last_10240_steps": 0.8302999491611591,
+     "untrusted_free_share": 0.7826243677062173,
+     "sums": {
+      "episodes_started": 5056,
+      "trusted_started": 1706,
+      "trusted_transitions": 51124,
+      "trusted_groups": 255620,
+      "trusted_agree": 211644,
+      "untrusted_transitions": 100428,
+      "untrusted_groups": 502140,
+      "untrusted_free": 392987
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 19670,
+      "trusted_agree": 16332
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 7.738907576931847
+    },
+    "TGI10x_s4": {
+     "teacher": "H10",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5056,
+     "trusted_draws": 1607,
+     "trusted_share_of_draws": 0.3178401898734177,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.31768633868243246,
+     "agreement_whole_run": 0.8072321688198396,
+     "agreement_last_10240_steps": 0.8406402604449268,
+     "untrusted_free_share": 0.7957178500280448,
+     "sums": {
+      "episodes_started": 5056,
+      "trusted_started": 1607,
+      "trusted_transitions": 48146,
+      "trusted_groups": 240730,
+      "trusted_agree": 194325,
+      "untrusted_transitions": 103406,
+      "untrusted_groups": 517030,
+      "untrusted_free": 411410
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 18430,
+      "trusted_agree": 15493
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 7.683098873562283
+    },
+    "TGI10x_s5": {
+     "teacher": "H10",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5056,
+     "trusted_draws": 1544,
+     "trusted_share_of_draws": 0.30537974683544306,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.30547930743243246,
+     "agreement_whole_run": 0.80322274062554,
+     "agreement_last_10240_steps": 0.8147342995169082,
+     "untrusted_free_share": 0.7991620430189252,
+     "sums": {
+      "episodes_started": 5056,
+      "trusted_started": 1544,
+      "trusted_transitions": 46296,
+      "trusted_groups": 231480,
+      "trusted_agree": 185930,
+      "untrusted_transitions": 105256,
+      "untrusted_groups": 526280,
+      "untrusted_free": 420583
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 16560,
+      "trusted_agree": 13492
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 13.54301553580496
+    },
+    "TGI10x_s6": {
+     "teacher": "H10",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5056,
+     "trusted_draws": 1614,
+     "trusted_share_of_draws": 0.3192246835443038,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.31928315033783783,
+     "agreement_whole_run": 0.812780028106142,
+     "agreement_last_10240_steps": 0.7149651972157772,
+     "untrusted_free_share": 0.7966713194525222,
+     "sums": {
+      "episodes_started": 5056,
+      "trusted_started": 1614,
+      "trusted_transitions": 48388,
+      "trusted_groups": 241940,
+      "trusted_agree": 196644,
+      "untrusted_transitions": 103164,
+      "untrusted_groups": 515820,
+      "untrusted_free": 410939
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 17240,
+      "trusted_agree": 12326
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 13.50735577305158
+    },
+    "TGI10x_s7": {
+     "teacher": "H10",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5056,
+     "trusted_draws": 1593,
+     "trusted_share_of_draws": 0.31507120253164556,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.31502058699324326,
+     "agreement_whole_run": 0.791839470487202,
+     "agreement_last_10240_steps": 0.7997883597883598,
+     "untrusted_free_share": 0.8182044119063674,
+     "sums": {
+      "episodes_started": 5056,
+      "trusted_started": 1593,
+      "trusted_transitions": 47742,
+      "trusted_groups": 238710,
+      "trusted_agree": 189020,
+      "untrusted_transitions": 103810,
+      "untrusted_groups": 519050,
+      "untrusted_free": 424689
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 18900,
+      "trusted_agree": 15116
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 13.60410224424468
+    },
+    "TGI10x_s8": {
+     "teacher": "H10",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5056,
+     "trusted_draws": 1632,
+     "trusted_share_of_draws": 0.3227848101265823,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.32289907094594594,
+     "agreement_whole_run": 0.8113617786496649,
+     "agreement_last_10240_steps": 0.8434027777777777,
+     "untrusted_free_share": 0.8001676151867155,
+     "sums": {
+      "episodes_started": 5056,
+      "trusted_started": 1632,
+      "trusted_transitions": 48936,
+      "trusted_groups": 244680,
+      "trusted_agree": 198524,
+      "untrusted_transitions": 102616,
+      "untrusted_groups": 513080,
+      "untrusted_free": 410550
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 14400,
+      "trusted_agree": 12145
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 13.581751272479693
+    },
+    "TGI10x_s9": {
+     "teacher": "H10",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5056,
+     "trusted_draws": 1544,
+     "trusted_share_of_draws": 0.30537974683544306,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.30547930743243246,
+     "agreement_whole_run": 0.8279376188007603,
+     "agreement_last_10240_steps": 0.8213541666666667,
+     "untrusted_free_share": 0.8079881431937371,
+     "sums": {
+      "episodes_started": 5056,
+      "trusted_started": 1544,
+      "trusted_transitions": 46296,
+      "trusted_groups": 231480,
+      "trusted_agree": 191651,
+      "untrusted_transitions": 105256,
+      "untrusted_groups": 526280,
+      "untrusted_free": 425228
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 15360,
+      "trusted_agree": 12616
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 13.519777182075712
+    },
+    "TGI10x_s10": {
+     "teacher": "H10",
+     "mode": "teacher",
+     "omega": 0.3,
+     "last_step": 151552,
+     "updates": 74,
+     "draws": 5056,
+     "trusted_draws": 1589,
+     "trusted_share_of_draws": 0.3142800632911392,
+     "transitions": 151552,
+     "trusted_share_of_transitions": 0.3143871410472973,
+     "agreement_whole_run": 0.8106829534483483,
+     "agreement_last_10240_steps": 0.8456901748040988,
+     "untrusted_free_share": 0.8129597905799473,
+     "sums": {
+      "episodes_started": 5056,
+      "trusted_started": 1589,
+      "trusted_transitions": 47646,
+      "trusted_groups": 238230,
+      "trusted_agree": 193129,
+      "untrusted_transitions": 103906,
+      "untrusted_groups": 519530,
+      "untrusted_free": 422357
+     },
+     "sums_last_10240_steps": {
+      "trusted_groups": 16590,
+      "trusted_agree": 14030
+     },
+     "jsonl_files": 1,
+     "jsonl_last_timesteps": 151552,
+     "wall_clock_hours_shared_machine": 13.39993417541186
+    }
+   }
+  }
+ },
+ "created": "2026-12-10T16:59:42"
+}

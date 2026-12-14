@@ -1,0 +1,1001 @@
+{
+ "family": "regime tests: their own family (Holm over m = 18, family-wise error 0.05; Bonferroni x18 printed beside each Holm p); they enter no other family",
+ "specification": "the analysis plan, Section 12, fixed 2026-12-10 16:33",
+ "data_labels": [
+  "Sets B-D: specified after Sets B-D were opened (2026-12-07); the hypotheses were named before (2026-12-02). Never 'fixed before'."
+ ],
+ "script": "regime_tests.py",
+ "script_sha256": "36d2d62d778085b62121b253e3d1b757a26429fb6e26d3bda38da7df150a2c66",
+ "common_module_sha256": "36d2d62d778085b62121b253e3d1b757a26429fb6e26d3bda38da7df150a2c66",
+ "created": "2026-12-10T17:08:20",
+ "learners": {
+  "tested": {
+   "G": [
+    "G_s1",
+    "G_s2",
+    "G_s3",
+    "G_s4",
+    "G_s5"
+   ],
+   "P": [
+    "P_s1",
+    "P_s2",
+    "P_s3",
+    "P_s4",
+    "P_s5"
+   ]
+  },
+  "descriptive_ten_seeds": {
+   "G": [
+    "G_s1",
+    "G_s2",
+    "G_s3",
+    "G_s4",
+    "G_s5",
+    "GN_s1",
+    "GN_s2",
+    "GN_s3",
+    "GN_s4",
+    "GN_s5"
+   ],
+   "P": [
+    "P_s1",
+    "P_s2",
+    "P_s3",
+    "P_s4",
+    "P_s5",
+    "PN_s1",
+    "PN_s2",
+    "PN_s3",
+    "PN_s4",
+    "PN_s5"
+   ]
+  }
+ },
+ "episodes_without_epoch": {
+  "set_B_stable": 0,
+  "set_B_borderline": 0,
+  "set_B_unstable": 0,
+  "set_C_threshold_grid": 0,
+  "set_D_topology_grid": 0
+ },
+ "holm_m": 18,
+ "tests": [
+  {
+   "id": "RT1",
+   "j": 1,
+   "hypothesis": "H-C1",
+   "learner": "G",
+   "view": "net",
+   "set": "set_C_threshold_grid",
+   "outcome": "r_i(L, AF)",
+   "feature": "u (mean paid uptake)",
+   "n": 180,
+   "statistic_name": "rho_bar",
+   "statistic": -0.8569651584011561,
+   "direction": "rho_bar < 0",
+   "in_stated_direction": true,
+   "p": 9.999000099990002e-05,
+   "per_block": [
+    -0.8519567738607565,
+    -0.8566280566280566,
+    -0.8781714634474692,
+    -0.8084942084942085,
+    -0.8895752895752895
+   ],
+   "per_seed": {
+    "G_s1": -0.8513245975741506,
+    "G_s2": -0.8067213196892146,
+    "G_s3": -0.8380700264379938,
+    "G_s4": -0.826315734354368,
+    "G_s5": -0.849717817468191
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "generator_j": 101,
+    "statistic": -0.8558558558558558,
+    "p": 9.999000099990002e-05
+   },
+   "p_holm": 0.0011998800119988001,
+   "p_bonferroni": 0.0017998200179982003,
+   "significant": true
+  },
+  {
+   "id": "RT2",
+   "j": 2,
+   "hypothesis": "H-C1",
+   "learner": "G",
+   "view": "prov",
+   "set": "set_C_threshold_grid",
+   "outcome": "r_i(L, AF)",
+   "feature": "u (mean paid uptake)",
+   "n": 180,
+   "statistic_name": "rho_bar",
+   "statistic": -0.7716514481438209,
+   "direction": "rho_bar < 0",
+   "in_stated_direction": true,
+   "p": 9.999000099990002e-05,
+   "per_block": [
+    -0.7639032179041598,
+    -0.6846846846846847,
+    -0.825885554346476,
+    -0.7534105534105534,
+    -0.8303732303732304
+   ],
+   "per_seed": {
+    "G_s1": -0.777898798251335,
+    "G_s2": -0.7614385466591302,
+    "G_s3": -0.765032220965876,
+    "G_s4": -0.7109707773833533,
+    "G_s5": -0.7803099294144804
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "generator_j": 102,
+    "statistic": -0.7717889317889318,
+    "p": 9.999000099990002e-05
+   },
+   "p_holm": 0.0011998800119988001,
+   "p_bonferroni": 0.0017998200179982003,
+   "significant": true
+  },
+  {
+   "id": "RT3",
+   "j": 3,
+   "hypothesis": "H-C1",
+   "learner": "P",
+   "view": "net",
+   "set": "set_C_threshold_grid",
+   "outcome": "r_i(L, AF)",
+   "feature": "u (mean paid uptake)",
+   "n": 180,
+   "statistic_name": "rho_bar",
+   "statistic": -0.806456033439553,
+   "direction": "rho_bar < 0",
+   "in_stated_direction": true,
+   "p": 9.999000099990002e-05,
+   "per_block": [
+    -0.8184019746644879,
+    -0.7813327376110862,
+    -0.8665858227806983,
+    -0.7881610574470473,
+    -0.7777985746944448
+   ],
+   "per_seed": {
+    "P_s1": -0.745123758346653,
+    "P_s2": -0.6924376384437059,
+    "P_s3": -0.7439723263497342,
+    "P_s4": 0.0,
+    "P_s5": -0.8050594476416564
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "generator_j": 103,
+    "statistic": -0.757840337606119,
+    "p": 9.999000099990002e-05
+   },
+   "p_holm": 0.0011998800119988001,
+   "p_bonferroni": 0.0017998200179982003,
+   "significant": true
+  },
+  {
+   "id": "RT4",
+   "j": 4,
+   "hypothesis": "H-C1",
+   "learner": "P",
+   "view": "prov",
+   "set": "set_C_threshold_grid",
+   "outcome": "r_i(L, AF)",
+   "feature": "u (mean paid uptake)",
+   "n": 180,
+   "statistic_name": "rho_bar",
+   "statistic": -0.7991978730531746,
+   "direction": "rho_bar < 0",
+   "in_stated_direction": true,
+   "p": 9.999000099990002e-05,
+   "per_block": [
+    -0.8178446699490202,
+    -0.7790708733444357,
+    -0.8622324874072317,
+    -0.7709175472706562,
+    -0.7659237872945296
+   ],
+   "per_seed": {
+    "P_s1": -0.7407205112111106,
+    "P_s2": -0.6900742015026325,
+    "P_s3": -0.7408294232374607,
+    "P_s4": 0.0,
+    "P_s5": -0.7916718247728197
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "generator_j": 104,
+    "statistic": -0.751580650596128,
+    "p": 9.999000099990002e-05
+   },
+   "p_holm": 0.0011998800119988001,
+   "p_bonferroni": 0.0017998200179982003,
+   "significant": true
+  },
+  {
+   "id": "RT5",
+   "j": 5,
+   "hypothesis": "H-C2",
+   "learner": "G",
+   "view": null,
+   "set": "set_C_threshold_grid",
+   "outcome": "s_i(L) (share free)",
+   "feature": "d_bar (mean price sensitivity)",
+   "n": 180,
+   "statistic_name": "rho_bar",
+   "statistic": 0.9906176276810639,
+   "direction": "rho_bar > 0",
+   "in_stated_direction": true,
+   "p": 9.999000099990002e-05,
+   "per_block": [
+    0.9938223938223938,
+    0.9879021879021879,
+    0.9896389749561564,
+    0.990990990990991,
+    0.9907335907335907
+   ],
+   "per_seed": {
+    "G_s1": 0.9928235530720242,
+    "G_s2": 0.9761354693016999,
+    "G_s3": 0.9427930705276042,
+    "G_s4": 0.9851113505970757,
+    "G_s5": 0.9904221221976615
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "generator_j": 105,
+    "statistic": 0.9939768339768341,
+    "p": 9.999000099990002e-05
+   },
+   "p_holm": 0.0011998800119988001,
+   "p_bonferroni": 0.0017998200179982003,
+   "significant": true
+  },
+  {
+   "id": "RT6",
+   "j": 6,
+   "hypothesis": "H-C2",
+   "learner": "P",
+   "view": null,
+   "set": "set_C_threshold_grid",
+   "outcome": "s_i(L) (share free)",
+   "feature": "d_bar (mean price sensitivity)",
+   "n": 180,
+   "statistic_name": "rho_bar",
+   "statistic": 0.9324097462768014,
+   "direction": "rho_bar > 0",
+   "in_stated_direction": true,
+   "p": 9.999000099990002e-05,
+   "per_block": [
+    0.9347437376086625,
+    0.9228966088147035,
+    0.9362391887561642,
+    0.9605961592109588,
+    0.9075730369935179
+   ],
+   "per_seed": {
+    "P_s1": 0.796502567551435,
+    "P_s2": 0.7367848071893036,
+    "P_s3": 0.7950284587801276,
+    "P_s4": 0.0,
+    "P_s5": 0.931691362677522
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "generator_j": 106,
+    "statistic": 0.9328116081199096,
+    "p": 9.999000099990002e-05
+   },
+   "p_holm": 0.0011998800119988001,
+   "p_bonferroni": 0.0017998200179982003,
+   "significant": true
+  },
+  {
+   "id": "RT7",
+   "j": null,
+   "hypothesis": "H-D1",
+   "learner": "G",
+   "view": "net",
+   "set": "set_D_topology_grid",
+   "outcome": "delta = r(L, AF) at mean degree 4 minus r(L, AF) at mean degree 10",
+   "n": 18,
+   "zeros_dropped": 0,
+   "statistic_name": "T_plus",
+   "statistic": 8.0,
+   "rank_biserial": -0.9064327485380117,
+   "median_delta": -0.17019206544463616,
+   "direction": "r_rb < 0",
+   "in_stated_direction": true,
+   "p": 0.00019073486328125,
+   "per_seed": {
+    "G_s1": {
+     "t_plus": 8.0,
+     "rank_biserial": -0.9064327485380117
+    },
+    "G_s2": {
+     "t_plus": 4.0,
+     "rank_biserial": -0.9532163742690059
+    },
+    "G_s3": {
+     "t_plus": 6.0,
+     "rank_biserial": -0.9298245614035088
+    },
+    "G_s4": {
+     "t_plus": 6.0,
+     "rank_biserial": -0.9298245614035088
+    },
+    "G_s5": {
+     "t_plus": 15.0,
+     "rank_biserial": -0.8245614035087719
+    }
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "t_plus": 8.0,
+    "rank_biserial": -0.9064327485380117,
+    "zeros_dropped": 0,
+    "p": 0.00019073486328125
+   },
+   "p_holm": 0.0011998800119988001,
+   "p_bonferroni": 0.0034332275390625,
+   "significant": true
+  },
+  {
+   "id": "RT8",
+   "j": null,
+   "hypothesis": "H-D1",
+   "learner": "G",
+   "view": "prov",
+   "set": "set_D_topology_grid",
+   "outcome": "delta = r(L, AF) at mean degree 4 minus r(L, AF) at mean degree 10",
+   "n": 18,
+   "zeros_dropped": 0,
+   "statistic_name": "T_plus",
+   "statistic": 25.0,
+   "rank_biserial": -0.7076023391812866,
+   "median_delta": -0.047014904575367944,
+   "direction": "r_rb < 0",
+   "in_stated_direction": true,
+   "p": 0.0065765380859375,
+   "per_seed": {
+    "G_s1": {
+     "t_plus": 20.0,
+     "rank_biserial": -0.7660818713450293
+    },
+    "G_s2": {
+     "t_plus": 35.0,
+     "rank_biserial": -0.5906432748538012
+    },
+    "G_s3": {
+     "t_plus": 12.0,
+     "rank_biserial": -0.8596491228070176
+    },
+    "G_s4": {
+     "t_plus": 45.0,
+     "rank_biserial": -0.47368421052631576
+    },
+    "G_s5": {
+     "t_plus": 41.0,
+     "rank_biserial": -0.52046783625731
+    }
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "t_plus": 24.0,
+    "rank_biserial": -0.7192982456140351,
+    "zeros_dropped": 0,
+    "p": 0.0055999755859375
+   },
+   "p_holm": 0.0197296142578125,
+   "p_bonferroni": 0.118377685546875,
+   "significant": true
+  },
+  {
+   "id": "RT9",
+   "j": null,
+   "hypothesis": "H-D1",
+   "learner": "P",
+   "view": "net",
+   "set": "set_D_topology_grid",
+   "outcome": "delta = r(L, AF) at mean degree 4 minus r(L, AF) at mean degree 10",
+   "n": 18,
+   "zeros_dropped": 0,
+   "statistic_name": "T_plus",
+   "statistic": 9.0,
+   "rank_biserial": -0.8947368421052632,
+   "median_delta": -0.13546636841551876,
+   "direction": "r_rb < 0",
+   "in_stated_direction": true,
+   "p": 0.00025177001953125,
+   "per_seed": {
+    "P_s1": {
+     "t_plus": 6.0,
+     "rank_biserial": -0.9298245614035088
+    },
+    "P_s2": {
+     "t_plus": 8.0,
+     "rank_biserial": -0.8666666666666667
+    },
+    "P_s3": {
+     "t_plus": 5.0,
+     "rank_biserial": -0.9415204678362573
+    },
+    "P_s4": {
+     "t_plus": 0.0,
+     "rank_biserial": 0.0
+    },
+    "P_s5": {
+     "t_plus": 15.0,
+     "rank_biserial": -0.8245614035087719
+    }
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "t_plus": 8.0,
+    "rank_biserial": -0.9064327485380117,
+    "zeros_dropped": 0,
+    "p": 0.00019073486328125
+   },
+   "p_holm": 0.00125885009765625,
+   "p_bonferroni": 0.0045318603515625,
+   "significant": true
+  },
+  {
+   "id": "RT10",
+   "j": null,
+   "hypothesis": "H-D1",
+   "learner": "P",
+   "view": "prov",
+   "set": "set_D_topology_grid",
+   "outcome": "delta = r(L, AF) at mean degree 4 minus r(L, AF) at mean degree 10",
+   "n": 18,
+   "zeros_dropped": 0,
+   "statistic_name": "T_plus",
+   "statistic": 10.0,
+   "rank_biserial": -0.8830409356725146,
+   "median_delta": -0.08052774495525433,
+   "direction": "r_rb < 0",
+   "in_stated_direction": true,
+   "p": 0.00032806396484375,
+   "per_seed": {
+    "P_s1": {
+     "t_plus": 6.0,
+     "rank_biserial": -0.9298245614035088
+    },
+    "P_s2": {
+     "t_plus": 6.0,
+     "rank_biserial": -0.9
+    },
+    "P_s3": {
+     "t_plus": 4.0,
+     "rank_biserial": -0.9532163742690059
+    },
+    "P_s4": {
+     "t_plus": 0.0,
+     "rank_biserial": 0.0
+    },
+    "P_s5": {
+     "t_plus": 22.0,
+     "rank_biserial": -0.7426900584795322
+    }
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "t_plus": 10.0,
+    "rank_biserial": -0.8830409356725146,
+    "zeros_dropped": 0,
+    "p": 0.00032806396484375
+   },
+   "p_holm": 0.001312255859375,
+   "p_bonferroni": 0.0059051513671875,
+   "significant": true
+  },
+  {
+   "id": "RT11",
+   "j": null,
+   "hypothesis": "Set B",
+   "learner": "G",
+   "view": "net",
+   "set": [
+    "set_B_stable",
+    "set_B_borderline",
+    "set_B_unstable"
+   ],
+   "outcome": "r_i(L, AF)",
+   "reference": "all_free",
+   "n": 90,
+   "statistic_name": "H (Kruskal-Wallis)",
+   "statistic": 29.876219825796134,
+   "epsilon_sq": 0.33568786321119254,
+   "direction": null,
+   "in_stated_direction": null,
+   "p": 3.2543277895318453e-07,
+   "per_stratum": {
+    "set_B_stable": {
+     "median": -0.43904296335321696,
+     "mean": -0.6384860453317077
+    },
+    "set_B_borderline": {
+     "median": -0.0072314160524811,
+     "mean": -0.11339720095633245
+    },
+    "set_B_unstable": {
+     "median": -0.0027164700515420687,
+     "mean": -0.043918912923529556
+    }
+   },
+   "per_seed": {
+    "G_s1": 30.499981561138576,
+    "G_s2": 26.139316422925422,
+    "G_s3": 20.291841470565476,
+    "G_s4": 32.085518466495856,
+    "G_s5": 29.553358442669307
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "statistic": 31.837191005992462,
+    "epsilon_sq": 0.35772124725834226,
+    "p": 1.2207923900619706e-07
+   },
+   "p_holm": 4.2306261263913986e-06,
+   "p_bonferroni": 5.857790021157321e-06,
+   "significant": true
+  },
+  {
+   "id": "RT12",
+   "j": null,
+   "hypothesis": "Set B",
+   "learner": "G",
+   "view": "prov",
+   "set": [
+    "set_B_stable",
+    "set_B_borderline",
+    "set_B_unstable"
+   ],
+   "outcome": "r_i(L, AF)",
+   "reference": "all_free",
+   "n": 90,
+   "statistic_name": "H (Kruskal-Wallis)",
+   "statistic": 34.97824321982855,
+   "epsilon_sq": 0.3930139687621185,
+   "direction": null,
+   "in_stated_direction": null,
+   "p": 2.538463899316012e-08,
+   "per_stratum": {
+    "set_B_stable": {
+     "median": -0.2272688614870243,
+     "mean": -0.40977558885672516
+    },
+    "set_B_borderline": {
+     "median": -3.011392589682743e-06,
+     "mean": -0.019651963656588296
+    },
+    "set_B_unstable": {
+     "median": 0.0,
+     "mean": -0.0038396542908400175
+    }
+   },
+   "per_seed": {
+    "G_s1": 37.678021152401364,
+    "G_s2": 32.00303616183316,
+    "G_s3": 22.77391024151703,
+    "G_s4": 37.49326916191575,
+    "G_s5": 35.27947573913887
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "statistic": 37.753471301473894,
+    "epsilon_sq": 0.42419630675813363,
+    "p": 6.3377903737411e-09
+   },
+   "p_holm": 3.5538494590424165e-07,
+   "p_bonferroni": 4.5692350187688216e-07,
+   "significant": true
+  },
+  {
+   "id": "RT13",
+   "j": null,
+   "hypothesis": "Set B",
+   "learner": "G",
+   "view": "net",
+   "set": [
+    "set_B_stable",
+    "set_B_borderline",
+    "set_B_unstable"
+   ],
+   "outcome": "r_i(L, H10)",
+   "reference": "network_heuristic",
+   "n": 90,
+   "statistic_name": "H (Kruskal-Wallis)",
+   "statistic": 45.42342478796407,
+   "epsilon_sq": 0.5103755594153266,
+   "direction": null,
+   "in_stated_direction": null,
+   "p": 1.3690793901356155e-10,
+   "per_stratum": {
+    "set_B_stable": {
+     "median": 0.28180515712146276,
+     "mean": 0.3568012705269413
+    },
+    "set_B_borderline": {
+     "median": -0.15339080107174363,
+     "mean": -0.34230736367554454
+    },
+    "set_B_unstable": {
+     "median": -0.03872035574448812,
+     "mean": -0.09394715858352333
+    }
+   },
+   "per_seed": {
+    "G_s1": 31.678857663176146,
+    "G_s2": 40.97950988881099,
+    "G_s3": 47.48122148045097,
+    "G_s4": 40.47822507967909,
+    "G_s5": 41.41298119939618
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "statistic": 43.983670423083936,
+    "epsilon_sq": 0.4941985440795948,
+    "p": 2.812336741554665e-10
+   },
+   "p_holm": 2.464342902244108e-09,
+   "p_bonferroni": 2.464342902244108e-09,
+   "significant": true
+  },
+  {
+   "id": "RT14",
+   "j": null,
+   "hypothesis": "Set B",
+   "learner": "G",
+   "view": "prov",
+   "set": [
+    "set_B_stable",
+    "set_B_borderline",
+    "set_B_unstable"
+   ],
+   "outcome": "r_i(L, H10)",
+   "reference": "network_heuristic",
+   "n": 90,
+   "statistic_name": "H (Kruskal-Wallis)",
+   "statistic": 42.83696600017014,
+   "epsilon_sq": 0.4813142247210129,
+   "direction": null,
+   "in_stated_direction": null,
+   "p": 4.989660791788671e-10,
+   "per_stratum": {
+    "set_B_stable": {
+     "median": 0.08999694638989926,
+     "mean": 0.2049378819294791
+    },
+    "set_B_borderline": {
+     "median": -0.20138363196093953,
+     "mean": -0.4170655824417944
+    },
+    "set_B_unstable": {
+     "median": -0.07086571091908761,
+     "mean": -0.12556649964133162
+    }
+   },
+   "per_seed": {
+    "G_s1": 26.510391678048652,
+    "G_s2": 38.60392583735345,
+    "G_s3": 45.9068595088944,
+    "G_s4": 37.17469062534341,
+    "G_s5": 39.57787374777002
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "statistic": 40.624927354895036,
+    "epsilon_sq": 0.45645985792016897,
+    "p": 1.5080269782303151e-09
+   },
+   "p_holm": 7.983457266861874e-09,
+   "p_bonferroni": 8.981389425219608e-09,
+   "significant": true
+  },
+  {
+   "id": "RT15",
+   "j": null,
+   "hypothesis": "Set B",
+   "learner": "P",
+   "view": "net",
+   "set": [
+    "set_B_stable",
+    "set_B_borderline",
+    "set_B_unstable"
+   ],
+   "outcome": "r_i(L, AF)",
+   "reference": "all_free",
+   "n": 90,
+   "statistic_name": "H (Kruskal-Wallis)",
+   "statistic": 7.492148904199972,
+   "epsilon_sq": 0.08418144836179745,
+   "direction": null,
+   "in_stated_direction": null,
+   "p": 0.02361024733457297,
+   "per_stratum": {
+    "set_B_stable": {
+     "median": -0.0176002891154369,
+     "mean": -0.24364747349822669
+    },
+    "set_B_borderline": {
+     "median": 0.0,
+     "mean": -0.05599232913250208
+    },
+    "set_B_unstable": {
+     "median": 0.0,
+     "mean": -0.035543138909516
+    }
+   },
+   "per_seed": {
+    "P_s1": 3.696600525505085,
+    "P_s2": 5.695905929711523,
+    "P_s3": 4.620987344558161,
+    "P_s4": null,
+    "P_s5": 10.190700053751657
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "statistic": 5.978942464477048,
+    "epsilon_sq": 0.06717912881434886,
+    "p": 0.05031403413024446
+   },
+   "p_holm": 0.02361024733457297,
+   "p_bonferroni": 0.4249844520223135,
+   "significant": true
+  },
+  {
+   "id": "RT16",
+   "j": null,
+   "hypothesis": "Set B",
+   "learner": "P",
+   "view": "prov",
+   "set": [
+    "set_B_stable",
+    "set_B_borderline",
+    "set_B_unstable"
+   ],
+   "outcome": "r_i(L, AF)",
+   "reference": "all_free",
+   "n": 90,
+   "statistic_name": "H (Kruskal-Wallis)",
+   "statistic": 9.276921925773848,
+   "epsilon_sq": 0.1042350778176837,
+   "direction": null,
+   "in_stated_direction": null,
+   "p": 0.009672572626264846,
+   "per_stratum": {
+    "set_B_stable": {
+     "median": -0.012510026372198554,
+     "mean": -0.15903678875300495
+    },
+    "set_B_borderline": {
+     "median": 0.0,
+     "mean": -0.027919655340843057
+    },
+    "set_B_unstable": {
+     "median": 0.0,
+     "mean": -0.016444892520293717
+    }
+   },
+   "per_seed": {
+    "P_s1": 3.745305789616714,
+    "P_s2": 5.714219613531445,
+    "P_s3": 4.6346208869813506,
+    "P_s4": null,
+    "P_s5": 12.254732891104112
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "statistic": 8.075492927845437,
+    "epsilon_sq": 0.09073587559376894,
+    "p": 0.01763717367188597
+   },
+   "p_holm": 0.0197296142578125,
+   "p_bonferroni": 0.17410630727276724,
+   "significant": true
+  },
+  {
+   "id": "RT17",
+   "j": null,
+   "hypothesis": "Set B",
+   "learner": "P",
+   "view": "net",
+   "set": [
+    "set_B_stable",
+    "set_B_borderline",
+    "set_B_unstable"
+   ],
+   "outcome": "r_i(L, H10)",
+   "reference": "network_heuristic",
+   "n": 90,
+   "statistic_name": "H (Kruskal-Wallis)",
+   "statistic": 43.917343452885625,
+   "epsilon_sq": 0.493453297223434,
+   "direction": null,
+   "in_stated_direction": null,
+   "p": 2.907167395463506e-10,
+   "per_stratum": {
+    "set_B_stable": {
+     "median": 0.8026412749782863,
+     "mean": 0.7516398423604221
+    },
+    "set_B_borderline": {
+     "median": -0.11144952938440864,
+     "mean": -0.284902491851714
+    },
+    "set_B_unstable": {
+     "median": -0.025219906566002377,
+     "mean": -0.08557138456950977
+    }
+   },
+   "per_seed": {
+    "P_s1": 39.71442406673859,
+    "P_s2": 41.078080248488774,
+    "P_s3": 40.06208405751736,
+    "P_s4": 42.10258284560274,
+    "P_s5": 44.83228620429444
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "statistic": 44.02557656478519,
+    "epsilon_sq": 0.494669399604328,
+    "p": 2.7540227129964677e-10
+   },
+   "p_holm": 4.94218457228796e-09,
+   "p_bonferroni": 5.2329013118343105e-09,
+   "significant": true
+  },
+  {
+   "id": "RT18",
+   "j": null,
+   "hypothesis": "Set B",
+   "learner": "P",
+   "view": "prov",
+   "set": [
+    "set_B_stable",
+    "set_B_borderline",
+    "set_B_unstable"
+   ],
+   "outcome": "r_i(L, H10)",
+   "reference": "network_heuristic",
+   "n": 90,
+   "statistic_name": "H (Kruskal-Wallis)",
+   "statistic": 42.37746369116711,
+   "epsilon_sq": 0.4761512774288439,
+   "direction": null,
+   "in_stated_direction": null,
+   "p": 6.27842456998919e-10,
+   "per_stratum": {
+    "set_B_stable": {
+     "median": 0.4664101643470202,
+     "mean": 0.45567668203319917
+    },
+    "set_B_borderline": {
+     "median": -0.21232319503833744,
+     "mean": -0.4253332741260492
+    },
+    "set_B_unstable": {
+     "median": -0.08141280165747239,
+     "mean": -0.13817173787078532
+    }
+   },
+   "per_seed": {
+    "P_s1": 39.8275897849772,
+    "P_s2": 41.044086455220715,
+    "P_s3": 40.551995453085176,
+    "P_s4": 41.51941346108989,
+    "P_s5": 43.47788900322427
+   },
+   "ten_seeds": {
+    "label": "descriptive",
+    "statistic": 42.108053111186074,
+    "epsilon_sq": 0.47312419226051766,
+    "p": 7.183770427076794e-10
+   },
+   "p_holm": 9.417636854983786e-09,
+   "p_bonferroni": 1.1301164225980543e-08,
+   "significant": true
+  }
+ ],
+ "decisions": [
+  {
+   "hypothesis": "H-C1",
+   "learner": "G",
+   "tests": [
+    "RT1",
+    "RT2"
+   ],
+   "result": "confirmed"
+  },
+  {
+   "hypothesis": "H-C1",
+   "learner": "P",
+   "tests": [
+    "RT3",
+    "RT4"
+   ],
+   "result": "confirmed"
+  },
+  {
+   "hypothesis": "H-C2",
+   "learner": "G",
+   "tests": [
+    "RT5"
+   ],
+   "result": "confirmed"
+  },
+  {
+   "hypothesis": "H-C2",
+   "learner": "P",
+   "tests": [
+    "RT6"
+   ],
+   "result": "confirmed"
+  },
+  {
+   "hypothesis": "H-D1",
+   "learner": "G",
+   "tests": [
+    "RT7",
+    "RT8"
+   ],
+   "result": "confirmed"
+  },
+  {
+   "hypothesis": "H-D1",
+   "learner": "P",
+   "tests": [
+    "RT9",
+    "RT10"
+   ],
+   "result": "confirmed"
+  },
+  {
+   "hypothesis": "Set B",
+   "learner": "G",
+   "tests": [
+    "RT11",
+    "RT12"
+   ],
+   "result": "confirmed",
+   "outcome": "r_i(L, AF)"
+  },
+  {
+   "hypothesis": "Set B",
+   "learner": "G",
+   "tests": [
+    "RT13",
+    "RT14"
+   ],
+   "result": "confirmed",
+   "outcome": "r_i(L, H10)"
+  },
+  {
+   "hypothesis": "Set B",
+   "learner": "P",
+   "tests": [
+    "RT15",
+    "RT16"
+   ],
+   "result": "confirmed",
+   "outcome": "r_i(L, AF)"
+  },
+  {
+   "hypothesis": "Set B",
+   "learner": "P",
+   "tests": [
+    "RT17",
+    "RT18"
+   ],
+   "result": "confirmed",
+   "outcome": "r_i(L, H10)"
+  }
+ ]
+}

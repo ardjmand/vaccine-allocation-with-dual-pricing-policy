@@ -1,0 +1,4081 @@
+{
+ "what": "steps to the V cost of all-free and of the H = 10 heuristic, per run and per arm; chosen checkpoints",
+ "rule": "first checkpoint whose mean V cost (30 instances x 2 episodes) is strictly below the reference's V mean; None if never (guidance_tests.fam_speed L1)",
+ "references": {
+  "all_free": {
+   "net": 10175.459072302778,
+   "prov": 10175.459072302778,
+   "free_share": 1.0
+  },
+  "network_heuristic": {
+   "net": 10865.504825855294,
+   "prov": 11896.711523534139,
+   "free_share": 0.17993333333333333
+  }
+ },
+ "labels": {
+  "seen_before_plan": "arms ['G', 'P']: the original seeds, data seen before the analysis plan",
+  "exploratory": "arms ['TGI10x']: exploratory",
+  "excluded": "the pilot runs (PIL*) are not read"
+ },
+ "per_run": {
+  "ANN30_s1": {
+   "all_free_net": 51200,
+   "all_free_prov": null,
+   "network_heuristic_net": 51200,
+   "network_heuristic_prov": 40960
+  },
+  "ANN30_s2": {
+   "all_free_net": 51200,
+   "all_free_prov": null,
+   "network_heuristic_net": 30720,
+   "network_heuristic_prov": 30720
+  },
+  "ANN80_s1": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 61440,
+   "network_heuristic_prov": 20480
+  },
+  "ANN80_s2": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 40960,
+   "network_heuristic_prov": 40960
+  },
+  "BCT_s1": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": null,
+   "network_heuristic_prov": null
+  },
+  "BCT_s2": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 51200,
+   "network_heuristic_prov": 51200
+  },
+  "BCT_s3": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": null,
+   "network_heuristic_prov": null
+  },
+  "DAG_s1": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "DAG_s2": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "DAG_s3": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 20480,
+   "network_heuristic_prov": 20480
+  },
+  "GAT_s1": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 40960,
+   "network_heuristic_prov": 40960
+  },
+  "GAT_s2": {
+   "all_free_net": 100352,
+   "all_free_prov": null,
+   "network_heuristic_net": 71680,
+   "network_heuristic_prov": 10240
+  },
+  "GAT_s3": {
+   "all_free_net": 61440,
+   "all_free_prov": 100352,
+   "network_heuristic_net": 61440,
+   "network_heuristic_prov": 61440
+  },
+  "GH_s1": {
+   "all_free_net": 30720,
+   "all_free_prov": null,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "GH_s2": {
+   "all_free_net": 40960,
+   "all_free_prov": null,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "GH_s3": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "GH_s4": {
+   "all_free_net": 61440,
+   "all_free_prov": null,
+   "network_heuristic_net": 20480,
+   "network_heuristic_prov": 10240
+  },
+  "GH_s5": {
+   "all_free_net": 51200,
+   "all_free_prov": null,
+   "network_heuristic_net": 20480,
+   "network_heuristic_prov": 10240
+  },
+  "GN_s1": {
+   "all_free_net": 120832,
+   "all_free_prov": null,
+   "network_heuristic_net": 110592,
+   "network_heuristic_prov": 90112
+  },
+  "GN_s2": {
+   "all_free_net": 120832,
+   "all_free_prov": null,
+   "network_heuristic_net": 51200,
+   "network_heuristic_prov": 51200
+  },
+  "GN_s3": {
+   "all_free_net": 110592,
+   "all_free_prov": null,
+   "network_heuristic_net": 100352,
+   "network_heuristic_prov": 61440
+  },
+  "GN_s4": {
+   "all_free_net": 90112,
+   "all_free_prov": null,
+   "network_heuristic_net": 40960,
+   "network_heuristic_prov": 40960
+  },
+  "GN_s5": {
+   "all_free_net": 120832,
+   "all_free_prov": null,
+   "network_heuristic_net": 71680,
+   "network_heuristic_prov": 71680
+  },
+  "G_s1": {
+   "all_free_net": 100352,
+   "all_free_prov": null,
+   "network_heuristic_net": 71680,
+   "network_heuristic_prov": 51200
+  },
+  "G_s2": {
+   "all_free_net": 100352,
+   "all_free_prov": null,
+   "network_heuristic_net": 71680,
+   "network_heuristic_prov": 71680
+  },
+  "G_s3": {
+   "all_free_net": 71680,
+   "all_free_prov": 141312,
+   "network_heuristic_net": 61440,
+   "network_heuristic_prov": 40960
+  },
+  "G_s4": {
+   "all_free_net": 30720,
+   "all_free_prov": null,
+   "network_heuristic_net": 30720,
+   "network_heuristic_prov": 30720
+  },
+  "G_s5": {
+   "all_free_net": 71680,
+   "all_free_prov": null,
+   "network_heuristic_net": 40960,
+   "network_heuristic_prov": 20480
+  },
+  "KICK_s1": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 30720,
+   "network_heuristic_prov": 30720
+  },
+  "KICK_s2": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 20480,
+   "network_heuristic_prov": 20480
+  },
+  "KICK_s3": {
+   "all_free_net": 30720,
+   "all_free_prov": null,
+   "network_heuristic_net": 30720,
+   "network_heuristic_prov": 20480
+  },
+  "KLc_s1": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": null,
+   "network_heuristic_prov": null
+  },
+  "KLc_s2": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": null,
+   "network_heuristic_prov": null
+  },
+  "KLc_s3": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "LAM03_s1": {
+   "all_free_net": 61440,
+   "all_free_prov": null,
+   "network_heuristic_net": 61440,
+   "network_heuristic_prov": 61440
+  },
+  "LAM03_s2": {
+   "all_free_net": 100352,
+   "all_free_prov": null,
+   "network_heuristic_net": 30720,
+   "network_heuristic_prov": 30720
+  },
+  "LAM3_s1": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 30720,
+   "network_heuristic_prov": 30720
+  },
+  "LAM3_s2": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "MLPDEG_s1": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 30720,
+   "network_heuristic_prov": 30720
+  },
+  "MLPDEG_s2": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 20480,
+   "network_heuristic_prov": 10240
+  },
+  "MLPDEG_s3": {
+   "all_free_net": 90112,
+   "all_free_prov": null,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "MLP_s1": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 20480,
+   "network_heuristic_prov": 20480
+  },
+  "MLP_s2": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 40960,
+   "network_heuristic_prov": 40960
+  },
+  "MLP_s3": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 30720,
+   "network_heuristic_prov": 30720
+  },
+  "MLP_s4": {
+   "all_free_net": 81920,
+   "all_free_prov": null,
+   "network_heuristic_net": 40960,
+   "network_heuristic_prov": 40960
+  },
+  "MLP_s5": {
+   "all_free_net": 100352,
+   "all_free_prov": null,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "NOISY_s1": {
+   "all_free_net": 81920,
+   "all_free_prov": 100352,
+   "network_heuristic_net": 61440,
+   "network_heuristic_prov": 40960
+  },
+  "NOISY_s2": {
+   "all_free_net": 61440,
+   "all_free_prov": null,
+   "network_heuristic_net": 51200,
+   "network_heuristic_prov": 51200
+  },
+  "NOISY_s3": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 40960,
+   "network_heuristic_prov": 30720
+  },
+  "PENT05_s1": {
+   "all_free_net": 20480,
+   "all_free_prov": 20480,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "PENT05_s2": {
+   "all_free_net": 10240,
+   "all_free_prov": 10240,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "PENT05_s3": {
+   "all_free_net": 10240,
+   "all_free_prov": 10240,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "PEP4_s1": {
+   "all_free_net": 81920,
+   "all_free_prov": 81920,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "PLR3_s1": {
+   "all_free_net": 40960,
+   "all_free_prov": 40960,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "PMLP_s1": {
+   "all_free_net": 10240,
+   "all_free_prov": null,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "PMLP_s2": {
+   "all_free_net": 10240,
+   "all_free_prov": 10240,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "PMLP_s3": {
+   "all_free_net": 30720,
+   "all_free_prov": 30720,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "PN_s1": {
+   "all_free_net": 10240,
+   "all_free_prov": 10240,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "PN_s2": {
+   "all_free_net": 20480,
+   "all_free_prov": 20480,
+   "network_heuristic_net": 20480,
+   "network_heuristic_prov": 20480
+  },
+  "PN_s3": {
+   "all_free_net": 40960,
+   "all_free_prov": 40960,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "PN_s4": {
+   "all_free_net": 20480,
+   "all_free_prov": 30720,
+   "network_heuristic_net": 20480,
+   "network_heuristic_prov": 20480
+  },
+  "PN_s5": {
+   "all_free_net": 51200,
+   "all_free_prov": 71680,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "PRIOR150_s1": {
+   "all_free_net": 110592,
+   "all_free_prov": null,
+   "network_heuristic_net": 81920,
+   "network_heuristic_prov": 81920
+  },
+  "PRIOR150_s2": {
+   "all_free_net": 120832,
+   "all_free_prov": null,
+   "network_heuristic_net": 100352,
+   "network_heuristic_prov": 100352
+  },
+  "PRIOR150_s3": {
+   "all_free_net": 81920,
+   "all_free_prov": null,
+   "network_heuristic_net": 81920,
+   "network_heuristic_prov": 81920
+  },
+  "PRIOR150_s4": {
+   "all_free_net": 100352,
+   "all_free_prov": null,
+   "network_heuristic_net": 81920,
+   "network_heuristic_prov": 81920
+  },
+  "PRIOR150_s5": {
+   "all_free_net": 141312,
+   "all_free_prov": null,
+   "network_heuristic_net": 110592,
+   "network_heuristic_prov": 81920
+  },
+  "PRIOR_s1": {
+   "all_free_net": 71680,
+   "all_free_prov": null,
+   "network_heuristic_net": 71680,
+   "network_heuristic_prov": 71680
+  },
+  "PRIOR_s2": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": null,
+   "network_heuristic_prov": null
+  },
+  "PRIOR_s3": {
+   "all_free_net": 100352,
+   "all_free_prov": null,
+   "network_heuristic_net": 100352,
+   "network_heuristic_prov": 100352
+  },
+  "P_s1": {
+   "all_free_net": 40960,
+   "all_free_prov": 61440,
+   "network_heuristic_net": 20480,
+   "network_heuristic_prov": 20480
+  },
+  "P_s2": {
+   "all_free_net": 40960,
+   "all_free_prov": 40960,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "P_s3": {
+   "all_free_net": 40960,
+   "all_free_prov": 40960,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "P_s4": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "P_s5": {
+   "all_free_net": 40960,
+   "all_free_prov": 61440,
+   "network_heuristic_net": 20480,
+   "network_heuristic_prov": 20480
+  },
+  "SH150_s1": {
+   "all_free_net": 30720,
+   "all_free_prov": 110592,
+   "network_heuristic_net": 20480,
+   "network_heuristic_prov": 20480
+  },
+  "SH150_s2": {
+   "all_free_net": 20480,
+   "all_free_prov": null,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "SH150_s3": {
+   "all_free_net": 40960,
+   "all_free_prov": null,
+   "network_heuristic_net": 30720,
+   "network_heuristic_prov": 30720
+  },
+  "SH150_s4": {
+   "all_free_net": 30720,
+   "all_free_prov": 61440,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "SH150_s5": {
+   "all_free_net": 30720,
+   "all_free_prov": 110592,
+   "network_heuristic_net": 20480,
+   "network_heuristic_prov": 20480
+  },
+  "SHAPE_s1": {
+   "all_free_net": 10240,
+   "all_free_prov": 51200,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "SHAPE_s2": {
+   "all_free_net": 30720,
+   "all_free_prov": 30720,
+   "network_heuristic_net": 20480,
+   "network_heuristic_prov": 20480
+  },
+  "SHAPE_s3": {
+   "all_free_net": 51200,
+   "all_free_prov": null,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "T21a_s1": {
+   "all_free_net": 40960,
+   "all_free_prov": 40960,
+   "network_heuristic_net": 20480,
+   "network_heuristic_prov": 20480
+  },
+  "T21a_s2": {
+   "all_free_net": 40960,
+   "all_free_prov": 61440,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "T21a_s3": {
+   "all_free_net": 40960,
+   "all_free_prov": 110592,
+   "network_heuristic_net": 30720,
+   "network_heuristic_prov": 30720
+  },
+  "TEMP05_s1": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": null,
+   "network_heuristic_prov": null
+  },
+  "TEMP05_s2": {
+   "all_free_net": 61440,
+   "all_free_prov": null,
+   "network_heuristic_net": 30720,
+   "network_heuristic_prov": 30720
+  },
+  "TEMP2_s1": {
+   "all_free_net": null,
+   "all_free_prov": null,
+   "network_heuristic_net": 81920,
+   "network_heuristic_prov": 81920
+  },
+  "TEMP2_s2": {
+   "all_free_net": 90112,
+   "all_free_prov": null,
+   "network_heuristic_net": 30720,
+   "network_heuristic_prov": 30720
+  },
+  "TGI10x_s1": {
+   "all_free_net": 30720,
+   "all_free_prov": 90112,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI10x_s10": {
+   "all_free_net": 10240,
+   "all_free_prov": 61440,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI10x_s2": {
+   "all_free_net": 10240,
+   "all_free_prov": 10240,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI10x_s3": {
+   "all_free_net": 10240,
+   "all_free_prov": 90112,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI10x_s4": {
+   "all_free_net": 10240,
+   "all_free_prov": 61440,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI10x_s5": {
+   "all_free_net": 20480,
+   "all_free_prov": 40960,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI10x_s6": {
+   "all_free_net": 10240,
+   "all_free_prov": 90112,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI10x_s7": {
+   "all_free_net": 30720,
+   "all_free_prov": 81920,
+   "network_heuristic_net": 20480,
+   "network_heuristic_prov": 20480
+  },
+  "TGI10x_s8": {
+   "all_free_net": 10240,
+   "all_free_prov": 51200,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI10x_s9": {
+   "all_free_net": 10240,
+   "all_free_prov": 81920,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI30_s1": {
+   "all_free_net": 10240,
+   "all_free_prov": 40960,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI30_s10": {
+   "all_free_net": 10240,
+   "all_free_prov": 20480,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI30_s2": {
+   "all_free_net": 10240,
+   "all_free_prov": 40960,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI30_s3": {
+   "all_free_net": 10240,
+   "all_free_prov": 81920,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI30_s4": {
+   "all_free_net": 10240,
+   "all_free_prov": 51200,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI30_s5": {
+   "all_free_net": 20480,
+   "all_free_prov": 40960,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI30_s6": {
+   "all_free_net": 10240,
+   "all_free_prov": 30720,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI30_s7": {
+   "all_free_net": 10240,
+   "all_free_prov": 51200,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI30_s8": {
+   "all_free_net": 10240,
+   "all_free_prov": 51200,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  },
+  "TGI30_s9": {
+   "all_free_net": 10240,
+   "all_free_prov": 10240,
+   "network_heuristic_net": 10240,
+   "network_heuristic_prov": 10240
+  }
+ },
+ "per_arm": {
+  "ANN30": {
+   "runs": [
+    "ANN30_s1",
+    "ANN30_s2"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": [
+      51200,
+      51200
+     ],
+     "never": 0,
+     "values": [
+      51200,
+      51200
+     ]
+    },
+    "median_first_below": 51200
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      30720,
+      51200
+     ],
+     "never": 0,
+     "values": [
+      51200,
+      30720
+     ]
+    },
+    "median_first_below": 30720
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      30720,
+      40960
+     ],
+     "never": 0,
+     "values": [
+      40960,
+      30720
+     ]
+    },
+    "median_first_below": 30720
+   },
+   "selected_steps": [
+    51200,
+    100352
+   ]
+  },
+  "ANN80": {
+   "runs": [
+    "ANN80_s1",
+    "ANN80_s2"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      40960,
+      61440
+     ],
+     "never": 0,
+     "values": [
+      61440,
+      40960
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      20480,
+      40960
+     ],
+     "never": 0,
+     "values": [
+      20480,
+      40960
+     ]
+    },
+    "median_first_below": null
+   },
+   "selected_steps": [
+    40960,
+    61440
+   ]
+  },
+  "BCT": {
+   "runs": [
+    "BCT_s1",
+    "BCT_s2",
+    "BCT_s3"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": null,
+     "never": 3,
+     "values": [
+      null,
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 3,
+     "values": [
+      null,
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      null,
+      51200,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      null,
+      51200,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "selected_steps": [
+    40960,
+    51200
+   ]
+  },
+  "DAG": {
+   "runs": [
+    "DAG_s1",
+    "DAG_s2",
+    "DAG_s3"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440
+   ],
+   "steps_with_all_seeds": 6,
+   "all_free_net": {
+    "seeds": {
+     "range": null,
+     "never": 3,
+     "values": [
+      null,
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 3,
+     "values": [
+      null,
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      20480
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      10240,
+      20480
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      20480
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      10240,
+      20480
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "selected_steps": [
+    20480,
+    20480
+   ]
+  },
+  "G": {
+   "runs": [
+    "G_s1",
+    "G_s2",
+    "G_s3",
+    "G_s4",
+    "G_s5"
+   ],
+   "seen_before_plan": true,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352,
+    110592,
+    120832,
+    131072,
+    141312,
+    151552
+   ],
+   "steps_with_all_seeds": 15,
+   "all_free_net": {
+    "seeds": {
+     "range": [
+      30720,
+      100352
+     ],
+     "never": 0,
+     "values": [
+      100352,
+      100352,
+      71680,
+      30720,
+      71680
+     ]
+    },
+    "median_first_below": 100352
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 4,
+     "values": [
+      null,
+      null,
+      141312,
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      30720,
+      71680
+     ],
+     "never": 0,
+     "values": [
+      71680,
+      71680,
+      61440,
+      30720,
+      40960
+     ]
+    },
+    "median_first_below": 61440
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      20480,
+      71680
+     ],
+     "never": 0,
+     "values": [
+      51200,
+      71680,
+      40960,
+      30720,
+      20480
+     ]
+    },
+    "median_first_below": 40960
+   },
+   "selected_steps": [
+    120832,
+    151552
+   ]
+  },
+  "GAT": {
+   "runs": [
+    "GAT_s1",
+    "GAT_s2",
+    "GAT_s3"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": null,
+     "never": 1,
+     "values": [
+      null,
+      100352,
+      61440
+     ]
+    },
+    "median_first_below": 100352
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      null,
+      null,
+      100352
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      40960,
+      71680
+     ],
+     "never": 0,
+     "values": [
+      40960,
+      71680,
+      61440
+     ]
+    },
+    "median_first_below": 71680
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      61440
+     ],
+     "never": 0,
+     "values": [
+      40960,
+      10240,
+      61440
+     ]
+    },
+    "median_first_below": 61440
+   },
+   "selected_steps": [
+    40960,
+    100352
+   ]
+  },
+  "GH": {
+   "runs": [
+    "GH_s1",
+    "GH_s2",
+    "GH_s3",
+    "GH_s4",
+    "GH_s5"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352,
+    110592,
+    120832,
+    131072,
+    141312,
+    151552
+   ],
+   "steps_with_all_seeds": 15,
+   "all_free_net": {
+    "seeds": {
+     "range": null,
+     "never": 1,
+     "values": [
+      30720,
+      40960,
+      null,
+      61440,
+      51200
+     ]
+    },
+    "median_first_below": null
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 5,
+     "values": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      20480
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      10240,
+      10240,
+      20480,
+      20480
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      10240
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      10240,
+      10240,
+      10240,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "selected_steps": [
+    40960,
+    110592
+   ]
+  },
+  "GN": {
+   "runs": [
+    "GN_s1",
+    "GN_s2",
+    "GN_s3",
+    "GN_s4",
+    "GN_s5"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352,
+    110592,
+    120832,
+    131072,
+    141312,
+    151552
+   ],
+   "steps_with_all_seeds": 15,
+   "all_free_net": {
+    "seeds": {
+     "range": [
+      90112,
+      120832
+     ],
+     "never": 0,
+     "values": [
+      120832,
+      120832,
+      110592,
+      90112,
+      120832
+     ]
+    },
+    "median_first_below": 120832
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 5,
+     "values": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      40960,
+      110592
+     ],
+     "never": 0,
+     "values": [
+      110592,
+      51200,
+      100352,
+      40960,
+      71680
+     ]
+    },
+    "median_first_below": 90112
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      40960,
+      90112
+     ],
+     "never": 0,
+     "values": [
+      90112,
+      51200,
+      61440,
+      40960,
+      71680
+     ]
+    },
+    "median_first_below": 81920
+   },
+   "selected_steps": [
+    120832,
+    151552
+   ]
+  },
+  "KICK": {
+   "runs": [
+    "KICK_s1",
+    "KICK_s2",
+    "KICK_s3"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      null,
+      null,
+      30720
+     ]
+    },
+    "median_first_below": null
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 3,
+     "values": [
+      null,
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      20480,
+      30720
+     ],
+     "never": 0,
+     "values": [
+      30720,
+      20480,
+      30720
+     ]
+    },
+    "median_first_below": 30720
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      20480,
+      30720
+     ],
+     "never": 0,
+     "values": [
+      30720,
+      20480,
+      20480
+     ]
+    },
+    "median_first_below": 20480
+   },
+   "selected_steps": [
+    30720,
+    100352
+   ]
+  },
+  "KLc": {
+   "runs": [
+    "KLc_s1",
+    "KLc_s2",
+    "KLc_s3"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": null,
+     "never": 3,
+     "values": [
+      null,
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 3,
+     "values": [
+      null,
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      null,
+      null,
+      10240
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      null,
+      null,
+      10240
+     ]
+    },
+    "median_first_below": null
+   },
+   "selected_steps": [
+    10240,
+    90112
+   ]
+  },
+  "LAM03": {
+   "runs": [
+    "LAM03_s1",
+    "LAM03_s2"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": [
+      61440,
+      100352
+     ],
+     "never": 0,
+     "values": [
+      61440,
+      100352
+     ]
+    },
+    "median_first_below": 71680
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      30720,
+      61440
+     ],
+     "never": 0,
+     "values": [
+      61440,
+      30720
+     ]
+    },
+    "median_first_below": 61440
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      30720,
+      61440
+     ],
+     "never": 0,
+     "values": [
+      61440,
+      30720
+     ]
+    },
+    "median_first_below": 61440
+   },
+   "selected_steps": [
+    100352,
+    100352
+   ]
+  },
+  "LAM3": {
+   "runs": [
+    "LAM3_s1",
+    "LAM3_s2"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      30720
+     ],
+     "never": 0,
+     "values": [
+      30720,
+      10240
+     ]
+    },
+    "median_first_below": 51200
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      30720
+     ],
+     "never": 0,
+     "values": [
+      30720,
+      10240
+     ]
+    },
+    "median_first_below": 51200
+   },
+   "selected_steps": [
+    30720,
+    100352
+   ]
+  },
+  "MLP": {
+   "runs": [
+    "MLP_s1",
+    "MLP_s2",
+    "MLP_s3",
+    "MLP_s4",
+    "MLP_s5"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": null,
+     "never": 3,
+     "values": [
+      null,
+      null,
+      null,
+      81920,
+      100352
+     ]
+    },
+    "median_first_below": null
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 5,
+     "values": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      40960
+     ],
+     "never": 0,
+     "values": [
+      20480,
+      40960,
+      30720,
+      40960,
+      10240
+     ]
+    },
+    "median_first_below": 40960
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      40960
+     ],
+     "never": 0,
+     "values": [
+      20480,
+      40960,
+      30720,
+      40960,
+      10240
+     ]
+    },
+    "median_first_below": 40960
+   },
+   "selected_steps": [
+    20480,
+    100352
+   ]
+  },
+  "MLPDEG": {
+   "runs": [
+    "MLPDEG_s1",
+    "MLPDEG_s2",
+    "MLPDEG_s3"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      null,
+      null,
+      90112
+     ]
+    },
+    "median_first_below": null
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 3,
+     "values": [
+      null,
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      30720
+     ],
+     "never": 0,
+     "values": [
+      30720,
+      20480,
+      10240
+     ]
+    },
+    "median_first_below": 71680
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      30720
+     ],
+     "never": 0,
+     "values": [
+      30720,
+      10240,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "selected_steps": [
+    30720,
+    100352
+   ]
+  },
+  "NOISY": {
+   "runs": [
+    "NOISY_s1",
+    "NOISY_s2",
+    "NOISY_s3"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": null,
+     "never": 1,
+     "values": [
+      81920,
+      61440,
+      null
+     ]
+    },
+    "median_first_below": 81920
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      100352,
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      40960,
+      61440
+     ],
+     "never": 0,
+     "values": [
+      61440,
+      51200,
+      40960
+     ]
+    },
+    "median_first_below": 61440
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      30720,
+      51200
+     ],
+     "never": 0,
+     "values": [
+      40960,
+      51200,
+      30720
+     ]
+    },
+    "median_first_below": 40960
+   },
+   "selected_steps": [
+    71680,
+    90112
+   ]
+  },
+  "P": {
+   "runs": [
+    "P_s1",
+    "P_s2",
+    "P_s3",
+    "P_s4",
+    "P_s5"
+   ],
+   "seen_before_plan": true,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352,
+    110592,
+    120832,
+    131072,
+    141312,
+    151552
+   ],
+   "steps_with_all_seeds": 15,
+   "all_free_net": {
+    "seeds": {
+     "range": null,
+     "never": 1,
+     "values": [
+      40960,
+      40960,
+      40960,
+      null,
+      40960
+     ]
+    },
+    "median_first_below": 40960
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 1,
+     "values": [
+      61440,
+      40960,
+      40960,
+      null,
+      61440
+     ]
+    },
+    "median_first_below": 131072
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      20480
+     ],
+     "never": 0,
+     "values": [
+      20480,
+      10240,
+      10240,
+      10240,
+      20480
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      20480
+     ],
+     "never": 0,
+     "values": [
+      20480,
+      10240,
+      10240,
+      10240,
+      20480
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "selected_steps": [
+    10240,
+    151552
+   ]
+  },
+  "PENT05": {
+   "runs": [
+    "PENT05_s1",
+    "PENT05_s2",
+    "PENT05_s3"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352,
+    110592,
+    120832,
+    131072,
+    141312,
+    151552
+   ],
+   "steps_with_all_seeds": 15,
+   "all_free_net": {
+    "seeds": {
+     "range": [
+      10240,
+      20480
+     ],
+     "never": 0,
+     "values": [
+      20480,
+      10240,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      20480
+     ],
+     "never": 0,
+     "values": [
+      20480,
+      10240,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      10240
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      10240,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      10240
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      10240,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "selected_steps": [
+    10240,
+    131072
+   ]
+  },
+  "PEP4": {
+   "runs": [
+    "PEP4_s1"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352,
+    110592,
+    120832,
+    131072,
+    141312,
+    151552
+   ],
+   "steps_with_all_seeds": 15,
+   "all_free_net": {
+    "seeds": {
+     "range": [
+      81920,
+      81920
+     ],
+     "never": 0,
+     "values": [
+      81920
+     ]
+    },
+    "median_first_below": 81920
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": [
+      81920,
+      81920
+     ],
+     "never": 0,
+     "values": [
+      81920
+     ]
+    },
+    "median_first_below": 81920
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      10240
+     ],
+     "never": 0,
+     "values": [
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      10240
+     ],
+     "never": 0,
+     "values": [
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "selected_steps": [
+    151552,
+    151552
+   ]
+  },
+  "PLR3": {
+   "runs": [
+    "PLR3_s1"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352,
+    110592,
+    120832,
+    131072,
+    141312,
+    151552
+   ],
+   "steps_with_all_seeds": 15,
+   "all_free_net": {
+    "seeds": {
+     "range": [
+      40960,
+      40960
+     ],
+     "never": 0,
+     "values": [
+      40960
+     ]
+    },
+    "median_first_below": 40960
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": [
+      40960,
+      40960
+     ],
+     "never": 0,
+     "values": [
+      40960
+     ]
+    },
+    "median_first_below": 40960
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      10240
+     ],
+     "never": 0,
+     "values": [
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      10240
+     ],
+     "never": 0,
+     "values": [
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "selected_steps": [
+    141312,
+    141312
+   ]
+  },
+  "PMLP": {
+   "runs": [
+    "PMLP_s1",
+    "PMLP_s2",
+    "PMLP_s3"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": [
+      10240,
+      30720
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      10240,
+      30720
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 1,
+     "values": [
+      null,
+      10240,
+      30720
+     ]
+    },
+    "median_first_below": 30720
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      10240
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      10240,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      10240
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      10240,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "selected_steps": [
+    71680,
+    100352
+   ]
+  },
+  "PN": {
+   "runs": [
+    "PN_s1",
+    "PN_s2",
+    "PN_s3",
+    "PN_s4",
+    "PN_s5"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352,
+    110592,
+    120832,
+    131072,
+    141312,
+    151552
+   ],
+   "steps_with_all_seeds": 15,
+   "all_free_net": {
+    "seeds": {
+     "range": [
+      10240,
+      51200
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      20480,
+      40960,
+      20480,
+      51200
+     ]
+    },
+    "median_first_below": 20480
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      71680
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      20480,
+      40960,
+      30720,
+      71680
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      20480
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      20480,
+      10240,
+      20480,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      20480
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      20480,
+      10240,
+      20480,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "selected_steps": [
+    20480,
+    131072
+   ]
+  },
+  "PRIOR": {
+   "runs": [
+    "PRIOR_s1",
+    "PRIOR_s2",
+    "PRIOR_s3"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": null,
+     "never": 1,
+     "values": [
+      71680,
+      null,
+      100352
+     ]
+    },
+    "median_first_below": null
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 3,
+     "values": [
+      null,
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": null,
+     "never": 1,
+     "values": [
+      71680,
+      null,
+      100352
+     ]
+    },
+    "median_first_below": 100352
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": null,
+     "never": 1,
+     "values": [
+      71680,
+      null,
+      100352
+     ]
+    },
+    "median_first_below": 100352
+   },
+   "selected_steps": [
+    90112,
+    100352
+   ]
+  },
+  "PRIOR150": {
+   "runs": [
+    "PRIOR150_s1",
+    "PRIOR150_s2",
+    "PRIOR150_s3",
+    "PRIOR150_s4",
+    "PRIOR150_s5"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352,
+    110592,
+    120832,
+    131072,
+    141312,
+    151552
+   ],
+   "steps_with_all_seeds": 15,
+   "all_free_net": {
+    "seeds": {
+     "range": [
+      81920,
+      141312
+     ],
+     "never": 0,
+     "values": [
+      110592,
+      120832,
+      81920,
+      100352,
+      141312
+     ]
+    },
+    "median_first_below": 110592
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 5,
+     "values": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      81920,
+      110592
+     ],
+     "never": 0,
+     "values": [
+      81920,
+      100352,
+      81920,
+      81920,
+      110592
+     ]
+    },
+    "median_first_below": 81920
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      81920,
+      100352
+     ],
+     "never": 0,
+     "values": [
+      81920,
+      100352,
+      81920,
+      81920,
+      81920
+     ]
+    },
+    "median_first_below": 81920
+   },
+   "selected_steps": [
+    110592,
+    151552
+   ]
+  },
+  "SH150": {
+   "runs": [
+    "SH150_s1",
+    "SH150_s2",
+    "SH150_s3",
+    "SH150_s4",
+    "SH150_s5"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352,
+    110592,
+    120832,
+    131072,
+    141312,
+    151552
+   ],
+   "steps_with_all_seeds": 15,
+   "all_free_net": {
+    "seeds": {
+     "range": [
+      20480,
+      40960
+     ],
+     "never": 0,
+     "values": [
+      30720,
+      20480,
+      40960,
+      30720,
+      30720
+     ]
+    },
+    "median_first_below": 30720
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      110592,
+      null,
+      null,
+      61440,
+      110592
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      30720
+     ],
+     "never": 0,
+     "values": [
+      20480,
+      10240,
+      30720,
+      10240,
+      20480
+     ]
+    },
+    "median_first_below": 20480
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      30720
+     ],
+     "never": 0,
+     "values": [
+      20480,
+      10240,
+      30720,
+      10240,
+      20480
+     ]
+    },
+    "median_first_below": 20480
+   },
+   "selected_steps": [
+    51200,
+    141312
+   ]
+  },
+  "SHAPE": {
+   "runs": [
+    "SHAPE_s1",
+    "SHAPE_s2",
+    "SHAPE_s3"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": [
+      10240,
+      51200
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      30720,
+      51200
+     ]
+    },
+    "median_first_below": 51200
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 1,
+     "values": [
+      51200,
+      30720,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      20480
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      20480,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      20480
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      20480,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "selected_steps": [
+    30720,
+    100352
+   ]
+  },
+  "T21a": {
+   "runs": [
+    "T21a_s1",
+    "T21a_s2",
+    "T21a_s3"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352,
+    110592,
+    120832,
+    131072,
+    141312,
+    151552
+   ],
+   "steps_with_all_seeds": 15,
+   "all_free_net": {
+    "seeds": {
+     "range": [
+      40960,
+      40960
+     ],
+     "never": 0,
+     "values": [
+      40960,
+      40960,
+      40960
+     ]
+    },
+    "median_first_below": 40960
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": [
+      40960,
+      110592
+     ],
+     "never": 0,
+     "values": [
+      40960,
+      61440,
+      110592
+     ]
+    },
+    "median_first_below": 61440
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      30720
+     ],
+     "never": 0,
+     "values": [
+      20480,
+      10240,
+      30720
+     ]
+    },
+    "median_first_below": 20480
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      30720
+     ],
+     "never": 0,
+     "values": [
+      20480,
+      10240,
+      30720
+     ]
+    },
+    "median_first_below": 20480
+   },
+   "selected_steps": [
+    110592,
+    141312
+   ]
+  },
+  "TEMP05": {
+   "runs": [
+    "TEMP05_s1",
+    "TEMP05_s2"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": null,
+     "never": 1,
+     "values": [
+      null,
+      61440
+     ]
+    },
+    "median_first_below": null
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": null,
+     "never": 1,
+     "values": [
+      null,
+      30720
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": null,
+     "never": 1,
+     "values": [
+      null,
+      30720
+     ]
+    },
+    "median_first_below": null
+   },
+   "selected_steps": [
+    71680,
+    100352
+   ]
+  },
+  "TEMP2": {
+   "runs": [
+    "TEMP2_s1",
+    "TEMP2_s2"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352
+   ],
+   "steps_with_all_seeds": 10,
+   "all_free_net": {
+    "seeds": {
+     "range": null,
+     "never": 1,
+     "values": [
+      null,
+      90112
+     ]
+    },
+    "median_first_below": null
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": null,
+     "never": 2,
+     "values": [
+      null,
+      null
+     ]
+    },
+    "median_first_below": null
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      30720,
+      81920
+     ],
+     "never": 0,
+     "values": [
+      81920,
+      30720
+     ]
+    },
+    "median_first_below": 81920
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      30720,
+      81920
+     ],
+     "never": 0,
+     "values": [
+      81920,
+      30720
+     ]
+    },
+    "median_first_below": 30720
+   },
+   "selected_steps": [
+    90112,
+    100352
+   ]
+  },
+  "TGI10x": {
+   "runs": [
+    "TGI10x_s1",
+    "TGI10x_s2",
+    "TGI10x_s3",
+    "TGI10x_s4",
+    "TGI10x_s5",
+    "TGI10x_s6",
+    "TGI10x_s7",
+    "TGI10x_s8",
+    "TGI10x_s9",
+    "TGI10x_s10"
+   ],
+   "seen_before_plan": false,
+   "exploratory": true,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352,
+    110592,
+    120832,
+    131072,
+    141312,
+    151552
+   ],
+   "steps_with_all_seeds": 15,
+   "all_free_net": {
+    "seeds": {
+     "range": [
+      10240,
+      30720
+     ],
+     "never": 0,
+     "values": [
+      30720,
+      10240,
+      10240,
+      10240,
+      20480,
+      10240,
+      30720,
+      10240,
+      10240,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      90112
+     ],
+     "never": 0,
+     "values": [
+      90112,
+      10240,
+      90112,
+      61440,
+      40960,
+      90112,
+      81920,
+      51200,
+      81920,
+      61440
+     ]
+    },
+    "median_first_below": 90112
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      20480
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      10240,
+      10240,
+      10240,
+      10240,
+      10240,
+      20480,
+      10240,
+      10240,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      20480
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      10240,
+      10240,
+      10240,
+      10240,
+      10240,
+      20480,
+      10240,
+      10240,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "selected_steps": [
+    51200,
+    141312
+   ]
+  },
+  "TGI30": {
+   "runs": [
+    "TGI30_s1",
+    "TGI30_s2",
+    "TGI30_s3",
+    "TGI30_s4",
+    "TGI30_s5",
+    "TGI30_s6",
+    "TGI30_s7",
+    "TGI30_s8",
+    "TGI30_s9",
+    "TGI30_s10"
+   ],
+   "seen_before_plan": false,
+   "exploratory": false,
+   "checkpoint_steps": [
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440,
+    71680,
+    81920,
+    90112,
+    100352,
+    110592,
+    120832,
+    131072,
+    141312,
+    151552
+   ],
+   "steps_with_all_seeds": 15,
+   "all_free_net": {
+    "seeds": {
+     "range": [
+      10240,
+      20480
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      10240,
+      10240,
+      10240,
+      20480,
+      10240,
+      10240,
+      10240,
+      10240,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "all_free_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      81920
+     ],
+     "never": 0,
+     "values": [
+      40960,
+      40960,
+      81920,
+      51200,
+      40960,
+      30720,
+      51200,
+      51200,
+      10240,
+      20480
+     ]
+    },
+    "median_first_below": 81920
+   },
+   "network_heuristic_net": {
+    "seeds": {
+     "range": [
+      10240,
+      10240
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      10240,
+      10240,
+      10240,
+      10240,
+      10240,
+      10240,
+      10240,
+      10240,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "network_heuristic_prov": {
+    "seeds": {
+     "range": [
+      10240,
+      10240
+     ],
+     "never": 0,
+     "values": [
+      10240,
+      10240,
+      10240,
+      10240,
+      10240,
+      10240,
+      10240,
+      10240,
+      10240,
+      10240
+     ]
+    },
+    "median_first_below": 10240
+   },
+   "selected_steps": [
+    40960,
+    151552
+   ]
+  }
+ },
+ "selected": {
+  "ANN30_s1": {
+   "step": 51200,
+   "v_cost": 10142.95662317276,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10195.625800509255
+  },
+  "ANN30_s2": {
+   "step": 100352,
+   "v_cost": 9898.252468417088,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 9898.252468417088
+  },
+  "ANN80_s1": {
+   "step": 61440,
+   "v_cost": 10568.454840898514,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 11868.843931738536
+  },
+  "ANN80_s2": {
+   "step": 40960,
+   "v_cost": 10693.293809408942,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 11538.384127070507
+  },
+  "BCT_s1": {
+   "step": 40960,
+   "v_cost": 10956.556444379687,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 12080.905605987708
+  },
+  "BCT_s2": {
+   "step": 51200,
+   "v_cost": 10175.459072302778,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10175.459072302778
+  },
+  "BCT_s3": {
+   "step": 40960,
+   "v_cost": 11610.92210873266,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 14184.118422987063
+  },
+  "DAG_s1": {
+   "step": 20480,
+   "v_cost": 10278.118677506842,
+   "view": "net",
+   "final_step": 61440,
+   "final_v_cost": 10611.661337132255
+  },
+  "DAG_s2": {
+   "step": 20480,
+   "v_cost": 10403.918777211507,
+   "view": "net",
+   "final_step": 61440,
+   "final_v_cost": 10787.372037494182
+  },
+  "DAG_s3": {
+   "step": 20480,
+   "v_cost": 10462.539597245057,
+   "view": "net",
+   "final_step": 61440,
+   "final_v_cost": 10870.080177127322
+  },
+  "GAT_s1": {
+   "step": 40960,
+   "v_cost": 10647.92889988621,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 12712.629848955075
+  },
+  "GAT_s2": {
+   "step": 100352,
+   "v_cost": 10061.378664661448,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10061.378664661448
+  },
+  "GAT_s3": {
+   "step": 90112,
+   "v_cost": 9717.11403072079,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 9821.814097531636
+  },
+  "GH_s1": {
+   "step": 51200,
+   "v_cost": 9929.98602454563,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9993.187283907335
+  },
+  "GH_s2": {
+   "step": 40960,
+   "v_cost": 10168.848535439372,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10190.602020371954
+  },
+  "GH_s3": {
+   "step": 51200,
+   "v_cost": 10446.829010053476,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10731.046071105202
+  },
+  "GH_s4": {
+   "step": 110592,
+   "v_cost": 9892.59553386867,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9985.905096354087
+  },
+  "GH_s5": {
+   "step": 90112,
+   "v_cost": 9885.449340643485,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10416.210903174679
+  },
+  "GN_s1": {
+   "step": 120832,
+   "v_cost": 9840.179317570726,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9867.494384268919
+  },
+  "GN_s2": {
+   "step": 141312,
+   "v_cost": 9969.01571243902,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10005.431951682765
+  },
+  "GN_s3": {
+   "step": 131072,
+   "v_cost": 10029.58546912074,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10330.908449061712
+  },
+  "GN_s4": {
+   "step": 151552,
+   "v_cost": 10045.016349804402,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10045.016349804402
+  },
+  "GN_s5": {
+   "step": 151552,
+   "v_cost": 10047.967753268282,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10047.967753268282
+  },
+  "G_s1": {
+   "step": 120832,
+   "v_cost": 10031.905189191302,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10486.821594956516
+  },
+  "G_s2": {
+   "step": 151552,
+   "v_cost": 9855.711641948421,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9855.711641948421
+  },
+  "G_s3": {
+   "step": 120832,
+   "v_cost": 9752.644312136372,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9815.8000579983
+  },
+  "G_s4": {
+   "step": 141312,
+   "v_cost": 9884.98511141638,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9922.87385677298
+  },
+  "G_s5": {
+   "step": 141312,
+   "v_cost": 9929.1265536199,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9935.0678931425
+  },
+  "KICK_s1": {
+   "step": 100352,
+   "v_cost": 10212.504012403886,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10212.504012403886
+  },
+  "KICK_s2": {
+   "step": 51200,
+   "v_cost": 10390.574000729124,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 11674.52235639294
+  },
+  "KICK_s3": {
+   "step": 30720,
+   "v_cost": 10057.8439019233,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 11370.46564218998
+  },
+  "KLc_s1": {
+   "step": 61440,
+   "v_cost": 11120.455685474475,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 11246.608026287953
+  },
+  "KLc_s2": {
+   "step": 90112,
+   "v_cost": 11454.869736335675,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 11885.8093932271
+  },
+  "KLc_s3": {
+   "step": 10240,
+   "v_cost": 10783.60023764968,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 11798.519857162237
+  },
+  "LAM03_s1": {
+   "step": 100352,
+   "v_cost": 9850.513278036316,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 9850.513278036316
+  },
+  "LAM03_s2": {
+   "step": 100352,
+   "v_cost": 9948.835299963752,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 9948.835299963752
+  },
+  "LAM3_s1": {
+   "step": 30720,
+   "v_cost": 10607.046670256059,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 11406.773763978481
+  },
+  "LAM3_s2": {
+   "step": 100352,
+   "v_cost": 10370.914731159806,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10370.914731159806
+  },
+  "MLPDEG_s1": {
+   "step": 30720,
+   "v_cost": 10742.084208410979,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10784.068801577885
+  },
+  "MLPDEG_s2": {
+   "step": 100352,
+   "v_cost": 10302.182120065887,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10302.182120065887
+  },
+  "MLPDEG_s3": {
+   "step": 100352,
+   "v_cost": 9923.211252678435,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 9923.211252678435
+  },
+  "MLP_s1": {
+   "step": 20480,
+   "v_cost": 10499.789343202114,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10943.35049234132
+  },
+  "MLP_s2": {
+   "step": 100352,
+   "v_cost": 10562.051316870253,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10562.051316870253
+  },
+  "MLP_s3": {
+   "step": 90112,
+   "v_cost": 10264.575029592712,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10273.741947930057
+  },
+  "MLP_s4": {
+   "step": 81920,
+   "v_cost": 9952.98324071765,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10610.162382086119
+  },
+  "MLP_s5": {
+   "step": 100352,
+   "v_cost": 10093.168085566163,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10093.168085566163
+  },
+  "NOISY_s1": {
+   "step": 90112,
+   "v_cost": 9951.484215652943,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10064.18856318593
+  },
+  "NOISY_s2": {
+   "step": 71680,
+   "v_cost": 10013.375049470862,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10016.336626791954
+  },
+  "NOISY_s3": {
+   "step": 81920,
+   "v_cost": 10380.555517006915,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 11175.326925707857
+  },
+  "PENT05_s1": {
+   "step": 131072,
+   "v_cost": 9712.435083681345,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9744.629591299097
+  },
+  "PENT05_s2": {
+   "step": 51200,
+   "v_cost": 9874.084317076205,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10181.198088147243
+  },
+  "PENT05_s3": {
+   "step": 10240,
+   "v_cost": 9858.13017362853,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10059.036552742124
+  },
+  "PEP4_s1": {
+   "step": 151552,
+   "v_cost": 9823.718694154422,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9823.718694154422
+  },
+  "PLR3_s1": {
+   "step": 141312,
+   "v_cost": 9821.318958051006,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10012.064730222026
+  },
+  "PMLP_s1": {
+   "step": 100352,
+   "v_cost": 9780.293742546439,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 9780.293742546439
+  },
+  "PMLP_s2": {
+   "step": 71680,
+   "v_cost": 9683.593882998824,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 9684.033040603996
+  },
+  "PMLP_s3": {
+   "step": 90112,
+   "v_cost": 9841.492404529452,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 9952.978915688396
+  },
+  "PN_s1": {
+   "step": 110592,
+   "v_cost": 9825.676061318318,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9965.994162244599
+  },
+  "PN_s2": {
+   "step": 20480,
+   "v_cost": 9829.040835654736,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10177.125129063925
+  },
+  "PN_s3": {
+   "step": 51200,
+   "v_cost": 9814.572245437901,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9916.000592620174
+  },
+  "PN_s4": {
+   "step": 71680,
+   "v_cost": 9852.997581076623,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10217.963980916142
+  },
+  "PN_s5": {
+   "step": 131072,
+   "v_cost": 9913.705577518542,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10175.459072302778
+  },
+  "PRIOR150_s1": {
+   "step": 151552,
+   "v_cost": 9926.962377077341,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9926.962377077341
+  },
+  "PRIOR150_s2": {
+   "step": 151552,
+   "v_cost": 9994.973146886627,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9994.973146886627
+  },
+  "PRIOR150_s3": {
+   "step": 141312,
+   "v_cost": 9786.963822002212,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9852.199661299586
+  },
+  "PRIOR150_s4": {
+   "step": 110592,
+   "v_cost": 10001.997583913802,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10014.848452482622
+  },
+  "PRIOR150_s5": {
+   "step": 141312,
+   "v_cost": 10151.778578450283,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10161.724304613472
+  },
+  "PRIOR_s1": {
+   "step": 90112,
+   "v_cost": 10005.832116015752,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10278.616996127366
+  },
+  "PRIOR_s2": {
+   "step": 100352,
+   "v_cost": 11445.503011294206,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 11445.503011294206
+  },
+  "PRIOR_s3": {
+   "step": 100352,
+   "v_cost": 10100.553036947053,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10100.553036947053
+  },
+  "P_s1": {
+   "step": 61440,
+   "v_cost": 9808.776243944963,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9844.298446622492
+  },
+  "P_s2": {
+   "step": 40960,
+   "v_cost": 10008.608801932136,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10223.076202570399
+  },
+  "P_s3": {
+   "step": 40960,
+   "v_cost": 9791.032424213488,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9933.492906113466
+  },
+  "P_s4": {
+   "step": 10240,
+   "v_cost": 10175.459072302778,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10360.851808783413
+  },
+  "P_s5": {
+   "step": 151552,
+   "v_cost": 9779.519610355297,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9779.519610355297
+  },
+  "SH150_s1": {
+   "step": 120832,
+   "v_cost": 9816.198077530662,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9909.302351271113
+  },
+  "SH150_s2": {
+   "step": 51200,
+   "v_cost": 9822.43175670902,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9977.779776879152
+  },
+  "SH150_s3": {
+   "step": 141312,
+   "v_cost": 9900.196940765778,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9941.172569499413
+  },
+  "SH150_s4": {
+   "step": 61440,
+   "v_cost": 9866.279251419504,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9957.52385862867
+  },
+  "SH150_s5": {
+   "step": 141312,
+   "v_cost": 9795.363232337435,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9831.738602203131
+  },
+  "SHAPE_s1": {
+   "step": 51200,
+   "v_cost": 9802.47868890365,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 9956.214586561919
+  },
+  "SHAPE_s2": {
+   "step": 30720,
+   "v_cost": 9860.97539472282,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 9932.85521941483
+  },
+  "SHAPE_s3": {
+   "step": 100352,
+   "v_cost": 9858.821114757657,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 9858.821114757657
+  },
+  "T21a_s1": {
+   "step": 110592,
+   "v_cost": 10083.207181745358,
+   "view": "prov",
+   "final_step": 151552,
+   "final_v_cost": 10126.692055560843
+  },
+  "T21a_s2": {
+   "step": 141312,
+   "v_cost": 10161.350513129719,
+   "view": "prov",
+   "final_step": 151552,
+   "final_v_cost": 10175.459072302778
+  },
+  "T21a_s3": {
+   "step": 141312,
+   "v_cost": 10142.128914753957,
+   "view": "prov",
+   "final_step": 151552,
+   "final_v_cost": 10205.071031837806
+  },
+  "TEMP05_s1": {
+   "step": 71680,
+   "v_cost": 11877.620398026706,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 12622.524465139706
+  },
+  "TEMP05_s2": {
+   "step": 100352,
+   "v_cost": 9925.93874626557,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 9925.93874626557
+  },
+  "TEMP2_s1": {
+   "step": 90112,
+   "v_cost": 10553.263080675404,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10697.29554725488
+  },
+  "TEMP2_s2": {
+   "step": 100352,
+   "v_cost": 10056.07458364566,
+   "view": "net",
+   "final_step": 100352,
+   "final_v_cost": 10056.07458364566
+  },
+  "TGI10x_s1": {
+   "step": 141312,
+   "v_cost": 9714.052128912012,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9817.721827683847
+  },
+  "TGI10x_s10": {
+   "step": 120832,
+   "v_cost": 9690.758165870111,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10062.373813924194
+  },
+  "TGI10x_s2": {
+   "step": 100352,
+   "v_cost": 9730.776063422361,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9866.039281227191
+  },
+  "TGI10x_s3": {
+   "step": 51200,
+   "v_cost": 9704.64537815849,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9836.48031864961
+  },
+  "TGI10x_s4": {
+   "step": 141312,
+   "v_cost": 9739.529268342256,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 10016.780809949834
+  },
+  "TGI10x_s5": {
+   "step": 81920,
+   "v_cost": 9691.392570393284,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9835.565092420578
+  },
+  "TGI10x_s6": {
+   "step": 61440,
+   "v_cost": 9715.648047382632,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9915.757737510403
+  },
+  "TGI10x_s7": {
+   "step": 100352,
+   "v_cost": 9796.497607045372,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9816.722262588144
+  },
+  "TGI10x_s8": {
+   "step": 100352,
+   "v_cost": 9711.441967784365,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9758.50238554279
+  },
+  "TGI10x_s9": {
+   "step": 71680,
+   "v_cost": 9753.9761030823,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9939.117175006866
+  },
+  "TGI30_s1": {
+   "step": 40960,
+   "v_cost": 9574.6112526834,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9796.229708707333
+  },
+  "TGI30_s10": {
+   "step": 51200,
+   "v_cost": 9662.882420225938,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9715.457335444291
+  },
+  "TGI30_s2": {
+   "step": 151552,
+   "v_cost": 9648.671912392974,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9648.671912392974
+  },
+  "TGI30_s3": {
+   "step": 110592,
+   "v_cost": 9691.212596500913,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9773.895019340514
+  },
+  "TGI30_s4": {
+   "step": 90112,
+   "v_cost": 9645.762636700272,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9813.458033355077
+  },
+  "TGI30_s5": {
+   "step": 40960,
+   "v_cost": 9570.897277449569,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9976.58493692875
+  },
+  "TGI30_s6": {
+   "step": 90112,
+   "v_cost": 9617.466493825117,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9794.67911276122
+  },
+  "TGI30_s7": {
+   "step": 40960,
+   "v_cost": 9613.531422604125,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9796.258834595481
+  },
+  "TGI30_s8": {
+   "step": 100352,
+   "v_cost": 9670.218975913525,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9720.40958558023
+  },
+  "TGI30_s9": {
+   "step": 81920,
+   "v_cost": 9653.948594250282,
+   "view": "net",
+   "final_step": 151552,
+   "final_v_cost": 9756.201461461187
+  }
+ },
+ "jsonl_checks": {
+  "resumed_runs_named_in_plan": {
+   "GN_s2": {
+    "jsonl_files": 1,
+    "rows": 74,
+    "repeated_timesteps": [],
+    "checkpoint_steps_without_log_row": []
+   },
+   "PEP4_s1": {
+    "jsonl_files": 1,
+    "rows": 74,
+    "repeated_timesteps": [],
+    "checkpoint_steps_without_log_row": []
+   }
+  },
+  "runs_with_repeated_timesteps": [],
+  "runs_with_more_than_one_file": [],
+  "runs_with_checkpoint_steps_without_log_row": []
+ },
+ "n_runs": 110,
+ "created": "2026-12-10T17:07:48"
+}

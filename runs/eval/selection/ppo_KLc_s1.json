@@ -1,0 +1,10 @@
+{
+  "arm": "KLc",
+  "selected_step": 61440,
+  "selected_cost": 11120.455685474475,
+  "selected_path": "weights/ppo_KLc_s1/checkpoint_61440.pt",
+  "final_step": 100352,
+  "final_cost": 11246.608026287953,
+  "final_path": null,
+  "n_checkpoints": 10
+}

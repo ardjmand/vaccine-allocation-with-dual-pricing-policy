@@ -1,0 +1,63 @@
+{
+ "script": "code/revision1/robustness.py",
+ "script_sha256": "8c0c621daa94f801811c8795f33f0408e13c01c08cca59533ce53505e0f1410a",
+ "created": "2026-12-10 17:04:54",
+ "plan": "the robustness analysis of the revision",
+ "set": "set_A_main",
+ "episodes": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "n_boot": 10000,
+ "bootstrap": "two-level (seeds, then instances), default_rng(0) per comparison; paired seeds resampled together",
+ "tie_rule": "|d| <= 1e-6 x all-free cost of the instance",
+ "tests": "paired two-sided Wilcoxon signed-rank on instance differences, ties dropped; outside the families of the analysis plan",
+ "views": {
+  "net": "net_cost",
+  "provision": "provision_cost"
+ },
+ "learners": {
+  "G": [
+   "G_s1",
+   "G_s2",
+   "G_s3",
+   "G_s4",
+   "G_s5"
+  ],
+  "P": [
+   "P_s1",
+   "P_s2",
+   "P_s3",
+   "P_s4",
+   "P_s5"
+  ]
+ },
+ "data_labels": "Set A (main benchmark), test episodes 0-4. Opened before the analysis plan (data seen before the analysis plan): the unperturbed Set A rows of G_s1-s5, P_s1-s5, all-free, all-paid, the composite score and the H = 10 heuristic; a row that uses any of them has uses_data_seen_before_plan = True. The perturbed, variant, encoder and rewired runs were not opened before the plan.",
+ "mean_of_ratios": "pert_i / base_i - 1 over the instances with base_i > 0 (arm-level instance means)",
+ "not_run": [
+  "pure PPO under the model variants",
+  "combined misreport and delay"
+ ],
+ "outputs": [
+  "robust_change.csv",
+  "robust_gap_af.csv",
+  "robust_variants.csv"
+ ],
+ "checks": {
+  "paired_episodes_test_block": 59500,
+  "paired_episodes_test__sirv": 5000,
+  "paired_episodes_test__btv": 5000,
+  "paired_episodes_test__cap05": 5000,
+  "paired_episodes_test__cap10": 5000,
+  "breakthrough_rule": {
+   "rule": "breakthroughs = illness_cost / c_I - total_infections (illness cost is c_I per S->I or V->I event)",
+   "max_deviation_of_events_from_integer": 0.002085450289087021,
+   "min_breakthroughs": 1.0,
+   "passed": true
+  }
+ },
+ "seconds": 71.4
+}

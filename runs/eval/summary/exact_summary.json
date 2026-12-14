@@ -1,0 +1,25 @@
+{
+  "set": "small_exact",
+  "n_instances": 20,
+  "episodes": 100,
+  "row_checks": {
+    "rows": 52000,
+    "max_event_rounding": 1.0287197511615886e-06,
+    "min_breakthroughs": 0,
+    "max_outlay_rel_dev": 9.534468466957556e-08
+  },
+  "fixed_vector_pass": true,
+  "simulator_check": {
+    "sim_minus_exact": 0.000827584329835035,
+    "mc_se": 0.5925178424464169,
+    "within_one_se": true,
+    "n_abs_z_above_2": 0,
+    "chi2_p": 0.8403668817004138
+  },
+  "notes": [
+    "gap = simulated mean cost minus the exact expected optimum (planner's net cost), averaged over the 20 instances; gap_mc_se is the Monte Carlo SE from the episode variance.",
+    "Rows with constant_vector = True took one action vector in every epoch of every episode of each instance; exact_cost is that vector's exact expected cost (exact_small --fixed), so exact_gap has no Monte Carlo error, and sim_minus_exact checks the simulator against the exact chain.",
+    "gap_share_of_opt divides by the mean optimum, which is small; prefer the absolute gap.",
+    "The instances (N = 10, three groups) lie outside the training range of the learners."
+  ]
+}

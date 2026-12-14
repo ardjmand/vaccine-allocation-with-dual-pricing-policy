@@ -1,0 +1,5517 @@
+{
+  "name": "X_D",
+  "description": "3 network types x 3 densities x 6 replicates",
+  "created_at": "2026-12-07T20:33:13.173535",
+  "n_problems": 54,
+  "metadata": {},
+  "problems": [
+    {
+      "problem_id": "XD_renyi_deg4_rep0",
+      "seed": 3500410,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 0,
+        "rho_unvax": 4.228563958406619,
+        "rho_vax": 1.2685692446914625,
+        "mu": -0.0175661805640685,
+        "lambda_max_A": 5.371061860688684,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.49009934067726135,
+          0.2821882367134094,
+          0.49009934067726135,
+          0.19719459116458893
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.043647006154060364,
+          0.05231092870235443,
+          0.057672031223773956,
+          0.0704437717795372,
+          0.05356992408633232
+        ],
+        "delta_g": [
+          0.10322447866201401,
+          0.09210678189992905,
+          0.1175927072763443,
+          0.05615093931555748,
+          0.06421416252851486
+        ],
+        "gamma_g": [
+          0.013094102032482624,
+          0.01569327898323536,
+          0.017301609739661217,
+          0.02113313227891922,
+          0.016070978716015816
+        ],
+        "d_g": [
+          0.009999999776482582,
+          0.009999999776482582,
+          0.28601691126823425,
+          0.009999999776482582,
+          0.465208500623703
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg7_rep0",
+      "seed": 3501410,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 0,
+        "rho_unvax": 4.870387761931523,
+        "rho_vax": 1.4611163619680654,
+        "mu": -0.039716382908615025,
+        "lambda_max_A": 8.02799230929043,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.23425975441932678,
+          0.12288878858089447,
+          0.33249399065971375,
+          0.04038991779088974,
+          0.1107603907585144
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.07602683454751968,
+          0.06365260481834412,
+          0.05756276473402977,
+          0.0394633524119854,
+          0.05915585905313492
+        ],
+        "delta_g": [
+          0.11454182863235474,
+          0.12468522042036057,
+          0.1236119419336319,
+          0.14428329467773438,
+          0.056808315217494965
+        ],
+        "gamma_g": [
+          0.022808050736784935,
+          0.019095782190561295,
+          0.01726883091032505,
+          0.011839006096124649,
+          0.017746757715940475
+        ],
+        "d_g": [
+          0.37908878922462463,
+          0.7016641497612,
+          0.20399315655231476,
+          1.2580139636993408,
+          0.7536194324493408
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg10_rep0",
+      "seed": 3502410,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 0,
+        "rho_unvax": 6.31958171309934,
+        "rho_vax": 1.8958746108839009,
+        "mu": -0.08163556670726106,
+        "lambda_max_A": 11.028504032427021,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.07299263775348663,
+          0.22563163936138153,
+          0.49009934067726135,
+          0.49009934067726135
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.07793181389570236,
+          0.04268019273877144,
+          0.06442217528820038,
+          0.019395997747778893,
+          0.05576705187559128
+        ],
+        "delta_g": [
+          0.11180297285318375,
+          0.0869351327419281,
+          0.07678257673978806,
+          0.07557705789804459,
+          0.10812079161405563
+        ],
+        "gamma_g": [
+          0.023379545658826828,
+          0.012804058380424976,
+          0.019326653331518173,
+          0.00581879960373044,
+          0.016730116680264473
+        ],
+        "d_g": [
+          0.009999999776482582,
+          0.962124764919281,
+          0.39785218238830566,
+          0.009999999776482582,
+          0.009999999776482582
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg4_rep0",
+      "seed": 3503410,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 0,
+        "rho_unvax": 3.2136630412005767,
+        "rho_vax": 0.964098945835824,
+        "mu": 0.002882556007837515,
+        "lambda_max_A": 10.00600670413618,
+        "p_threshold_g": [
+          15.353278240046995,
+          5.705960033501188,
+          19.12308814279448,
+          94.924538300677,
+          515.5930695150656
+        ],
+        "E_paid_g": [
+          0.2554352581501007,
+          0.08205578476190567,
+          0.29159677028656006,
+          0.4485301673412323,
+          0.49009934067726135
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": true,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": true,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.028413517400622368,
+          0.02642855979502201,
+          0.08359337598085403,
+          0.01185593195259571,
+          0.03724099323153496
+        ],
+        "delta_g": [
+          0.11431676894426346,
+          0.04995622858405113,
+          0.13060128688812256,
+          0.06202477216720581,
+          0.09866396337747574
+        ],
+        "gamma_g": [
+          0.00852405559271574,
+          0.007928567938506603,
+          0.02507801353931427,
+          0.003556779818609357,
+          0.011172298341989517
+        ],
+        "d_g": [
+          0.3358195424079895,
+          0.9036043882369995,
+          0.26961809396743774,
+          0.05431609973311424,
+          0.009999999776482582
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg7_rep0",
+      "seed": 3504410,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 0,
+        "rho_unvax": 6.715737378599896,
+        "rho_vax": 2.014721297254671,
+        "mu": -0.08128320057000538,
+        "lambda_max_A": 13.14808924816394,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.1936815083026886,
+          0.49009934067726135,
+          0.18747149407863617,
+          0.45269346237182617,
+          0.1952626258134842
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.04810931906104088,
+          0.035981569439172745,
+          0.0582268051803112,
+          0.02678414061665535,
+          0.04983127862215042
+        ],
+        "delta_g": [
+          0.09092504531145096,
+          0.08403796702623367,
+          0.12921841442584991,
+          0.10226361453533173,
+          0.04239903762936592
+        ],
+        "gamma_g": [
+          0.014432796277105808,
+          0.010794471018016338,
+          0.01746804267168045,
+          0.008035242557525635,
+          0.014949384145438671
+        ],
+        "d_g": [
+          0.47419652342796326,
+          0.009999999776482582,
+          0.4904906153678894,
+          0.0496964193880558,
+          0.4701313078403473
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg10_rep0",
+      "seed": 3505410,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 0,
+        "rho_unvax": 7.947653290103082,
+        "rho_vax": 2.3842960825616935,
+        "mu": -0.15185574521925957,
+        "lambda_max_A": 21.14021827552439,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.10871105641126633,
+          0.022240696474909782,
+          0.28369203209877014,
+          0.13747571408748627,
+          0.48247793316841125
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.05237344652414322,
+          0.02650412917137146,
+          0.05958346277475357,
+          0.01816202513873577,
+          0.045852985233068466
+        ],
+        "delta_g": [
+          0.14553037285804749,
+          0.13057191669940948,
+          0.13904426991939545,
+          0.11286347359418869,
+          0.06373815983533859
+        ],
+        "gamma_g": [
+          0.015712033957242966,
+          0.007951239123940468,
+          0.01787503995001316,
+          0.005448607727885246,
+          0.013755896128714085
+        ],
+        "d_g": [
+          0.7629572749137878,
+          1.5563421249389648,
+          0.2833594083786011,
+          0.6455804109573364,
+          0.01783643662929535
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg4_rep0",
+      "seed": 3506410,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 0,
+        "rho_unvax": 3.840197113113458,
+        "rho_vax": 1.152059175372334,
+        "mu": -0.01681670583569564,
+        "lambda_max_A": 8.181225034965914,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.19202880561351776,
+          0.49009934067726135,
+          0.49009934067726135,
+          0.1267377883195877,
+          0.2900068461894989
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.06145499274134636,
+          0.042814768850803375,
+          0.04732170328497887,
+          0.05809025838971138,
+          0.048445675522089005
+        ],
+        "delta_g": [
+          0.10298636555671692,
+          0.09608835726976395,
+          0.11611838638782501,
+          0.13364681601524353,
+          0.10868924111127853
+        ],
+        "gamma_g": [
+          0.018436498939990997,
+          0.012844431214034557,
+          0.01419651135802269,
+          0.017427077516913414,
+          0.014533703215420246
+        ],
+        "d_g": [
+          0.47848138213157654,
+          0.009999999776482582,
+          0.009999999776482582,
+          0.6862438917160034,
+          0.27235180139541626
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg7_rep0",
+      "seed": 3507410,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 0,
+        "rho_unvax": 5.369024469923128,
+        "rho_vax": 1.610707369168575,
+        "mu": -0.06767751374318785,
+        "lambda_max_A": 13.637851631020006,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.18095402419567108,
+          0.12388826161623001,
+          0.13365672528743744,
+          0.07438035309314728,
+          0.05190971493721008
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.021790290251374245,
+          0.036833442747592926,
+          0.04838838428258896,
+          0.06334472447633743,
+          0.0491839237511158
+        ],
+        "delta_g": [
+          0.10221380740404129,
+          0.12151846289634705,
+          0.12404987215995789,
+          0.09459689259529114,
+          0.15191082656383514
+        ],
+        "gamma_g": [
+          0.006537087261676788,
+          0.011050033383071423,
+          0.014516515657305717,
+          0.01900341734290123,
+          0.014755177311599255
+        ],
+        "d_g": [
+          0.5081825256347656,
+          0.6976140141487122,
+          0.6596666574478149,
+          0.9527081251144409,
+          1.1325510740280151
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg10_rep0",
+      "seed": 3508410,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 0,
+        "rho_unvax": 10.724291059380048,
+        "rho_vax": 3.217287439252665,
+        "mu": -0.2381667653760276,
+        "lambda_max_A": 18.32311991950484,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.3379122316837311,
+          0.4528086483478546,
+          0.23840443789958954,
+          0.049326103180646896,
+          0.31512778997421265
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.09263472259044647,
+          0.039803363382816315,
+          0.050710368901491165,
+          0.07206517457962036,
+          0.053727567195892334
+        ],
+        "delta_g": [
+          0.1318099945783615,
+          0.1122349426150322,
+          0.09354553371667862,
+          0.09658022224903107,
+          0.10594649612903595
+        ],
+        "gamma_g": [
+          0.02779041789472103,
+          0.01194100920110941,
+          0.01521311141550541,
+          0.021619552746415138,
+          0.01611827127635479
+        ],
+        "d_g": [
+          0.19591093063354492,
+          0.04956923425197601,
+          0.37031975388526917,
+          1.158077359199524,
+          0.23081491887569427
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg4_rep1",
+      "seed": 3500411,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 1,
+        "rho_unvax": 2.671668949742515,
+        "rho_vax": 0.8015007182936984,
+        "mu": 0.017697402501167893,
+        "lambda_max_A": 5.329066965963471,
+        "p_threshold_g": [
+          42.852755451065924,
+          6.024626315022511,
+          3.8219804473326247,
+          8.845969320427372,
+          3.7225147519599586
+        ],
+        "E_paid_g": [
+          0.42780601978302,
+          0.1649150550365448,
+          0.08702541887760162,
+          0.23490774631500244,
+          0.08305331319570541
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": true,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": true,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.036437347531318665,
+          0.07109331339597702,
+          0.03572380542755127,
+          0.04948476701974869,
+          0.045324187725782394
+        ],
+        "delta_g": [
+          0.09442470967769623,
+          0.10283563286066055,
+          0.07656432688236237,
+          0.13593754172325134,
+          0.07997983694076538
+        ],
+        "gamma_g": [
+          0.010931205004453659,
+          0.021327994763851166,
+          0.01071714237332344,
+          0.014845430850982666,
+          0.013597256503999233
+        ],
+        "d_g": [
+          0.07796908915042877,
+          0.554588794708252,
+          0.8742039203643799,
+          0.3777076303958893,
+          0.8975626826286316
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg7_rep1",
+      "seed": 3501411,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 1,
+        "rho_unvax": 3.4630267798788354,
+        "rho_vax": 1.038908064080835,
+        "mu": -0.0034375481340544363,
+        "lambda_max_A": 8.123492747754844,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.301131010055542,
+          0.11862041056156158,
+          0.23672184348106384,
+          0.28845497965812683,
+          0.11278270930051804
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.04589216411113739,
+          0.05426480248570442,
+          0.06325658410787582,
+          0.018947063013911247,
+          0.017329249531030655
+        ],
+        "delta_g": [
+          0.0644497200846672,
+          0.12296278029680252,
+          0.1084413230419159,
+          0.08940618485212326,
+          0.09437800943851471
+        ],
+        "gamma_g": [
+          0.013767649419605732,
+          0.016279442235827446,
+          0.018976975232362747,
+          0.0056841191835701466,
+          0.0051987748593091965
+        ],
+        "d_g": [
+          0.2535313665866852,
+          0.7193397879600525,
+          0.3738611936569214,
+          0.27503451704978943,
+          0.7445725202560425
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg10_rep1",
+      "seed": 3502411,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 1,
+        "rho_unvax": 6.883659488160549,
+        "rho_vax": 2.0650979418096513,
+        "mu": -0.10791077884783211,
+        "lambda_max_A": 11.133270790954084,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.24425603449344635,
+          0.20896261930465698,
+          0.49009934067726135,
+          0.1404188722372055,
+          0.3893572986125946
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.07598713785409927,
+          0.036452293395996094,
+          0.055352210998535156,
+          0.05231462046504021,
+          0.08799048513174057
+        ],
+        "delta_g": [
+          0.11687686294317245,
+          0.09024234116077423,
+          0.12231303751468658,
+          0.09395644068717957,
+          0.09258062392473221
+        ],
+        "gamma_g": [
+          0.0227961428463459,
+          0.010935688391327858,
+          0.016605664044618607,
+          0.01569438725709915,
+          0.02639714628458023
+        ],
+        "d_g": [
+          0.35819557309150696,
+          0.43622636795043945,
+          0.009999999776482582,
+          0.6349891424179077,
+          0.12505537271499634
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg4_rep1",
+      "seed": 3503411,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 1,
+        "rho_unvax": 7.6669347769601774,
+        "rho_vax": 2.3000805466509293,
+        "mu": -0.12408129971272636,
+        "lambda_max_A": 11.33094241039236,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.44060519337654114,
+          0.49009934067726135,
+          0.3070988357067108,
+          0.49009934067726135,
+          0.13846535980701447
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.06318037211894989,
+          0.04774760827422142,
+          0.05054610222578049,
+          0.0435025580227375,
+          0.0837460309267044
+        ],
+        "delta_g": [
+          0.08956769853830338,
+          0.1103287786245346,
+          0.10519310086965561,
+          0.14103063941001892,
+          0.09096766263246536
+        ],
+        "gamma_g": [
+          0.018954113125801086,
+          0.014324283227324486,
+          0.015163831412792206,
+          0.013050767593085766,
+          0.02512381039559841
+        ],
+        "d_g": [
+          0.06322943419218063,
+          0.009999999776482582,
+          0.24371923506259918,
+          0.009999999776482582,
+          0.6419939994812012
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg7_rep1",
+      "seed": 3504411,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 1,
+        "rho_unvax": 6.122167170178766,
+        "rho_vax": 1.8366502417664754,
+        "mu": -0.07411490764663509,
+        "lambda_max_A": 13.534605661254957,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.3886317312717438,
+          0.026148857548832893,
+          0.16554953157901764,
+          0.49009934067726135,
+          0.22529900074005127
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.03531831130385399,
+          0.033748507499694824,
+          0.07030506432056427,
+          0.036786142736673355,
+          0.045275766402482986
+        ],
+        "delta_g": [
+          0.09000028669834137,
+          0.12391149252653122,
+          0.07784127444028854,
+          0.08723621070384979,
+          0.07824628800153732
+        ],
+        "gamma_g": [
+          0.010595493949949741,
+          0.010124552994966507,
+          0.0210915207862854,
+          0.011035842821002007,
+          0.013582730665802956
+        ],
+        "d_g": [
+          0.1259879618883133,
+          1.4754012823104858,
+          0.5526688694953918,
+          0.009999999776482582,
+          0.3985898196697235
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg10_rep1",
+      "seed": 3505411,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 1,
+        "rho_unvax": 9.011233689535333,
+        "rho_vax": 2.7033702210239925,
+        "mu": -0.18191295051624384,
+        "lambda_max_A": 19.913753178932698,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.12039268761873245,
+          0.04196077585220337,
+          0.269832581281662,
+          0.49009934067726135
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.048256658017635345,
+          0.06765969097614288,
+          0.05193496122956276,
+          0.02912904880940914,
+          0.049720220267772675
+        ],
+        "delta_g": [
+          0.09860964119434357,
+          0.1365574449300766,
+          0.10511531680822372,
+          0.10785484313964844,
+          0.10038290917873383
+        ],
+        "gamma_g": [
+          0.014476997777819633,
+          0.020297907292842865,
+          0.015580489300191402,
+          0.008738715201616287,
+          0.014916067011654377
+        ],
+        "d_g": [
+          0.009999999776482582,
+          0.71192467212677,
+          1.238936424255371,
+          0.30840322375297546,
+          0.009999999776482582
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg4_rep1",
+      "seed": 3506411,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 1,
+        "rho_unvax": 5.604138427272655,
+        "rho_vax": 1.681241614951721,
+        "mu": -0.03282862720288356,
+        "lambda_max_A": 8.382377458508412,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.031148841604590416,
+          0.1285470873117447,
+          0.10936843603849411,
+          0.054425742477178574
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.04923708364367485,
+          0.04850850999355316,
+          0.04725848510861397,
+          0.028200777247548103,
+          0.02011500671505928
+        ],
+        "delta_g": [
+          0.1004863902926445,
+          0.08271938562393188,
+          0.048907533288002014,
+          0.029160473495721817,
+          0.06692949682474136
+        ],
+        "gamma_g": [
+          0.01477112527936697,
+          0.014552553184330463,
+          0.01417754590511322,
+          0.00846023391932249,
+          0.0060345022939145565
+        ],
+        "d_g": [
+          0.009999999776482582,
+          1.3879154920578003,
+          0.6791564226150513,
+          0.759942889213562,
+          1.108885407447815
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg7_rep1",
+      "seed": 3507411,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 1,
+        "rho_unvax": 7.936354732276816,
+        "rho_vax": 2.3809064864780236,
+        "mu": -0.10258616129378517,
+        "lambda_max_A": 14.340410140529743,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.09524545073509216,
+          0.13248832523822784,
+          0.03591945767402649,
+          0.49009934067726135
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.03645423427224159,
+          0.04966054856777191,
+          0.06487029045820236,
+          0.03229079395532608,
+          0.033083707094192505
+        ],
+        "delta_g": [
+          0.12121661752462387,
+          0.05443689972162247,
+          0.08323577046394348,
+          0.05598454922437668,
+          0.11909070611000061
+        ],
+        "gamma_g": [
+          0.010936270467936993,
+          0.014898165129125118,
+          0.01946108788251877,
+          0.009687238372862339,
+          0.009925112128257751
+        ],
+        "d_g": [
+          0.009999999776482582,
+          0.8290753960609436,
+          0.6640567779541016,
+          1.316664457321167,
+          0.009999999776482582
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg10_rep1",
+      "seed": 3508411,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 1,
+        "rho_unvax": 12.097870760450627,
+        "rho_vax": 3.629361325338443,
+        "mu": -0.20226645451067377,
+        "lambda_max_A": 19.262742334316894,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.11079739034175873,
+          0.49009934067726135,
+          0.10533146560192108,
+          0.12946704030036926
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.059356920421123505,
+          0.04699834808707237,
+          0.05244649946689606,
+          0.034635305404663086,
+          0.06288792192935944
+        ],
+        "delta_g": [
+          0.09218652546405792,
+          0.13551583886146545,
+          0.0625852718949318,
+          0.04196050018072128,
+          0.11670779436826706
+        ],
+        "gamma_g": [
+          0.01780707761645317,
+          0.014099504798650742,
+          0.015733949840068817,
+          0.01039059180766344,
+          0.01886637695133686
+        ],
+        "d_g": [
+          0.009999999776482582,
+          0.753452479839325,
+          0.009999999776482582,
+          0.7787479162216187,
+          0.6755909323692322
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg4_rep2",
+      "seed": 3500412,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 2,
+        "rho_unvax": 3.7268258789388216,
+        "rho_vax": 1.11804780111975,
+        "mu": -0.009240254646578192,
+        "lambda_max_A": 5.24572581613397,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.13154183328151703,
+          0.0710996687412262,
+          0.49009934067726135,
+          0.277729868888855
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.06489811092615128,
+          0.0694626122713089,
+          0.04095969721674919,
+          0.04950394108891487,
+          0.06855069100856781
+        ],
+        "delta_g": [
+          0.09806592017412186,
+          0.06693819910287857,
+          0.07357386499643326,
+          0.09507230669260025,
+          0.11766981333494186
+        ],
+        "gamma_g": [
+          0.019469434395432472,
+          0.0208387840539217,
+          0.012287910096347332,
+          0.014851182699203491,
+          0.020565208047628403
+        ],
+        "d_g": [
+          0.009999999776482582,
+          0.6676415801048279,
+          0.9752627015113831,
+          0.009999999776482582,
+          0.29397961497306824
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg7_rep2",
+      "seed": 3501412,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 2,
+        "rho_unvax": 8.257471478749354,
+        "rho_vax": 2.4772415136873573,
+        "mu": -0.06950223253657344,
+        "lambda_max_A": 8.108119012494544,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.10603155195713043,
+          0.49009934067726135,
+          0.49009934067726135,
+          0.49009934067726135,
+          0.12096666544675827
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.09333232790231705,
+          0.055387482047080994,
+          0.05600598827004433,
+          0.03200658783316612,
+          0.03240516409277916
+        ],
+        "delta_g": [
+          0.0392690971493721,
+          0.11511445045471191,
+          0.13779102265834808,
+          0.06709612160921097,
+          0.11760993301868439
+        ],
+        "gamma_g": [
+          0.027999699115753174,
+          0.016616245731711388,
+          0.016801796853542328,
+          0.009601976722478867,
+          0.009721549227833748
+        ],
+        "d_g": [
+          0.7754356861114502,
+          0.009999999776482582,
+          0.009999999776482582,
+          0.009999999776482582,
+          0.7095465660095215
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg10_rep2",
+      "seed": 3502412,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 2,
+        "rho_unvax": 8.278346203555282,
+        "rho_vax": 2.4835039572548983,
+        "mu": -0.07610283297818254,
+        "lambda_max_A": 11.391621453738049,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.047921258956193924,
+          0.26733824610710144,
+          0.2307659387588501,
+          0.12080170214176178,
+          0.23654349148273468
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.041065916419029236,
+          0.048183128237724304,
+          0.04362320154905319,
+          0.05183367431163788,
+          0.04358610510826111
+        ],
+        "delta_g": [
+          0.025248846039175987,
+          0.10814764350652695,
+          0.12964142858982086,
+          0.10259563475847244,
+          0.07599572837352753
+        ],
+        "gamma_g": [
+          0.0123197752982378,
+          0.014454939402639866,
+          0.013086960650980473,
+          0.015550103038549423,
+          0.013075832277536392
+        ],
+        "d_g": [
+          1.1725244522094727,
+          0.3130466938018799,
+          0.38660210371017456,
+          0.7102288603782654,
+          0.3742380142211914
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg4_rep2",
+      "seed": 3503412,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 2,
+        "rho_unvax": 6.657008766444576,
+        "rho_vax": 1.9971027162192283,
+        "mu": -0.10957724609955671,
+        "lambda_max_A": 10.630020399518287,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.26236584782600403,
+          0.3887730836868286,
+          0.06599847227334976,
+          0.49009934067726135
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.049969594925642014,
+          0.08297966420650482,
+          0.07222023606300354,
+          0.021588927134871483,
+          0.07507915049791336
+        ],
+        "delta_g": [
+          0.11225933581590652,
+          0.12724074721336365,
+          0.08087325841188431,
+          0.06298280507326126,
+          0.11688707023859024
+        ],
+        "gamma_g": [
+          0.014990879222750664,
+          0.024893900379538536,
+          0.02166607230901718,
+          0.006476678419858217,
+          0.022523745894432068
+        ],
+        "d_g": [
+          0.009999999776482582,
+          0.32243406772613525,
+          0.12580612301826477,
+          1.0124882459640503,
+          0.009999999776482582
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg7_rep2",
+      "seed": 3504412,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 2,
+        "rho_unvax": 8.512921946481523,
+        "rho_vax": 2.553876756831944,
+        "mu": -0.10657252522546903,
+        "lambda_max_A": 14.149760554479354,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.29046279191970825,
+          0.14910127222537994,
+          0.49009934067726135,
+          0.19615983963012695,
+          0.3264053463935852
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.06586555391550064,
+          0.03559760004281998,
+          0.053515851497650146,
+          0.013041616417467594,
+          0.05371149629354477
+        ],
+        "delta_g": [
+          0.10931140929460526,
+          0.13605095446109772,
+          0.05130355432629585,
+          0.07152417302131653,
+          0.14862048625946045
+        ],
+        "gamma_g": [
+          0.019759666174650192,
+          0.010679280385375023,
+          0.016054756939411163,
+          0.003912485204637051,
+          0.01611344888806343
+        ],
+        "d_g": [
+          0.2715662717819214,
+          0.6049911975860596,
+          0.009999999776482582,
+          0.46783915162086487,
+          0.2132340669631958
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg10_rep2",
+      "seed": 3505412,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 2,
+        "rho_unvax": 19.097609005546445,
+        "rho_vax": 5.729282879702288,
+        "mu": -0.336877180084221,
+        "lambda_max_A": 20.912760432622946,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.30855610966682434,
+          0.49009934067726135,
+          0.49009934067726135,
+          0.02274370566010475,
+          0.49009934067726135
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.07087016105651855,
+          0.059876229614019394,
+          0.08009811490774155,
+          0.06337761133909225,
+          0.06830005347728729
+        ],
+        "delta_g": [
+          0.14799463748931885,
+          0.0873623713850975,
+          0.12367746233940125,
+          0.0355694480240345,
+          0.06728247553110123
+        ],
+        "gamma_g": [
+          0.021261049434542656,
+          0.017962869256734848,
+          0.024029435589909554,
+          0.019013283774256706,
+          0.020490016788244247
+        ],
+        "d_g": [
+          0.2413521707057953,
+          0.009999999776482582,
+          0.009999999776482582,
+          1.5451598167419434,
+          0.009999999776482582
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg4_rep2",
+      "seed": 3506412,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 2,
+        "rho_unvax": 4.482211397063329,
+        "rho_vax": 1.3446634766934524,
+        "mu": -0.027083877872278936,
+        "lambda_max_A": 8.077652751903784,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.49009934067726135,
+          0.284003347158432,
+          0.49009934067726135,
+          0.08701346814632416
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.04650036618113518,
+          0.028569018468260765,
+          0.02797854319214821,
+          0.0883258730173111,
+          0.041170213371515274
+        ],
+        "delta_g": [
+          0.10862979292869568,
+          0.10249301046133041,
+          0.14662256836891174,
+          0.10083555430173874,
+          0.04391222074627876
+        ],
+        "gamma_g": [
+          0.013950110413134098,
+          0.00857070554047823,
+          0.008393563330173492,
+          0.02649776265025139,
+          0.012351064942777157
+        ],
+        "d_g": [
+          0.009999999776482582,
+          0.009999999776482582,
+          0.2828110456466675,
+          0.009999999776482582,
+          0.8742725849151611
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg7_rep2",
+      "seed": 3507412,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 2,
+        "rho_unvax": 10.282265942744802,
+        "rho_vax": 3.084679913836554,
+        "mu": -0.1949977428004989,
+        "lambda_max_A": 14.696730590913038,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.18166786432266235,
+          0.3354792296886444,
+          0.15933862328529358,
+          0.026323648169636726,
+          0.2260333001613617
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.053902722895145416,
+          0.08118680864572525,
+          0.07859033346176147,
+          0.06173139438033104,
+          0.047014474868774414
+        ],
+        "delta_g": [
+          0.07186531275510788,
+          0.10913414508104324,
+          0.09186425060033798,
+          0.09264931827783585,
+          0.11573613435029984
+        ],
+        "gamma_g": [
+          0.016170818358659744,
+          0.024356042966246605,
+          0.023577101528644562,
+          0.018519418314099312,
+          0.014104343019425869
+        ],
+        "d_g": [
+          0.5062140226364136,
+          0.19952405989170074,
+          0.5717882513999939,
+          1.4720702171325684,
+          0.39696285128593445
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg10_rep2",
+      "seed": 3508412,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 2,
+        "rho_unvax": 13.161491399508456,
+        "rho_vax": 3.948447540656894,
+        "mu": -0.25907971527136636,
+        "lambda_max_A": 20.13615218284546,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.24506351351737976,
+          0.17936114966869354,
+          0.49009934067726135,
+          0.49009934067726135,
+          0.12511694431304932
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.07331490516662598,
+          0.06403207033872604,
+          0.058841217309236526,
+          0.06631618738174438,
+          0.029421785846352577
+        ],
+        "delta_g": [
+          0.1375153511762619,
+          0.09235609322786331,
+          0.1112450361251831,
+          0.05782635509967804,
+          0.13263659179210663
+        ],
+        "gamma_g": [
+          0.021994471549987793,
+          0.019209621474146843,
+          0.017652366310358047,
+          0.019894856959581375,
+          0.008826536126434803
+        ],
+        "d_g": [
+          0.3565453290939331,
+          0.5126033425331116,
+          0.009999999776482582,
+          0.009999999776482582,
+          0.6926796436309814
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg4_rep3",
+      "seed": 3500413,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 3,
+        "rho_unvax": 2.752113013506044,
+        "rho_vax": 0.8256339369448447,
+        "mu": 0.017857513547271366,
+        "lambda_max_A": 5.237014173864091,
+        "p_threshold_g": [
+          8.815210102108804,
+          7.316172943916479,
+          3.3434848672249733,
+          4.584379919729679,
+          13.187256163508597
+        ],
+        "E_paid_g": [
+          0.2347685843706131,
+          0.20107924938201904,
+          0.0681266263127327,
+          0.1168506070971489,
+          0.30164289474487305
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": true,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": true,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.07269834727048874,
+          0.06089415028691292,
+          0.03167352080345154,
+          0.05697345361113548,
+          0.06021248549222946
+        ],
+        "delta_g": [
+          0.1321161687374115,
+          0.10482322424650192,
+          0.18495716154575348,
+          0.09840035438537598,
+          0.08762175589799881
+        ],
+        "gamma_g": [
+          0.02180950529873371,
+          0.018268246203660965,
+          0.009502056986093521,
+          0.017092036083340645,
+          0.018063746392726898
+        ],
+        "d_g": [
+          0.37800389528274536,
+          0.4554544985294342,
+          0.9966199994087219,
+          0.7268559336662292,
+          0.2526821196079254
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg7_rep3",
+      "seed": 3501413,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 3,
+        "rho_unvax": 5.783218517348688,
+        "rho_vax": 1.7349655892715115,
+        "mu": -0.06482664655037028,
+        "lambda_max_A": 8.232592382097518,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.11631645262241364,
+          0.33235934376716614,
+          0.3609727621078491,
+          0.49009934067726135
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.07341674715280533,
+          0.0767209529876709,
+          0.06078921630978584,
+          0.05708370357751846,
+          0.06966527551412582
+        ],
+        "delta_g": [
+          0.14126303791999817,
+          0.08883097022771835,
+          0.14185428619384766,
+          0.055915191769599915,
+          0.10935033112764359
+        ],
+        "gamma_g": [
+          0.02202502451837063,
+          0.02301628701388836,
+          0.018236765637993813,
+          0.01712511107325554,
+          0.020899582654237747
+        ],
+        "d_g": [
+          0.009999999776482582,
+          0.7291467785835266,
+          0.20419569313526154,
+          0.16290275752544403,
+          0.009999999776482582
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg10_rep3",
+      "seed": 3502413,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 3,
+        "rho_unvax": 6.398978269860898,
+        "rho_vax": 1.9196935284854928,
+        "mu": -0.08713775388764128,
+        "lambda_max_A": 11.20167749830784,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.24076487123966217,
+          0.22743606567382812,
+          0.24231790006160736,
+          0.3488531708717346,
+          0.49009934067726135
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.04068627581000328,
+          0.05601141229271889,
+          0.019884629175066948,
+          0.05635986104607582,
+          0.09114648401737213
+        ],
+        "delta_g": [
+          0.11050518602132797,
+          0.07713533937931061,
+          0.13428117334842682,
+          0.08475145697593689,
+          0.1097649410367012
+        ],
+        "gamma_g": [
+          0.012205882929265499,
+          0.016803424805402756,
+          0.005965388845652342,
+          0.016907958313822746,
+          0.02734394557774067
+        ],
+        "d_g": [
+          0.36539363861083984,
+          0.39386945962905884,
+          0.3621788024902344,
+          0.17997848987579346,
+          0.009999999776482582
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg4_rep3",
+      "seed": 3503413,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 3,
+        "rho_unvax": 6.451061407014588,
+        "rho_vax": 1.9353184867932651,
+        "mu": -0.07238044029256922,
+        "lambda_max_A": 9.933492959427804,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.34216225147247314,
+          0.05918499827384949,
+          0.49009934067726135,
+          0.12109556794166565,
+          0.49009934067726135
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.0742105171084404,
+          0.05154620483517647,
+          0.026097260415554047,
+          0.05284035950899124,
+          0.06829662621021271
+        ],
+        "delta_g": [
+          0.10704256594181061,
+          0.08952829986810684,
+          0.0963457003235817,
+          0.05205635353922844,
+          0.16040123999118805
+        ],
+        "gamma_g": [
+          0.02226315625011921,
+          0.015463861636817455,
+          0.007829178124666214,
+          0.015852108597755432,
+          0.020488988608121872
+        ],
+        "d_g": [
+          0.18966153264045715,
+          1.0669699907302856,
+          0.009999999776482582,
+          0.7090139985084534,
+          0.009999999776482582
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg7_rep3",
+      "seed": 3504413,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 3,
+        "rho_unvax": 5.839574112632961,
+        "rho_vax": 1.751872262631081,
+        "mu": -0.07093491405493152,
+        "lambda_max_A": 13.3346451761273,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.10511735826730728,
+          0.49009934067726135,
+          0.13358816504478455,
+          0.06423168629407883,
+          0.32617223262786865
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.05855046212673187,
+          0.023363957181572914,
+          0.018832461908459663,
+          0.04987458512187004,
+          0.058078356087207794
+        ],
+        "delta_g": [
+          0.14273159205913544,
+          0.06710729748010635,
+          0.061022017151117325,
+          0.08353228867053986,
+          0.11128450930118561
+        ],
+        "gamma_g": [
+          0.017565138638019562,
+          0.007009187247604132,
+          0.005649738945066929,
+          0.014962376095354557,
+          0.017423506826162338
+        ],
+        "d_g": [
+          0.7797653079032898,
+          0.009999999776482582,
+          0.659923255443573,
+          1.0260556936264038,
+          0.21359127759933472
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg10_rep3",
+      "seed": 3505413,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 3,
+        "rho_unvax": 9.231269980424106,
+        "rho_vax": 2.769381021598263,
+        "mu": -0.18828185669504394,
+        "lambda_max_A": 20.610342262876404,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.24977122247219086,
+          0.24256303906440735,
+          0.49009934067726135,
+          0.49009934067726135,
+          0.07165463268756866
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.03377290442585945,
+          0.06086747348308563,
+          0.030540890991687775,
+          0.07088962942361832,
+          0.03111746720969677
+        ],
+        "delta_g": [
+          0.10706362873315811,
+          0.11733317375183105,
+          0.07956647872924805,
+          0.10475025326013565,
+          0.11423533409833908
+        ],
+        "gamma_g": [
+          0.010131871327757835,
+          0.01826024241745472,
+          0.009162267670035362,
+          0.021266888827085495,
+          0.009335240349173546
+        ],
+        "d_g": [
+          0.3470313847064972,
+          0.3616732060909271,
+          0.009999999776482582,
+          0.009999999776482582,
+          0.9713751673698425
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg4_rep3",
+      "seed": 3506413,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 3,
+        "rho_unvax": 5.117753094514634,
+        "rho_vax": 1.5353260027618438,
+        "mu": -0.03801938556804316,
+        "lambda_max_A": 7.629019620476506,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.13298435509204865,
+          0.49009934067726135,
+          0.29059842228889465,
+          0.49009934067726135
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.05795522779226303,
+          0.06752217561006546,
+          0.009999999776482582,
+          0.033874765038490295,
+          0.0818059965968132
+        ],
+        "delta_g": [
+          0.06738121807575226,
+          0.11661418527364731,
+          0.08370356261730194,
+          0.10117534548044205,
+          0.05838107317686081
+        ],
+        "gamma_g": [
+          0.01738656871020794,
+          0.020256653428077698,
+          0.003000000026077032,
+          0.010162429884076118,
+          0.02454180084168911
+        ],
+        "d_g": [
+          0.009999999776482582,
+          0.6621882915496826,
+          0.009999999776482582,
+          0.27133288979530334,
+          0.009999999776482582
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg7_rep3",
+      "seed": 3507413,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 3,
+        "rho_unvax": 7.666444907058086,
+        "rho_vax": 2.299933547485706,
+        "mu": -0.13678860678379678,
+        "lambda_max_A": 12.720531116552554,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.22804531455039978,
+          0.49009934067726135,
+          0.35432541370391846,
+          0.06678050011396408,
+          0.02644396759569645
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.08641216158866882,
+          0.04143767058849335,
+          0.04096665978431702,
+          0.0586073137819767,
+          0.07594922930002213
+        ],
+        "delta_g": [
+          0.1312587559223175,
+          0.10316597670316696,
+          0.11326345801353455,
+          0.09277298301458359,
+          0.09568969905376434
+        ],
+        "gamma_g": [
+          0.025923648849129677,
+          0.012431302107870579,
+          0.01228999812155962,
+          0.01758219487965107,
+          0.022784769535064697
+        ],
+        "d_g": [
+          0.3925318419933319,
+          0.009999999776482582,
+          0.1721961349248886,
+          1.0065984725952148,
+          1.469789981842041
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg10_rep3",
+      "seed": 3508413,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 3,
+        "rho_unvax": 12.799125832051132,
+        "rho_vax": 3.839738005966496,
+        "mu": -0.22058679593030966,
+        "lambda_max_A": 19.59659829562704,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.28468018770217896,
+          0.44448965787887573,
+          0.3375009596347809,
+          0.03512531891465187,
+          0.10677965730428696
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.06216329336166382,
+          0.04989476874470711,
+          0.07028621435165405,
+          0.02196126990020275,
+          0.04948543384671211
+        ],
+        "delta_g": [
+          0.10162422060966492,
+          0.06334616988897324,
+          0.0775287002325058,
+          0.12218785285949707,
+          0.0695769414305687
+        ],
+        "gamma_g": [
+          0.018648989498615265,
+          0.014968431554734707,
+          0.021085865795612335,
+          0.006588381249457598,
+          0.014845631085336208
+        ],
+        "d_g": [
+          0.2816208600997925,
+          0.058840684592723846,
+          0.1965199112892151,
+          1.3278429508209229,
+          0.7719203233718872
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg4_rep4",
+      "seed": 3500414,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 4,
+        "rho_unvax": 2.8527532452259767,
+        "rho_vax": 0.8558260032723125,
+        "mu": 0.009980278656493324,
+        "lambda_max_A": 5.1796348053344685,
+        "p_threshold_g": [
+          16.70336113700981,
+          39.85547308021573,
+          12.968944145642881,
+          8.383716281699892,
+          3.8399668743780464
+        ],
+        "E_paid_g": [
+          0.31292396783828735,
+          0.4108378291130066,
+          0.2734210193157196,
+          0.19654551148414612,
+          0.06510818749666214
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": true,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": true,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.02800956927239895,
+          0.04157322645187378,
+          0.06926263123750687,
+          0.009999999776482582,
+          0.014406081289052963
+        ],
+        "delta_g": [
+          0.11962173134088516,
+          0.06286066025495529,
+          0.07086171954870224,
+          0.06865064054727554,
+          0.1319652944803238
+        ],
+        "gamma_g": [
+          0.0084028709679842,
+          0.012471968308091164,
+          0.02077879011631012,
+          0.003000000026077032,
+          0.004321824759244919
+        ],
+        "d_g": [
+          0.2343239188194275,
+          0.09820476174354553,
+          0.30179765820503235,
+          0.46685704588890076,
+          1.019278883934021
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg7_rep4",
+      "seed": 3501414,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 4,
+        "rho_unvax": 4.020645362123764,
+        "rho_vax": 1.2061936433005713,
+        "mu": -0.02117062339736942,
+        "lambda_max_A": 8.230690671761034,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.09978633373975754,
+          0.49009934067726135,
+          0.3706047832965851,
+          0.07436902821063995,
+          0.49009934067726135
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.08076983690261841,
+          0.02092769369482994,
+          0.04067273437976837,
+          0.0537208691239357,
+          0.0725414976477623
+        ],
+        "delta_g": [
+          0.10656420141458511,
+          0.07660666853189468,
+          0.15585198998451233,
+          0.08450683951377869,
+          0.14490044116973877
+        ],
+        "gamma_g": [
+          0.024230951443314552,
+          0.0062783085741102695,
+          0.012201820500195026,
+          0.01611626148223877,
+          0.02176244929432869
+        ],
+        "d_g": [
+          0.8057884573936462,
+          0.009999999776482582,
+          0.1497359275817871,
+          0.9527842402458191,
+          0.009999999776482582
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg10_rep4",
+      "seed": 3502414,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 4,
+        "rho_unvax": 9.638131404355148,
+        "rho_vax": 2.8914396045815245,
+        "mu": -0.13236489775494792,
+        "lambda_max_A": 11.166015659211716,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.09170384705066681,
+          0.037940479815006256,
+          0.4144047796726227,
+          0.22557666897773743,
+          0.1825035959482193
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.02864241972565651,
+          0.07916965335607529,
+          0.11314281821250916,
+          0.028462106361985207,
+          0.06518996506929398
+        ],
+        "delta_g": [
+          0.08683780580759048,
+          0.050321150571107864,
+          0.13234275579452515,
+          0.05344017222523689,
+          0.07562949508428574
+        ],
+        "gamma_g": [
+          0.008592726662755013,
+          0.023750897496938705,
+          0.033942848443984985,
+          0.008538632653653622,
+          0.019556989893317223
+        ],
+        "d_g": [
+          0.8480218648910522,
+          1.289294719696045,
+          0.09388244152069092,
+          0.39797401428222656,
+          0.5039190649986267
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg4_rep4",
+      "seed": 3503414,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 4,
+        "rho_unvax": 6.11446911968778,
+        "rho_vax": 1.8343408258643252,
+        "mu": -0.0807842178824077,
+        "lambda_max_A": 10.90549694634744,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.0464303232729435,
+          0.49009934067726135,
+          0.1609123796224594,
+          0.49009934067726135
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.0255582295358181,
+          0.04213631898164749,
+          0.06464620679616928,
+          0.04868697002530098,
+          0.07543211430311203
+        ],
+        "delta_g": [
+          0.05664338544011116,
+          0.15480051934719086,
+          0.09486295282840729,
+          0.09972038865089417,
+          0.11478349566459656
+        ],
+        "gamma_g": [
+          0.007667469326406717,
+          0.012640896253287792,
+          0.019393863156437874,
+          0.014606091193854809,
+          0.0226296354085207
+        ],
+        "d_g": [
+          0.009999999776482582,
+          1.188327670097351,
+          0.009999999776482582,
+          0.566874086856842,
+          0.009999999776482582
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg7_rep4",
+      "seed": 3504414,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 4,
+        "rho_unvax": 7.548729864618754,
+        "rho_vax": 2.264619022764104,
+        "mu": -0.11751132997902203,
+        "lambda_max_A": 13.87612251763177,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.06693296879529953,
+          0.14609795808792114,
+          0.08603768050670624,
+          0.250306636095047
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.05580053851008415,
+          0.04367022588849068,
+          0.018591998144984245,
+          0.07156947255134583,
+          0.0602065771818161
+        ],
+        "delta_g": [
+          0.08653245866298676,
+          0.07720895111560822,
+          0.12322631478309631,
+          0.13701499998569489,
+          0.09142278134822845
+        ],
+        "gamma_g": [
+          0.016740161925554276,
+          0.013101068325340748,
+          0.0055775996297597885,
+          0.021470842882990837,
+          0.01806197315454483
+        ],
+        "d_g": [
+          0.009999999776482582,
+          1.0054582357406616,
+          0.6151653528213501,
+          0.8799113631248474,
+          0.34596070647239685
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg10_rep4",
+      "seed": 3505414,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 4,
+        "rho_unvax": 9.109947161667069,
+        "rho_vax": 2.7329842466324337,
+        "mu": -0.13298924760171746,
+        "lambda_max_A": 20.590480795959788,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.022268004715442657,
+          0.03992674872279167,
+          0.05693124234676361,
+          0.09540926665067673
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.03428349271416664,
+          0.042856283485889435,
+          0.0227071363478899,
+          0.0487833097577095,
+          0.022774962708353996
+        ],
+        "delta_g": [
+          0.06209121644496918,
+          0.09786444902420044,
+          0.08300769329071045,
+          0.10149800777435303,
+          0.06416208297014236
+        ],
+        "gamma_g": [
+          0.010285047814249992,
+          0.01285688579082489,
+          0.006812141276896,
+          0.014634993858635426,
+          0.006832489278167486
+        ],
+        "d_g": [
+          0.009999999776482582,
+          1.555728554725647,
+          1.2637808322906494,
+          1.0863819122314453,
+          0.8282161951065063
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg4_rep4",
+      "seed": 3506414,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 4,
+        "rho_unvax": 5.607266109988337,
+        "rho_vax": 1.6821798788683857,
+        "mu": -0.05102135902005684,
+        "lambda_max_A": 7.7838425721434845,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.0453760102391243,
+          0.2548389732837677,
+          0.1496066004037857,
+          0.18540945649147034,
+          0.34984061121940613
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.07765079289674759,
+          0.030059706419706345,
+          0.07708287239074707,
+          0.051268912851810455,
+          0.05158587545156479
+        ],
+        "delta_g": [
+          0.14666828513145447,
+          0.11805377155542374,
+          0.07744655013084412,
+          0.06514469534158707,
+          0.05719301477074623
+        ],
+        "gamma_g": [
+          0.023295238614082336,
+          0.009017912670969963,
+          0.02312486246228218,
+          0.015380674041807652,
+          0.015475763007998466
+        ],
+        "d_g": [
+          1.1998122930526733,
+          0.33698809146881104,
+          0.6032994389533997,
+          0.49602073431015015,
+          0.17856520414352417
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg7_rep4",
+      "seed": 3507414,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 4,
+        "rho_unvax": 8.805755761777409,
+        "rho_vax": 2.6417268525457462,
+        "mu": -0.1571946245085104,
+        "lambda_max_A": 13.370354325980053,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.3661538064479828,
+          0.06741514056921005,
+          0.15700840950012207,
+          0.0318438783288002,
+          0.25873008370399475
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.05831385776400566,
+          0.06444358825683594,
+          0.0915680006146431,
+          0.08602578938007355,
+          0.021848661825060844
+        ],
+        "delta_g": [
+          0.10416769981384277,
+          0.11146041750907898,
+          0.0907529816031456,
+          0.09046546369791031,
+          0.08864708989858627
+        ],
+        "gamma_g": [
+          0.017494158819317818,
+          0.01933307759463787,
+          0.02747040055692196,
+          0.025807738304138184,
+          0.006554598920047283
+        ],
+        "d_g": [
+          0.15577729046344757,
+          1.0018692016601562,
+          0.579154372215271,
+          1.37688148021698,
+          0.3294113576412201
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg10_rep4",
+      "seed": 3508414,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 4,
+        "rho_unvax": 11.047065536985961,
+        "rho_vax": 3.3141197597380985,
+        "mu": -0.17185314508846936,
+        "lambda_max_A": 20.51967573832916,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.2756293714046478,
+          0.49009934067726135,
+          0.12359438091516495,
+          0.17094485461711884
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.044531673192977905,
+          0.020122932270169258,
+          0.03344632312655449,
+          0.054008375853300095,
+          0.052156802266836166
+        ],
+        "delta_g": [
+          0.09161459654569626,
+          0.13912153244018555,
+          0.1323121041059494,
+          0.04422726854681969,
+          0.09289120882749557
+        ],
+        "gamma_g": [
+          0.013359502889215946,
+          0.00603687996044755,
+          0.010033897124230862,
+          0.016202513128519058,
+          0.01564704068005085
+        ],
+        "d_g": [
+          0.009999999776482582,
+          0.2977755069732666,
+          0.009999999776482582,
+          0.6988015174865723,
+          0.5366335511207581
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg4_rep5",
+      "seed": 3500415,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 5,
+        "rho_unvax": 2.6417982363529093,
+        "rho_vax": 0.7925395001170691,
+        "mu": 0.01663185367706917,
+        "lambda_max_A": 5.1986875526997745,
+        "p_threshold_g": [
+          4.981052551256613,
+          6.37890628469347,
+          14.892380604376648,
+          2.855673296781986,
+          340.32883455801937
+        ],
+        "E_paid_g": [
+          0.1274997442960739,
+          0.17201189696788788,
+          0.3165740370750427,
+          0.04611232876777649,
+          0.49009934067726135
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": true,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": true,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.07261763513088226,
+          0.036391012370586395,
+          0.031531497836112976,
+          0.041801657527685165,
+          0.06660071015357971
+        ],
+        "delta_g": [
+          0.10281769931316376,
+          0.053698185831308365,
+          0.11345144361257553,
+          0.11662104725837708,
+          0.14080014824867249
+        ],
+        "gamma_g": [
+          0.02178529091179371,
+          0.010917304083704948,
+          0.009459449909627438,
+          0.012540497817099094,
+          0.019980214536190033
+        ],
+        "d_g": [
+          0.6832468509674072,
+          0.5335222482681274,
+          0.22852547466754913,
+          1.1917638778686523,
+          0.009999999776482582
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg7_rep5",
+      "seed": 3501415,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 5,
+        "rho_unvax": 7.41978595577165,
+        "rho_vax": 2.225935880528755,
+        "mu": -0.09213149839836664,
+        "lambda_max_A": 8.055647105924546,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.017288293689489365,
+          0.03812707960605621,
+          0.00825641117990017,
+          0.11100849509239197,
+          0.1650317758321762
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.06792394816875458,
+          0.06201919913291931,
+          0.09992516785860062,
+          0.0759938508272171,
+          0.06119981035590172
+        ],
+        "delta_g": [
+          0.12571366131305695,
+          0.08016940951347351,
+          0.06852805614471436,
+          0.13459773361682892,
+          0.05215049907565117
+        ],
+        "gamma_g": [
+          0.020377185195684433,
+          0.018605761229991913,
+          0.029977550730109215,
+          0.02279815636575222,
+          0.018359944224357605
+        ],
+        "d_g": [
+          1.6822892427444458,
+          1.286841630935669,
+          2.051809072494507,
+          0.7525006532669067,
+          0.55423504114151
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_renyi_deg10_rep5",
+      "seed": 3502415,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "renyi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "renyi",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 5,
+        "rho_unvax": 9.79041432518389,
+        "rho_vax": 2.937124422352955,
+        "mu": -0.0916487372243601,
+        "lambda_max_A": 11.287565693004215,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.04810569807887077,
+          0.14703772962093353,
+          0.13941384851932526,
+          0.06375478953123093,
+          0.06588713079690933
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.06948108971118927,
+          0.048015329986810684,
+          0.07263479381799698,
+          0.041502051055431366,
+          0.04445164278149605
+        ],
+        "delta_g": [
+          0.12084110081195831,
+          0.1642889678478241,
+          0.11816594749689102,
+          0.020843859761953354,
+          0.09924522787332535
+        ],
+        "gamma_g": [
+          0.02084432728588581,
+          0.01440459955483675,
+          0.021790439262986183,
+          0.012450615875422955,
+          0.01333549339324236
+        ],
+        "d_g": [
+          1.1706037521362305,
+          0.6119593977928162,
+          0.6385806202888489,
+          1.0297819375991821,
+          1.013332486152649
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg4_rep5",
+      "seed": 3503415,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 5,
+        "rho_unvax": 4.896503556562216,
+        "rho_vax": 1.468951123883761,
+        "mu": -0.046765543107821494,
+        "lambda_max_A": 11.591155057420206,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.2175298035144806,
+          0.14267586171627045,
+          0.09360180050134659,
+          0.05172204598784447,
+          0.03273120895028114
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.0855436623096466,
+          0.04419801011681557,
+          0.026621587574481964,
+          0.0419754832983017,
+          0.03636888042092323
+        ],
+        "delta_g": [
+          0.12272942811250687,
+          0.08949445933103561,
+          0.07363034039735794,
+          0.1148018166422844,
+          0.08892057836055756
+        ],
+        "gamma_g": [
+          0.0256631001830101,
+          0.0132594034075737,
+          0.007986476644873619,
+          0.012592645362019539,
+          0.010910664685070515
+        ],
+        "d_g": [
+          0.41613608598709106,
+          0.6270163655281067,
+          0.8377792239189148,
+          1.134361982345581,
+          1.3631395101547241
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg7_rep5",
+      "seed": 3504415,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 5,
+        "rho_unvax": 10.364660518942776,
+        "rho_vax": 3.1093982857672,
+        "mu": -0.16505936298535526,
+        "lambda_max_A": 14.544413221820793,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.49009934067726135,
+          0.34540557861328125,
+          0.49009934067726135,
+          0.35326674580574036,
+          0.030546238645911217
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.0625949278473854,
+          0.055696409195661545,
+          0.04753577336668968,
+          0.1081557497382164,
+          0.0302533321082592
+        ],
+        "delta_g": [
+          0.058340344578027725,
+          0.09424450248479843,
+          0.07269950211048126,
+          0.10819251090288162,
+          0.08219447731971741
+        ],
+        "gamma_g": [
+          0.018778478726744652,
+          0.016708923503756523,
+          0.01426073256880045,
+          0.0324467271566391,
+          0.009076000191271305
+        ],
+        "d_g": [
+          0.009999999776482582,
+          0.18494436144828796,
+          0.009999999776482582,
+          0.17369236052036285,
+          1.3976832628250122
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_barabasi_deg10_rep5",
+      "seed": 3505415,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "barabasi",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "barabasi",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 5,
+        "rho_unvax": 11.241685008065748,
+        "rho_vax": 3.3725056801637034,
+        "mu": -0.25850119025976076,
+        "lambda_max_A": 20.00202052680821,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.24470213055610657,
+          0.3090525269508362,
+          0.22245167195796967,
+          0.18255172669887543,
+          0.04952622950077057
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.05179373919963837,
+          0.08507511019706726,
+          0.04400123283267021,
+          0.04798319935798645,
+          0.06236071512103081
+        ],
+        "delta_g": [
+          0.12314704060554504,
+          0.11348374933004379,
+          0.08236820250749588,
+          0.09857568889856339,
+          0.11392774432897568
+        ],
+        "gamma_g": [
+          0.01553812250494957,
+          0.025522533804178238,
+          0.013200370594859123,
+          0.01439496036618948,
+          0.01870821602642536
+        ],
+        "d_g": [
+          0.35728320479393005,
+          0.24054838716983795,
+          0.4049490690231323,
+          0.5037872195243835,
+          1.156052827835083
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg4_rep5",
+      "seed": 3506415,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 4.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 4.0,
+        "grid_rep": 5,
+        "rho_unvax": 3.5099268726739976,
+        "rho_vax": 1.0529781047501099,
+        "mu": -0.00509215931571072,
+        "lambda_max_A": 8.05491370583834,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.43493375182151794,
+          0.1875549852848053,
+          0.03704985976219177,
+          0.05788412690162659,
+          0.06208076700568199
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.04654088616371155,
+          0.023495769128203392,
+          0.06380626559257507,
+          0.016093509271740913,
+          0.06347643584012985
+        ],
+        "delta_g": [
+          0.09103409945964813,
+          0.08815684914588928,
+          0.12481237202882767,
+          0.06478504091501236,
+          0.10427436977624893
+        ],
+        "gamma_g": [
+          0.01396226603537798,
+          0.007048731204122305,
+          0.01914188079535961,
+          0.004828053060919046,
+          0.019042931497097015
+        ],
+        "d_g": [
+          0.06970717012882233,
+          0.4902680218219757,
+          1.3011717796325684,
+          1.0780824422836304,
+          1.0430859327316284
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg7_rep5",
+      "seed": 3507415,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 7.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 7.0,
+        "grid_rep": 5,
+        "rho_unvax": 11.212872131863593,
+        "rho_vax": 3.363861831924872,
+        "mu": -0.1570589910277202,
+        "lambda_max_A": 13.62223013577429,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.15909641981124878,
+          0.49009934067726135,
+          0.1470559537410736,
+          0.25932279229164124,
+          0.174424946308136
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.07448454201221466,
+          0.05179405212402344,
+          0.04537336900830269,
+          0.03691978007555008,
+          0.06469990313053131
+        ],
+        "delta_g": [
+          0.05181383714079857,
+          0.08681093901395798,
+          0.10756845027208328,
+          0.07100566476583481,
+          0.092598095536232
+        ],
+        "gamma_g": [
+          0.022345364093780518,
+          0.015538216568529606,
+          0.013612011447548866,
+          0.011075934395194054,
+          0.019409971311688423
+        ],
+        "d_g": [
+          0.5725488662719727,
+          0.009999999776482582,
+          0.6118974685668945,
+          0.3282672166824341,
+          0.5265567898750305
+        ]
+      }
+    },
+    {
+      "problem_id": "XD_expo_deg10_rep5",
+      "seed": 3508415,
+      "N": 1000,
+      "K": 5,
+      "avg_deg": 10.0,
+      "network_type": "expo",
+      "beta_mean": 0.05,
+      "beta_std": 0.02,
+      "delta_mean": 0.1,
+      "delta_std": 0.03,
+      "gamma_beta_ratio": 0.3,
+      "d_mean": 0.4,
+      "d_std": 0.5,
+      "e": 0.5,
+      "p_paid": 2.0,
+      "C_illness": 10.0,
+      "C_free_vax": 1.0,
+      "dt": 0.01,
+      "decision_interval": 100,
+      "max_steps": 50,
+      "init_S": 0.8,
+      "init_I": 0.15,
+      "init_V": 0.05,
+      "metadata": {
+        "grid_network_type": "expo",
+        "grid_avg_deg": 10.0,
+        "grid_rep": 5,
+        "rho_unvax": 9.68272637110321,
+        "rho_vax": 2.9048180162164887,
+        "mu": -0.15638817190583798,
+        "lambda_max_A": 19.04273748835611,
+        "p_threshold_g": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "E_paid_g": [
+          0.046174775809049606,
+          0.0812487080693245,
+          0.49009934067726135,
+          0.044880811125040054,
+          0.49009934067726135
+        ],
+        "E_free_g": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "threshold_exists": false,
+        "eta": 0.5,
+        "p_paid_value": 2.0,
+        "eradication_guaranteed": false,
+        "dfe_locally_stable": false,
+        "infection_limited_g_paid": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "infection_limited_g_free": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "beta_g": [
+          0.05483170971274376,
+          0.040815569460392,
+          0.03477822616696358,
+          0.05372001230716705,
+          0.02028714306652546
+        ],
+        "delta_g": [
+          0.09383594989776611,
+          0.06773211061954498,
+          0.10531764477491379,
+          0.07453174889087677,
+          0.10448772460222244
+        ],
+        "gamma_g": [
+          0.016449512913823128,
+          0.01224467158317566,
+          0.010433468036353588,
+          0.016116004437208176,
+          0.00608614319935441
+        ],
+        "d_g": [
+          1.191087245941162,
+          0.9085465669631958,
+          0.009999999776482582,
+          1.205298900604248,
+          0.009999999776482582
+        ]
+      }
+    }
+  ]
+}

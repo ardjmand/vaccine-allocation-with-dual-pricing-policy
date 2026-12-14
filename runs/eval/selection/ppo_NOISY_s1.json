@@ -1,0 +1,10 @@
+{
+  "arm": "NOISY",
+  "selected_step": 90112,
+  "selected_cost": 9951.484215652943,
+  "selected_path": "weights/ppo_NOISY_s1/checkpoint_90112.pt",
+  "final_step": 100352,
+  "final_cost": 10064.18856318593,
+  "final_path": null,
+  "n_checkpoints": 10
+}

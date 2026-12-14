@@ -1,0 +1,10 @@
+{
+  "arm": "BCT",
+  "selected_step": 40960,
+  "selected_cost": 11610.92210873266,
+  "selected_path": "weights/ppo_BCT_s3/checkpoint_40960.pt",
+  "final_step": 100352,
+  "final_cost": 14184.118422987063,
+  "final_path": null,
+  "n_checkpoints": 10
+}

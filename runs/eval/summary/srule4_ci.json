@@ -1,0 +1,66 @@
+{
+ "test": "S-rule4 (secondary family S-rule, Holm m = 4; its p-values are in eval/guidance/S-rule.json)",
+ "what": "the H = 10 heuristic (the teacher) against the trained guided agents (G10, 10 seeds) on the first test set, on T+: the instances where the H = 10 heuristic beat all-free on the gate episodes",
+ "x": "(G10 - network_heuristic) / all_free per instance; wins: G10 cheaper; mean_x > 0: the teacher cheaper",
+ "interval": "two-level bootstrap: the G10 seeds, then the T+ instances within each set; 10,000 draws from default_rng(0); 2.5 and 97.5 percentiles of the mean of x",
+ "guard": "relative numbers only; no mean of all-free or of the H = 10 heuristic on T+",
+ "seeds": [
+  "G_s1",
+  "G_s2",
+  "G_s3",
+  "G_s4",
+  "G_s5",
+  "GN_s1",
+  "GN_s2",
+  "GN_s3",
+  "GN_s4",
+  "GN_s5"
+ ],
+ "views": {
+  "net": {
+   "n_t_plus": 390,
+   "wins": 59,
+   "losses": 329,
+   "ties": 2,
+   "mean_x": 0.13553087841191025,
+   "median_x": 0.06945137907180307,
+   "ci_mean_x": [
+    0.10117185534657583,
+    0.1752738464538028
+   ],
+   "per_set_n_t_plus": {
+    "set_A_prime": 142,
+    "set_B_stable": 28,
+    "set_B_borderline": 11,
+    "set_B_unstable": 11,
+    "set_C_threshold_grid": 115,
+    "set_D_topology_grid": 47,
+    "set_E_scale_N1000": 11,
+    "set_F_lowprev": 25
+   }
+  },
+  "prov": {
+   "n_t_plus": 274,
+   "wins": 52,
+   "losses": 220,
+   "ties": 2,
+   "mean_x": 0.08170068351810587,
+   "median_x": 0.03746788894155609,
+   "ci_mean_x": [
+    0.054880234045329816,
+    0.11240465306773134
+   ],
+   "per_set_n_t_plus": {
+    "set_A_prime": 94,
+    "set_B_stable": 26,
+    "set_B_borderline": 5,
+    "set_B_unstable": 7,
+    "set_C_threshold_grid": 82,
+    "set_D_topology_grid": 34,
+    "set_E_scale_N1000": 6,
+    "set_F_lowprev": 20
+   }
+  }
+ },
+ "created": "2026-12-10T17:04:45"
+}

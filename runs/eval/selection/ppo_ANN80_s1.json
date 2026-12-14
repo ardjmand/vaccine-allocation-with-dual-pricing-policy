@@ -1,0 +1,10 @@
+{
+  "arm": "ANN80",
+  "selected_step": 61440,
+  "selected_cost": 10568.454840898514,
+  "selected_path": "weights/ppo_ANN80_s1/checkpoint_61440.pt",
+  "final_step": 100352,
+  "final_cost": 11868.843931738536,
+  "final_path": null,
+  "n_checkpoints": 10
+}

@@ -1,0 +1,38 @@
+# Build marker (not part of the repository)
+.public_repo_build
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Written by the figure and table scripts
+exhibits/
+
+# Written in the run root by evaluation, training and the launcher (the stored files stay tracked)
+runs/eval/sets/
+runs/eval/val/
+runs/eval/exact/
+runs/eval/meanfield/
+runs/eval/repeat_doses/
+runs/eval/timing/
+runs/eval/checkpoint_selection.json
+runs/eval/case/*/cal/
+runs/eval/case/*/select/
+runs/eval/case/*/test/
+runs/eval/case/*/sweep/
+runs/eval/case/*/report/fixed/
+runs/eval/summary/horizon_identity/
+runs/train/checkpoints/
+runs/train/logs/*
+!runs/train/logs/ppo_G_s*/
+!runs/train/logs/ppo_GN_s*/
+runs/train/logs/*/tensorboard_*/
+runs/trust/pool/part_*.csv
+runs/trust/pool/inprogress_*.csv
+runs/jobs/
+runs/manual/
+runs/status.md
+runs/launcher*

@@ -1,0 +1,511 @@
+{
+  "base_hash": "a84f52",
+  "written": "2026-12-06T13:33:27",
+  "grid": [
+    0.004,
+    0.0045,
+    0.005,
+    0.0055,
+    0.006,
+    0.0065,
+    0.007,
+    0.0075,
+    0.008,
+    0.0085,
+    0.009,
+    0.0095,
+    0.01,
+    0.0105,
+    0.011,
+    0.0115,
+    0.012,
+    0.0125,
+    0.013,
+    0.0135,
+    0.014,
+    0.0145,
+    0.015,
+    0.0155,
+    0.016,
+    0.0165,
+    0.017,
+    0.0175,
+    0.018,
+    0.0185,
+    0.019,
+    0.0195,
+    0.02
+  ],
+  "loss": {
+    "main": [
+      0.018817971360233693,
+      0.01580667964126097,
+      0.013417358686002905,
+      0.011297465762067346,
+      0.00940606497179552,
+      0.007546282628145787,
+      0.006047117090167563,
+      0.0044420221997318165,
+      0.003346094469083725,
+      0.0024542332993081734,
+      0.0019025765669542156,
+      0.0014248077347089909,
+      0.0012035678146092264,
+      0.0011553845849041483,
+      0.0012442681435578355,
+      0.0014834572467290576,
+      0.0019967814420074497,
+      0.002610102137922153,
+      0.003386413044492295,
+      0.00440203261262021,
+      0.005540716498498181,
+      0.006742123503219291,
+      0.008027777948200266,
+      0.009291501603462763,
+      0.010836318010023032,
+      0.012273453402059261,
+      0.01394285002059644,
+      0.015697801884197272,
+      0.017457355924242267,
+      0.01930835986840584,
+      0.021388426937711858,
+      0.023417379236030905,
+      0.025367374190951326
+    ],
+    "read_tiered": [
+      0.013944868625430592,
+      0.012170537363582163,
+      0.01076159088402898,
+      0.009377726705202337,
+      0.008153523198332995,
+      0.006935807361103665,
+      0.005946953471117801,
+      0.004866268825108521,
+      0.0040753875901216865,
+      0.003398606005793685,
+      0.0028420858779242887,
+      0.002342101413896281,
+      0.001979316345271131,
+      0.0017436684150008847,
+      0.001530413010534296,
+      0.0014331549602913214,
+      0.0014663460288341262,
+      0.0015708787493067696,
+      0.0017407537526601083,
+      0.002053156657423886,
+      0.002403490269273916,
+      0.002821594768096184,
+      0.0032966117757771388,
+      0.0037935502618382613,
+      0.00440503330590858,
+      0.0049977979485622305,
+      0.005717199518774323,
+      0.006489019345033743,
+      0.007283895897643234,
+      0.00813516502570763,
+      0.009094341081920254,
+      0.01006570119576986,
+      0.011045865016812727
+    ],
+    "read_free": [
+      0.008801228550860775,
+      0.00726531961433692,
+      0.006156979551973716,
+      0.005368882830886074,
+      0.0048709059365811365,
+      0.004506101816199759,
+      0.004434675480082191,
+      0.00442488152076117,
+      0.004814959884648418,
+      0.005458242103650876,
+      0.006312680146491431,
+      0.007231365293013806,
+      0.008492400392345124,
+      0.010112642181665922,
+      0.01163173262549577,
+      0.013340618064777288,
+      0.015286070937757607,
+      0.01736338422251498,
+      0.01951103962894781,
+      0.021875111038721747,
+      0.024318622774469396,
+      0.027085564131177364,
+      0.029864439356782124,
+      0.0324825323546015,
+      0.035401969334167296,
+      0.038299220328659345,
+      0.041328370026293346,
+      0.04427824037523449,
+      0.04773597876823657,
+      0.050968195453886915,
+      0.054432242154032306,
+      0.05772829943503984,
+      0.06165079607867785
+    ],
+    "day50_info": [
+      0.024738657051055372,
+      0.0199685543878146,
+      0.01605501683715343,
+      0.012362417780339039,
+      0.009502840713529482,
+      0.006906712127543665,
+      0.0051018571523421445,
+      0.0034267240504467613,
+      0.002493722270062926,
+      0.0018553899866251234,
+      0.0017199183709052427,
+      0.0018059857500455695,
+      0.0022881463478104697,
+      0.0031039534426988142,
+      0.003988766715844115,
+      0.005316751666713252,
+      0.006801070636162608,
+      0.008426562582012295,
+      0.010444475502892365,
+      0.01268074285758042,
+      0.014804305534622832,
+      0.017102636297114362,
+      0.019581960141568037,
+      0.022050655067755283,
+      0.025064528606572614,
+      0.027646018664237788,
+      0.030559138753353247,
+      0.03394410595366165,
+      0.03675093447156971,
+      0.03983673173577913,
+      0.04305346740472475,
+      0.04648770439562041,
+      0.049595843754294044
+    ]
+  },
+  "selected": {
+    "main": {
+      "eta": 0.0105,
+      "loss": 0.0011553845849041483,
+      "weighted_rmse_pp": 3.3990948573173836,
+      "index": 13,
+      "on_edge": false
+    },
+    "read_tiered": {
+      "eta": 0.0115,
+      "loss": 0.0014331549602913214,
+      "weighted_rmse_pp": 3.7857033168109218,
+      "index": 15,
+      "on_edge": false
+    },
+    "read_free": {
+      "eta": 0.0075,
+      "loss": 0.00442488152076117,
+      "weighted_rmse_pp": 6.651978292779652,
+      "index": 7,
+      "on_edge": false
+    },
+    "day50_info": {
+      "eta": 0.009,
+      "loss": 0.0017199183709052427,
+      "weighted_rmse_pp": 4.147189856885313,
+      "index": 10,
+      "on_edge": false
+    }
+  },
+  "graph": {
+    "graph_seed": 42,
+    "edges": 5723,
+    "mean_degree": 11.446,
+    "rho_unvax": 1.3393757194891542,
+    "rho_vax": 0.7180874477815871,
+    "mu": 0.06885754443236969,
+    "lambda_max_A": 13.097142117895029,
+    "threshold_exists": false,
+    "p_threshold_g": null,
+    "no_price_threshold": true,
+    "eta_below_mu": true,
+    "rho_draws": {
+      "seeds": [
+        1000,
+        1199
+      ],
+      "min": 1.2818837969287165,
+      "median": 1.3386672492816518,
+      "max": 1.4068067970093883,
+      "percentile_of_fixed": 51.5
+    }
+  },
+  "coverage_checks": [
+    {
+      "measure": "input: coverage end of September (day 0)",
+      "policy": "age_tiered",
+      "group": "0-4",
+      "observed": 0.198,
+      "simulated": 0.1964285714285713,
+      "error_pp": -0.15714285714286957
+    },
+    {
+      "measure": "input: coverage end of September (day 0)",
+      "policy": "age_tiered",
+      "group": "5-17",
+      "observed": 0.14895572,
+      "simulated": 0.148148148148148,
+      "error_pp": -0.08075718518520125
+    },
+    {
+      "measure": "input: coverage end of September (day 0)",
+      "policy": "age_tiered",
+      "group": "18-49",
+      "observed": 0.064,
+      "simulated": 0.0642857142857142,
+      "error_pp": 0.028571428571419477
+    },
+    {
+      "measure": "input: coverage end of September (day 0)",
+      "policy": "age_tiered",
+      "group": "50-64",
+      "observed": 0.094,
+      "simulated": 0.09523809523809523,
+      "error_pp": 0.12380952380952326
+    },
+    {
+      "measure": "input: coverage end of September (day 0)",
+      "policy": "age_tiered",
+      "group": "65+",
+      "observed": 0.166,
+      "simulated": 0.16763005780346837,
+      "error_pp": 0.16300578034683655
+    },
+    {
+      "measure": "calibration: coverage end of October",
+      "policy": "age_tiered",
+      "group": "0-4",
+      "observed": 0.39299999999999996,
+      "simulated": 0.4242857142857143,
+      "error_pp": 3.128571428571436
+    },
+    {
+      "measure": "calibration: coverage end of October",
+      "policy": "age_tiered",
+      "group": "5-17",
+      "observed": 0.34891143999999996,
+      "simulated": 0.38358024691358034,
+      "error_pp": 3.4668806913580372
+    },
+    {
+      "measure": "calibration: coverage end of October",
+      "policy": "age_tiered",
+      "group": "65+",
+      "observed": 0.43799999999999994,
+      "simulated": 0.40381502890173415,
+      "error_pp": -3.4184971098265793
+    },
+    {
+      "measure": "calibration: weighted RMSE, October, free groups (pp)",
+      "policy": "age_tiered",
+      "group": "free groups",
+      "simulated": 3.3990948573173836
+    },
+    {
+      "measure": "validation 1: November increment",
+      "policy": "age_tiered",
+      "group": "0-4",
+      "observed": 0.12400000000000005,
+      "simulated": 0.1503571428571428,
+      "error_pp": 2.6357142857142746,
+      "passes": true
+    },
+    {
+      "measure": "validation 1: November increment",
+      "policy": "age_tiered",
+      "group": "5-17",
+      "observed": 0.10258376400000002,
+      "simulated": 0.16456790123456772,
+      "error_pp": 6.1984137234567696,
+      "passes": false
+    },
+    {
+      "measure": "validation 1: November increment",
+      "policy": "age_tiered",
+      "group": "65+",
+      "observed": 0.126,
+      "simulated": 0.16150289017341046,
+      "error_pp": 3.550289017341046,
+      "passes": true
+    },
+    {
+      "measure": "November level",
+      "policy": "age_tiered",
+      "group": "0-4",
+      "observed": 0.517,
+      "simulated": 0.5746428571428571,
+      "error_pp": 5.764285714285711
+    },
+    {
+      "measure": "November rate among the unvaccinated (per day)",
+      "policy": "age_tiered",
+      "group": "0-4",
+      "observed": 0.007617071246897517,
+      "simulated": 0.010089411790375776,
+      "error_pp": null
+    },
+    {
+      "measure": "November level",
+      "policy": "age_tiered",
+      "group": "5-17",
+      "observed": 0.451495204,
+      "simulated": 0.548148148148148,
+      "error_pp": 9.665294414814806
+    },
+    {
+      "measure": "November rate among the unvaccinated (per day)",
+      "policy": "age_tiered",
+      "group": "5-17",
+      "observed": 0.0057149882099613485,
+      "simulated": 0.010352459470173237,
+      "error_pp": null
+    },
+    {
+      "measure": "November level",
+      "policy": "age_tiered",
+      "group": "18-49",
+      "observed": 0.254,
+      "simulated": 0.23014285714285707,
+      "error_pp": -2.3857142857142937
+    },
+    {
+      "measure": "November rate among the unvaccinated (per day)",
+      "policy": "age_tiered",
+      "group": "18-49",
+      "observed": 0.003152624668484601,
+      "simulated": 0.0031381838199426425,
+      "error_pp": null
+    },
+    {
+      "measure": "November level",
+      "policy": "age_tiered",
+      "group": "50-64",
+      "observed": 0.39,
+      "simulated": 0.31259259259259264,
+      "error_pp": -7.740740740740737
+    },
+    {
+      "measure": "November rate among the unvaccinated (per day)",
+      "policy": "age_tiered",
+      "group": "50-64",
+      "observed": 0.005247466839074246,
+      "simulated": 0.004518327611660921,
+      "error_pp": null
+    },
+    {
+      "measure": "November level",
+      "policy": "age_tiered",
+      "group": "65+",
+      "observed": 0.564,
+      "simulated": 0.5653179190751446,
+      "error_pp": 0.1317919075144669
+    },
+    {
+      "measure": "November rate among the unvaccinated (per day)",
+      "policy": "age_tiered",
+      "group": "65+",
+      "observed": 0.008461986884821889,
+      "simulated": 0.010531201922233965,
+      "error_pp": null
+    },
+    {
+      "measure": "validation 2: adult coverage end of October",
+      "policy": "age_tiered",
+      "group": "18-49",
+      "observed": 0.18,
+      "simulated": 0.15414285714285728,
+      "error_pp": -2.5857142857142716
+    },
+    {
+      "measure": "validation 2: adult coverage end of November",
+      "policy": "age_tiered",
+      "group": "18-49",
+      "observed": 0.254,
+      "simulated": 0.23014285714285707,
+      "error_pp": -2.3857142857142937
+    },
+    {
+      "measure": "validation 2: adult coverage end of October",
+      "policy": "age_tiered",
+      "group": "50-64",
+      "observed": 0.28600000000000003,
+      "simulated": 0.21280423280423272,
+      "error_pp": -7.319576719576731
+    },
+    {
+      "measure": "validation 2: adult coverage end of November",
+      "policy": "age_tiered",
+      "group": "50-64",
+      "observed": 0.39,
+      "simulated": 0.31259259259259264,
+      "error_pp": -7.740740740740737
+    },
+    {
+      "measure": "validation 2: adult coverage end of October",
+      "policy": "all_free",
+      "group": "18-49",
+      "observed": 0.18,
+      "simulated": 0.32695238095238105,
+      "error_pp": 14.695238095238105
+    },
+    {
+      "measure": "validation 2: adult coverage end of November",
+      "policy": "all_free",
+      "group": "18-49",
+      "observed": 0.254,
+      "simulated": 0.5103333333333334,
+      "error_pp": 25.63333333333334
+    },
+    {
+      "measure": "validation 2: adult coverage end of October",
+      "policy": "all_free",
+      "group": "50-64",
+      "observed": 0.28600000000000003,
+      "simulated": 0.34126984126984133,
+      "error_pp": 5.52698412698413
+    },
+    {
+      "measure": "validation 2: adult coverage end of November",
+      "policy": "all_free",
+      "group": "50-64",
+      "observed": 0.39,
+      "simulated": 0.5180952380952382,
+      "error_pp": 12.809523809523816
+    },
+    {
+      "measure": "group-split diagnostic: October rate among the unvaccinated (per day)",
+      "policy": "age_tiered",
+      "group": "18-49",
+      "observed": 0.004268101168364295,
+      "simulated": 0.0032567643902426373,
+      "error_pp": null,
+      "ratio": 0.7630476087076349
+    },
+    {
+      "measure": "group-split diagnostic: October rate among the unvaccinated (per day)",
+      "policy": "age_tiered",
+      "group": "50-64",
+      "observed": 0.007682462700109518,
+      "simulated": 0.004490156507724662,
+      "error_pp": null,
+      "ratio": 0.5844683772640578
+    }
+  ],
+  "d_implied_by_october": {
+    "0-4": 0.06918126577091568,
+    "5-17": 0.08669021581966202,
+    "18-49": 0.4000916533675557,
+    "50-64": 0.13886004325727716,
+    "65+": -0.08570820364341837
+  },
+  "d_set_by_hand": {
+    "0-4": 0.3076923076923077,
+    "5-17": 0.4444444444444444,
+    "18-49": 0.5263157894736842,
+    "50-64": 0.36363636363636365,
+    "65+": 0.2777777777777778
+  },
+  "status": "ok",
+  "calib_hash": "163f9d"
+}

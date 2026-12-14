@@ -1,0 +1,7 @@
+view,subset,n_instances,rule,comparator,mean_a,mean_b,mean_diff,ci_low,ci_high,wins,losses,ties,n_seeds_b,adjustment
+net,all,100,threshold_rule_paid,TGI30,12776.913054596243,8875.716562214513,3901.196492381733,2619.0262713175894,5317.474969290556,27,68,5,10,none (outside the nine comparisons of each view; no p printed)
+net,all,100,threshold_rule_free,TGI30,9979.925505727351,8875.716562214513,1104.2089435128391,568.3187066828252,1766.7931385486002,36,54,10,10,none (outside the nine comparisons of each view; no p printed)
+net,threshold_exists,50,threshold_rule (either fallback),TGI30,5991.986385285021,4612.500419807828,1379.4859654771924,403.7142094176831,2665.939468346965,20,28,2,10,none (outside the nine comparisons of each view; no p printed)
+provision,all,100,threshold_rule_paid,TGI30,13599.55065957684,9332.57085418224,4266.979805394602,2953.819947295322,5697.174202628566,21,74,5,10,none (outside the nine comparisons of each view; no p printed)
+provision,all,100,threshold_rule_free,TGI30,10273.385632579659,9332.57085418224,940.8147783974186,382.7037295320579,1650.3416112962616,43,47,10,10,none (outside the nine comparisons of each view; no p printed)
+provision,threshold_exists,50,threshold_rule (either fallback),TGI30,6578.906638989636,4939.366857731574,1639.5397812580618,594.6447182908931,2990.8376156603654,19,29,2,10,none (outside the nine comparisons of each view; no p printed)

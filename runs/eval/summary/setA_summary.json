@@ -1,0 +1,62 @@
+{
+  "set": "set_A_main",
+  "block": "test",
+  "seen_before_plan": true,
+  "n_instances": 100,
+  "episodes": "0-9",
+  "row_checks": {
+    "rows": 82000,
+    "max_event_rounding": 0.002085450289087021,
+    "min_breakthroughs": 1,
+    "max_outlay_rel_dev": 8.844998191705788e-07
+  },
+  "deployable_const_equals_all_free_on_every_instance": true,
+  "threshold_share": {
+    "rule_based": 0.5,
+    "n_exists": 50,
+    "metadata": 0.5,
+    "agree": 100
+  },
+  "rank_sets": {
+    "panel": [
+      "all_free",
+      "all_paid",
+      "random",
+      "half_free",
+      "high_risk_free",
+      "price_sensitive_free",
+      "largest_groups_free",
+      "most_infected_free",
+      "composite_score",
+      "network_heuristic",
+      "network_heuristic_H1_sub10",
+      "network_heuristic_H2",
+      "network_heuristic_H5",
+      "threshold_rule_paid",
+      "threshold_rule_free",
+      "deployable_const",
+      "G",
+      "P"
+    ],
+    "table6": [
+      "all_free",
+      "all_paid",
+      "composite_score",
+      "network_heuristic",
+      "network_heuristic_H30",
+      "network_heuristic_H1_sub10",
+      "threshold_rule_paid",
+      "threshold_rule_free",
+      "G",
+      "P",
+      "T21a"
+    ],
+    "method": "min (ties share the better rank)"
+  },
+  "notes": [
+    "Set A test rows are data seen before the analysis plan.",
+    "p_panel17 (G and P against all-free): the panel's Wilcoxon on raw differences times 17, in every view; in the net and provision views it equals the stats and panel-ext results. p_wilcoxon applies the tie rule first.",
+    "Arms with episodes 0-4 are compared with all-free on episodes 0-4.",
+    "P100 has one seed label here (P100_s5); amendment (i) pairs it with P_s1-P_s4."
+  ]
+}

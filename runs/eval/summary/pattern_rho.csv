@@ -1,0 +1,37 @@
+agent,arm,view,set,n,rho
+guided,G10,net,set_A_prime,300,0.694877376136223
+guided,G10,net,set_B_stable,30,0.8162402669632925
+guided,G10,net,set_B_borderline,30,0.8126807563959956
+guided,G10,net,set_B_unstable,30,0.43924487738131257
+guided,G10,net,set_C_threshold_grid,180,0.846295667561756
+guided,G10,net,set_D_topology_grid,54,0.790356394129979
+guided,G10,net,set_E_scale_N1000,20,0.7488721804511278
+guided,G10,net,set_F_lowprev,60,0.7399277577104751
+guided,G10,net,all (weighted by instances per set),704,0.7455877334927142
+control,PRIOR150,net,set_A_prime,300,0.565037442498283
+control,PRIOR150,net,set_B_stable,30,0.7495311296799174
+control,PRIOR150,net,set_B_borderline,30,0.5431583843730454
+control,PRIOR150,net,set_B_unstable,30,0.3284484502497845
+control,PRIOR150,net,set_C_threshold_grid,180,0.7693323792536357
+control,PRIOR150,net,set_D_topology_grid,54,0.632628168477225
+control,PRIOR150,net,set_E_scale_N1000,20,0.5873500636775982
+control,PRIOR150,net,set_F_lowprev,60,0.6519810355869452
+control,PRIOR150,net,all (weighted by instances per set),704,0.6273479892766486
+guided,G10,prov,set_A_prime,300,0.5738877583711103
+guided,G10,prov,set_B_stable,30,0.7993325917686318
+guided,G10,prov,set_B_borderline,30,0.7343715239154617
+guided,G10,prov,set_B_unstable,30,0.4801362163498031
+guided,G10,prov,set_C_threshold_grid,180,0.8183503606078377
+guided,G10,prov,set_D_topology_grid,54,0.8412044978082714
+guided,G10,prov,set_E_scale_N1000,20,0.5924812030075188
+guided,G10,prov,set_F_lowprev,60,0.6455126424006669
+guided,G10,prov,all (weighted by instances per set),704,0.6759801532210197
+control,PRIOR150,prov,set_A_prime,300,0.39381759413123407
+control,PRIOR150,prov,set_B_stable,30,0.6836456459923205
+control,PRIOR150,prov,set_B_borderline,30,0.43502857580823084
+control,PRIOR150,prov,set_B_unstable,30,0.22724584653136348
+control,PRIOR150,prov,set_C_threshold_grid,180,0.6560482858568806
+control,PRIOR150,prov,set_D_topology_grid,54,0.7484276729559748
+control,PRIOR150,prov,set_E_scale_N1000,20,0.4623499219205709
+control,PRIOR150,prov,set_F_lowprev,60,0.5931193063061715
+control,PRIOR150,prov,all (weighted by instances per set),704,0.5140068507101855

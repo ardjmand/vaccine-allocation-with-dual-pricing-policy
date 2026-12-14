@@ -1,0 +1,129 @@
+{
+ "what": "seed-level exact Mann-Whitney tests, guided agents G_s1-5 against pure PPO P_s1-5; two-sided, no correction; reported beside the descriptive numbers, never as confirmatory",
+ "specification": "the analysis plan, Section 12.8",
+ "data_label": "data seen before the analysis plan",
+ "data_label_reason": "the analysis plan, Section 1(a): the Set A share free and the V curves were seen before these tests were fixed",
+ "test": "exact two-sided Mann-Whitney over all C(10,5) = 252 splits of the 10 seed values; mid-ranks for ties; p = min(1, 2 x the smaller tail) (guidance_tests.exact_mw, the test of S-speed L1)",
+ "selected_checkpoint_step": {
+  "G_s1": 120832,
+  "G_s2": 151552,
+  "G_s3": 120832,
+  "G_s4": 141312,
+  "G_s5": 141312,
+  "P_s1": 61440,
+  "P_s2": 40960,
+  "P_s3": 40960,
+  "P_s4": 10240,
+  "P_s5": 151552
+ },
+ "tests": {
+  "share_free": {
+   "values": {
+    "G_s1": 0.3817721723991335,
+    "G_s2": 0.5247842770998721,
+    "G_s3": 0.6704802691954727,
+    "G_s4": 0.4459269151390069,
+    "G_s5": 0.47758721930872494,
+    "P_s1": 0.8380646874936151,
+    "P_s2": 0.9089469808541973,
+    "P_s3": 0.8493407199950938,
+    "P_s4": 1.0,
+    "P_s5": 0.6770472424897077
+   },
+   "ranks": {
+    "G_s1": 1.0,
+    "G_s2": 4.0,
+    "G_s3": 5.0,
+    "G_s4": 2.0,
+    "G_s5": 3.0,
+    "P_s1": 7.0,
+    "P_s2": 9.0,
+    "P_s3": 8.0,
+    "P_s4": 10.0,
+    "P_s5": 6.0
+   },
+   "median_G": 0.47758721930872494,
+   "median_P": 0.8493407199950938,
+   "rank_sum_G": 15.0,
+   "rank_sum_P": 40.0,
+   "U_G": 0.0,
+   "U_P": 25.0,
+   "n_splits": 252,
+   "tied_values": false,
+   "lower_ranks": "G",
+   "p": 0.007936507936507936,
+   "checks": {
+    "p_pair_by_pair_enumeration": 0.007936507936507936,
+    "p_scipy_exact": 0.007936507936507936
+   },
+   "definition": "per seed: free designations over all designations (group-epochs), Set A test episodes 0-9, 100 instances, checkpoint chosen on V",
+   "source": "part files eval/sets/set_A_main/test/<seed>/*.csv (figures.figure_utils.load_parts)",
+   "episode_mean_check": {
+    "definition": "mean over instances of the mean over episodes of the per-episode share",
+    "source": "eval/summary/behavior_seeds.csv (equal to the part files within 1e-12)",
+    "values": {
+     "G_s1": 0.3790826907158963,
+     "G_s2": 0.5223947449880779,
+     "G_s3": 0.6678636497702095,
+     "G_s4": 0.44256082105666844,
+     "G_s5": 0.47495724545891543,
+     "P_s1": 0.8370582901209904,
+     "P_s2": 0.9070619548500569,
+     "P_s3": 0.8491505313342969,
+     "P_s4": 1.0,
+     "P_s5": 0.6771225641217673
+    },
+    "same_ranks": true,
+    "p": 0.007936507936507936
+   }
+  },
+  "steps_to_all_free_on_V": {
+   "values": {
+    "G_s1": 100352,
+    "G_s2": 100352,
+    "G_s3": 71680,
+    "G_s4": 30720,
+    "G_s5": 71680,
+    "P_s1": 40960,
+    "P_s2": 40960,
+    "P_s3": 40960,
+    "P_s4": "never",
+    "P_s5": 40960
+   },
+   "ranks": {
+    "G_s1": 8.5,
+    "G_s2": 8.5,
+    "G_s3": 6.5,
+    "G_s4": 1.0,
+    "G_s5": 6.5,
+    "P_s1": 3.5,
+    "P_s2": 3.5,
+    "P_s3": 3.5,
+    "P_s4": 10.0,
+    "P_s5": 3.5
+   },
+   "median_G": 71680,
+   "median_P": 40960,
+   "rank_sum_G": 31.0,
+   "rank_sum_P": 24.0,
+   "U_G": 16.0,
+   "U_P": 9.0,
+   "n_splits": 252,
+   "tied_values": true,
+   "lower_ranks": "P",
+   "p": 0.47619047619047616,
+   "checks": {
+    "p_pair_by_pair_enumeration": 0.47619047619047616,
+    "p_scipy_exact": "not used: tied values (scipy's exact method assumes no ties); checked by the pair-by-pair enumeration"
+   },
+   "definition": "per seed: training steps of the first V checkpoint whose mean V net cost (30 instances x 2 episodes) is strictly below all-free's exact V mean (10175.459); never: ranks last, tied",
+   "source": "eval/summary/curve_steps.json (per_run, all_free_net), recomputed from curves_per_run.csv",
+   "never": [
+    "P_s4"
+   ]
+  }
+ },
+ "script": "curves_r1.py",
+ "script_sha256": "7aac8300566ffe73b86ac1bd7f6128b0abea11947687dfe0ddf52639130ac7f1",
+ "created": "2026-12-10T17:57:24"
+}

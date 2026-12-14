@@ -1,0 +1,10 @@
+{
+  "arm": "PRIOR150",
+  "selected_step": 141312,
+  "selected_cost": 9786.963822002212,
+  "selected_path": "weights/ppo_PRIOR150_s3/checkpoint_141312.pt",
+  "final_step": 151552,
+  "final_cost": 9852.199661299586,
+  "final_path": null,
+  "n_checkpoints": 15
+}

@@ -1,0 +1,247 @@
+{
+ "analysis": "clustered threshold test on Set C; not a family of the plan; Holm m = 2 over CT1 and CT2",
+ "specification": "the analysis plan, Section 12, fixed 2026-12-10 16:33",
+ "data_labels": [
+  "Sets B-D: specified after Sets B-D were opened (2026-12-07); the hypotheses were named before (2026-12-02). Never 'fixed before'."
+ ],
+ "script": "threshold_analysis.py",
+ "script_sha256": "bac2b47d9f675c20b67fa90b7b0540edd7c4460a375b6d2dde1dbda2cc36304f",
+ "common_module_sha256": "36d2d62d778085b62121b253e3d1b757a26429fb6e26d3bda38da7df150a2c66",
+ "created": "2026-12-10T17:09:06",
+ "counts": {
+  "pairs": 900,
+  "instances": 180,
+  "instances_with_threshold": 180,
+  "pairs_with_threshold": 900,
+  "pairs_above_threshold": 546,
+  "offset_check": {
+   "tolerance": 1e-09,
+   "spread_float64_offset": 6.661338147750939e-16,
+   "spread_stored_thresholds": 1.0563775304506251e-07,
+   "max_abs_diff_z_stored_vs_float64": 5.724242946314462e-08,
+   "ranks_within_blocks_identical": true,
+   "z_bins_identical": true,
+   "deviation": "offset taken as log p_bar - log ln(eta/mu) in float64; the stored thresholds (float32 rounding) give the same within-block ranks of z and the same z bins"
+  }
+ },
+ "episodes_without_epoch": 0,
+ "tests": [
+  {
+   "id": "CT1",
+   "policy": "G",
+   "seeds": [
+    "G_s1",
+    "G_s2",
+    "G_s3",
+    "G_s4",
+    "G_s5"
+   ],
+   "j": 21,
+   "completed": true,
+   "direction": "rho_bar > 0",
+   "statistic": 0.20012353171719258,
+   "p": 0.00029997000299970003,
+   "per_block": [
+    0.14584386426612453,
+    0.26078374354672207,
+    0.19133660465469957,
+    0.1525053657565061,
+    0.2501480803619105
+   ],
+   "pairs_per_block": [
+    180,
+    180,
+    180,
+    180,
+    180
+   ],
+   "p_holm": 0.0005999400059994001,
+   "reading": "tracks the threshold beyond the price sensitivity",
+   "h_c2_result": "confirmed"
+  },
+  {
+   "id": "CT2",
+   "policy": "P",
+   "seeds": [
+    "P_s1",
+    "P_s2",
+    "P_s3",
+    "P_s4",
+    "P_s5"
+   ],
+   "j": 22,
+   "completed": true,
+   "direction": "rho_bar > 0",
+   "statistic": 0.1332218220932338,
+   "p": 0.5952404759524048,
+   "per_block": [
+    0.1894524905387798,
+    0.08770762541475725,
+    0.12201205861871364,
+    0.20250863698124688,
+    0.0644282989126714
+   ],
+   "pairs_per_block": [
+    180,
+    180,
+    180,
+    180,
+    180
+   ],
+   "p_holm": 0.5952404759524048,
+   "reading": "tracks price sensitivity",
+   "h_c2_result": "confirmed"
+  }
+ ],
+ "descriptive": {
+  "same_test_other_policies": {
+   "H10": {
+    "j": 23,
+    "label": "descriptive",
+    "statistic": 0.3601507666704345,
+    "p": 9.999000099990002e-05,
+    "per_block": [
+     0.3809279879994409,
+     0.43109983651446526,
+     0.3264308971364893,
+     0.2292154958985036,
+     0.43307961580327375
+    ],
+    "pairs_per_block": [
+     180,
+     180,
+     180,
+     180,
+     180
+    ]
+   },
+   "H30": {
+    "j": 24,
+    "label": "descriptive",
+    "statistic": 0.4326116181065452,
+    "p": 9.999000099990002e-05,
+    "per_block": [
+     0.46505090652103265,
+     0.5072430904599791,
+     0.4164329416425164,
+     0.2689742034577914,
+     0.5053569484514068
+    ],
+    "pairs_per_block": [
+     180,
+     180,
+     180,
+     180,
+     180
+    ]
+   },
+   "G10": {
+    "j": 25,
+    "label": "descriptive",
+    "statistic": 0.12291582900419101,
+    "p": 0.008099190080991902,
+    "per_block": [
+     0.08534958897657861,
+     0.17134451260789893,
+     0.07886752170610749,
+     0.11973623492529992,
+     0.15928128680507017
+    ],
+    "pairs_per_block": [
+     180,
+     180,
+     180,
+     180,
+     180
+    ]
+   },
+   "P10": {
+    "j": 26,
+    "label": "descriptive",
+    "statistic": 0.12772828129266545,
+    "p": 0.6207379262073792,
+    "per_block": [
+     0.1831058801261509,
+     0.08410447581273588,
+     0.11370401257275779,
+     0.1956174948033112,
+     0.06210954314837158
+    ],
+    "pairs_per_block": [
+     180,
+     180,
+     180,
+     180,
+     180
+    ]
+   }
+  },
+  "within_instances": {
+   "G": {
+    "j": 31,
+    "mean_spearman_f_d": 0.881393025140618,
+    "p": 9.999000099990002e-05,
+    "instances": 180,
+    "instances_f_not_constant": 169
+   },
+   "P": {
+    "j": 32,
+    "mean_spearman_f_d": 0.45619401495313355,
+    "p": 9.999000099990002e-05,
+    "instances": 180,
+    "instances_f_not_constant": 89
+   },
+   "H10": {
+    "j": 33,
+    "mean_spearman_f_d": 0.2648510925556186,
+    "p": 9.999000099990002e-05,
+    "instances": 180,
+    "instances_f_not_constant": 115
+   },
+   "H30": {
+    "j": 34,
+    "mean_spearman_f_d": 0.4327111252239461,
+    "p": 9.999000099990002e-05,
+    "instances": 180,
+    "instances_f_not_constant": 135
+   }
+  },
+  "threshold_ingredients": {
+   "G": {
+    "f_log_p_bar": 0.17489352440045183,
+    "f_neg_log_ln_eta_mu": -0.07571819485847497,
+    "singular_blocks": []
+   },
+   "P": {
+    "f_log_p_bar": -0.039522422457336226,
+    "f_neg_log_ln_eta_mu": 0.007101335521213122,
+    "singular_blocks": []
+   },
+   "H10": {
+    "f_log_p_bar": 0.3559389703324631,
+    "f_neg_log_ln_eta_mu": -0.1573498004659469,
+    "singular_blocks": []
+   },
+   "H30": {
+    "f_log_p_bar": 0.44465412393193354,
+    "f_neg_log_ln_eta_mu": -0.22593113716985658,
+    "singular_blocks": []
+   },
+   "G10": {
+    "f_log_p_bar": 0.10173000820380541,
+    "f_neg_log_ln_eta_mu": -0.061506710480771866,
+    "singular_blocks": []
+   },
+   "P10": {
+    "f_log_p_bar": -0.043854558137262495,
+    "f_neg_log_ln_eta_mu": 0.0025299583814671245,
+    "singular_blocks": []
+   }
+  }
+ },
+ "csv": {
+  "file": "setC_threshold.csv",
+  "sha256": "c4f4f668637b453e76d3f2da5b62a119e7aa2431e12773c22034564059ebe0e0",
+  "panels": "a: share free by bins of z (Figure 5(a)); b: gap to all-free by bins of u (Figure 5(b))"
+ }
+}

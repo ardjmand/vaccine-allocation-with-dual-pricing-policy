@@ -1,0 +1,10 @@
+{
+  "arm": "PMLP",
+  "selected_step": 100352,
+  "selected_cost": 9780.293742546439,
+  "selected_path": "weights/ppo_PMLP_s1/checkpoint_100352.pt",
+  "final_step": 100352,
+  "final_cost": 9780.293742546439,
+  "final_path": null,
+  "n_checkpoints": 10
+}

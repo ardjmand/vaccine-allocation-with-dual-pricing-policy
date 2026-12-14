@@ -1,0 +1,10 @@
+{
+  "arm": "TEMP05",
+  "selected_step": 71680,
+  "selected_cost": 11877.620398026706,
+  "selected_path": "weights/ppo_TEMP05_s1/checkpoint_71680.pt",
+  "final_step": 100352,
+  "final_cost": 12622.524465139706,
+  "final_path": null,
+  "n_checkpoints": 10
+}

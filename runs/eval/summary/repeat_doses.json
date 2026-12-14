@@ -1,0 +1,112 @@
+{
+  "description": "Repeat doses on Set A: share of doses given to a person who already had a dose earlier in the same episode (ratio of sums over episodes); share_prior also counts persons vaccinated at the start (V(0)).",
+  "data_note": "Set A: data seen before the analysis plan",
+  "set": "set_A_main",
+  "episodes": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_instances": 100,
+  "checkpoints": {
+    "G_s1": "weights/ppo_G_s1/checkpoint_120832.pt",
+    "G_s2": "weights/ppo_G_s2/checkpoint_151552.pt",
+    "G_s3": "weights/ppo_G_s3/checkpoint_120832.pt",
+    "G_s4": "weights/ppo_G_s4/checkpoint_141312.pt",
+    "G_s5": "weights/ppo_G_s5/checkpoint_141312.pt"
+  },
+  "created": "2026-12-10T18:42:13",
+  "per_label": {
+    "G_s1": {
+      "n_episodes": 500,
+      "doses_total": 461716,
+      "doses_repeat": 113365,
+      "share_repeat": 0.2455297195678729,
+      "share_repeat_of_free_doses": 0.25424564050801546,
+      "share_repeat_of_paid_doses": 0.23021621395687664,
+      "share_prior": 0.3336574864202237,
+      "share_of_dosed_persons_with_2plus": 0.23969502025256134,
+      "persons_multi_per_episode": 166.996,
+      "doses_repeat_per_episode": 226.73
+    },
+    "G_s2": {
+      "n_episodes": 500,
+      "doses_total": 481871,
+      "doses_repeat": 123502,
+      "share_repeat": 0.25629680972708463,
+      "share_repeat_of_free_doses": 0.2671967151483822,
+      "share_repeat_of_paid_doses": 0.23005113190333737,
+      "share_prior": 0.34581869421484174,
+      "share_of_dosed_persons_with_2plus": 0.2516568118336128,
+      "persons_multi_per_episode": 180.372,
+      "doses_repeat_per_episode": 247.004
+    },
+    "G_s3": {
+      "n_episodes": 500,
+      "doses_total": 494161,
+      "doses_repeat": 130229,
+      "share_repeat": 0.26353556836739445,
+      "share_repeat_of_free_doses": 0.26698508674842586,
+      "share_repeat_of_paid_doses": 0.2481061445089266,
+      "share_prior": 0.35226778317188123,
+      "share_of_dosed_persons_with_2plus": 0.26043051998725036,
+      "persons_multi_per_episode": 189.558,
+      "doses_repeat_per_episode": 260.458
+    },
+    "G_s4": {
+      "n_episodes": 500,
+      "doses_total": 478182,
+      "doses_repeat": 122416,
+      "share_repeat": 0.2560029444855724,
+      "share_repeat_of_free_doses": 0.26045070623738864,
+      "share_repeat_of_paid_doses": 0.2454915034886338,
+      "share_prior": 0.3452242033368048,
+      "share_of_dosed_persons_with_2plus": 0.2512803359511589,
+      "persons_multi_per_episode": 178.794,
+      "doses_repeat_per_episode": 244.832
+    },
+    "G_s5": {
+      "n_episodes": 500,
+      "doses_total": 479682,
+      "doses_repeat": 122680,
+      "share_repeat": 0.2557527695431557,
+      "share_repeat_of_free_doses": 0.2503107266786271,
+      "share_repeat_of_paid_doses": 0.2713518828991488,
+      "share_prior": 0.3445657748258221,
+      "share_of_dosed_persons_with_2plus": 0.25141315734925856,
+      "persons_multi_per_episode": 179.51,
+      "doses_repeat_per_episode": 245.36
+    },
+    "all_free": {
+      "n_episodes": 500,
+      "doses_total": 497179,
+      "doses_repeat": 132182,
+      "share_repeat": 0.26586400471459976,
+      "share_repeat_of_free_doses": 0.26586400471459976,
+      "share_repeat_of_paid_doses": null,
+      "share_prior": 0.35367945951055857,
+      "share_of_dosed_persons_with_2plus": 0.26252544541461986,
+      "persons_multi_per_episode": 191.642,
+      "doses_repeat_per_episode": 264.364
+    }
+  },
+  "guided_5_seeds": {
+    "mean_of_seed_shares": 0.255423562338216,
+    "seed_min": 0.2455297195678729,
+    "seed_max": 0.26353556836739445,
+    "pooled": {
+      "n_episodes": 2500,
+      "doses_total": 2395612,
+      "doses_repeat": 612192,
+      "share_repeat": 0.25554722551064196,
+      "share_repeat_of_free_doses": 0.2601640958774899,
+      "share_repeat_of_paid_doses": 0.24354226905759507,
+      "share_prior": 0.3444355763788126,
+      "share_of_dosed_persons_with_2plus": 0.2509868679279138,
+      "persons_multi_per_episode": 179.046,
+      "doses_repeat_per_episode": 244.8768
+    }
+  }
+}

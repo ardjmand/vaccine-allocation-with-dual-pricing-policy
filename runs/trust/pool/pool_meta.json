@@ -1,0 +1,12 @@
+{
+  "n": 30000,
+  "pi_H10": 0.3145,
+  "pi_H30": 0.41086666666666666,
+  "q_H10": 0.07615453649178998,
+  "q_H30": 0.1706461651192341,
+  "n_trusted_H10": 9435,
+  "n_trusted_H30": 12326,
+  "pool_sha256": "1b81a1dd26c1cad0325cff3a1ad9313b258da5180eca3f8a10b89be0101cd546",
+  "created": "2026-12-08T07:19:16",
+  "columns": "idx, seed and the labels w_H10 and w_H30, which training reads, and the net and provision costs of the label episodes (all-free, the network heuristic with H = 10 and H = 30) that define them"
+}

@@ -1,0 +1,10 @@
+{
+  "arm": "GAT",
+  "selected_step": 40960,
+  "selected_cost": 10647.92889988621,
+  "selected_path": "weights/ppo_GAT_s1/checkpoint_40960.pt",
+  "final_step": 100352,
+  "final_cost": 12712.629848955075,
+  "final_path": null,
+  "n_checkpoints": 10
+}

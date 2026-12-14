@@ -1,0 +1,10 @@
+{
+  "arm": "PLR3",
+  "selected_step": 141312,
+  "selected_cost": 9821.318958051006,
+  "selected_path": "weights/ppo_PLR3_s1/checkpoint_141312.pt",
+  "final_step": 151552,
+  "final_cost": 10012.064730222026,
+  "final_path": null,
+  "n_checkpoints": 15
+}

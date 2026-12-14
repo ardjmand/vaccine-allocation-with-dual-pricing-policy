@@ -1,0 +1,10 @@
+{
+  "arm": "LAM3",
+  "selected_step": 100352,
+  "selected_cost": 10370.914731159806,
+  "selected_path": "weights/ppo_LAM3_s2/checkpoint_100352.pt",
+  "final_step": 100352,
+  "final_cost": 10370.914731159806,
+  "final_path": null,
+  "n_checkpoints": 10
+}

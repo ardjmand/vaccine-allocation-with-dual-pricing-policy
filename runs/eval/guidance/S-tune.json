@@ -1,0 +1,174 @@
+{
+ "family": "S-tune",
+ "plan": "tests of the guidance analysis, fixed before the runs",
+ "holm_m": 2,
+ "late_seed_rule": null,
+ "decides": "net cost; provision-view numbers are descriptive",
+ "views": {
+  "net": [
+   {
+    "id": "S-tune1",
+    "completed": true,
+    "two_sided": true,
+    "arms": [
+     [
+      "G_s1",
+      "G_s2",
+      "G_s3",
+      "G_s4",
+      "G_s5",
+      "GN_s1",
+      "GN_s2",
+      "GN_s3",
+      "GN_s4",
+      "GN_s5"
+     ],
+     [
+      "PENT05_s1",
+      "PENT05_s2",
+      "PENT05_s3"
+     ]
+    ],
+    "n": 300,
+    "wins": 154,
+    "losses": 124,
+    "ties": 22,
+    "s": 0.5133333333333333,
+    "s_d": 0.5539568345323741,
+    "wilson_s_d": [
+     0.495184146815631,
+     0.6112586743559902
+    ],
+    "mean_x": -0.03821919971811176,
+    "median_x": -0.0004455418240394962,
+    "statistic": 0.5539568345323741,
+    "p": 0.08179539514423986,
+    "sign": 1,
+    "p_holm": 0.16359079028847973,
+    "p_bonferroni": 0.16359079028847973,
+    "confirmed": false
+   },
+   {
+    "id": "S-tune2",
+    "completed": true,
+    "two_sided": true,
+    "arms": [
+     [
+      "SH150_s1",
+      "SH150_s2",
+      "SH150_s3",
+      "SH150_s4",
+      "SH150_s5"
+     ],
+     [
+      "PENT05_s1",
+      "PENT05_s2",
+      "PENT05_s3"
+     ]
+    ],
+    "n": 704,
+    "wins": 205,
+    "losses": 237,
+    "ties": 262,
+    "s": 0.2911931818181818,
+    "s_d": 0.4638009049773756,
+    "wilson_s_d": [
+     0.41782180410803854,
+     0.5104038030738418
+    ],
+    "mean_x": 0.0018792889077746636,
+    "median_x": 0.0,
+    "statistic": 0.4638009049773756,
+    "p": 0.14025397475325854,
+    "sign": -1,
+    "p_holm": 0.16359079028847973,
+    "p_bonferroni": 0.2805079495065171,
+    "confirmed": false
+   }
+  ],
+  "prov": [
+   {
+    "id": "S-tune1",
+    "completed": true,
+    "two_sided": true,
+    "arms": [
+     [
+      "G_s1",
+      "G_s2",
+      "G_s3",
+      "G_s4",
+      "G_s5",
+      "GN_s1",
+      "GN_s2",
+      "GN_s3",
+      "GN_s4",
+      "GN_s5"
+     ],
+     [
+      "PENT05_s1",
+      "PENT05_s2",
+      "PENT05_s3"
+     ]
+    ],
+    "n": 300,
+    "wins": 112,
+    "losses": 166,
+    "ties": 22,
+    "s": 0.37333333333333335,
+    "s_d": 0.4028776978417266,
+    "wilson_s_d": [
+     0.3469245047210303,
+     0.46147841717005145
+    ],
+    "mean_x": 0.013538599634379853,
+    "median_x": 0.001491566401240714,
+    "statistic": 0.4028776978417266,
+    "p": 0.0014349934752858529,
+    "sign": -1,
+    "p_holm": 0.0014349934752858529,
+    "p_bonferroni": 0.0028699869505717057,
+    "confirmed": true
+   },
+   {
+    "id": "S-tune2",
+    "completed": true,
+    "two_sided": true,
+    "arms": [
+     [
+      "SH150_s1",
+      "SH150_s2",
+      "SH150_s3",
+      "SH150_s4",
+      "SH150_s5"
+     ],
+     [
+      "PENT05_s1",
+      "PENT05_s2",
+      "PENT05_s3"
+     ]
+    ],
+    "n": 704,
+    "wins": 185,
+    "losses": 257,
+    "ties": 262,
+    "s": 0.2627840909090909,
+    "s_d": 0.41855203619909503,
+    "wilson_s_d": [
+     0.3734565986342586,
+     0.46505101752497224
+    ],
+    "mean_x": 0.005630163878129619,
+    "median_x": 0.0,
+    "statistic": 0.41855203619909503,
+    "p": 0.000714867651681673,
+    "sign": -1,
+    "p_holm": 0.001429735303363346,
+    "p_bonferroni": 0.001429735303363346,
+    "confirmed": true
+   }
+  ]
+ },
+ "created": "2026-12-07T10:19:53",
+ "set_aside": [],
+ "files_set_aside": []
+}

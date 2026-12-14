@@ -1,0 +1,10 @@
+{
+  "arm": "MLPDEG",
+  "selected_step": 100352,
+  "selected_cost": 9923.211252678435,
+  "selected_path": "weights/ppo_MLPDEG_s3/checkpoint_100352.pt",
+  "final_step": 100352,
+  "final_cost": 9923.211252678435,
+  "final_path": null,
+  "n_checkpoints": 10
+}

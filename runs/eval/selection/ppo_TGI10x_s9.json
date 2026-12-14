@@ -1,0 +1,10 @@
+{
+  "arm": "TGI10x",
+  "selected_step": 71680,
+  "selected_cost": 9753.9761030823,
+  "selected_path": "weights/ppo_TGI10x_s9/checkpoint_71680.pt",
+  "final_step": 151552,
+  "final_cost": 9939.117175006866,
+  "final_path": null,
+  "n_checkpoints": 15
+}
